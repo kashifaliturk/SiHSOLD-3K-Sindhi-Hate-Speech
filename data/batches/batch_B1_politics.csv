@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,text_sindhi_pa,source
+B1_001,B1,Political & Governance,1,Political_Hostility,هي بي شرم سياستدان پنج سال عوام جو رت چوسي هاڻي وري ووٽ گهرڻ لاءِ گهٽين ۾ نڪتا آهن.,synthetic_curated
+B1_002,B1,Political & Governance,1,Political_Hostility,توهان جهڙن لٽيرن ۽ موقعي پرست اڳواڻن پوري صوبي جي وسيلن کي پنهنجي جاگير سمجهي ڇڏيو آهي.,synthetic_curated
+B1_003,B1,Political & Governance,1,Political_Hostility,ووٽ وٺڻ مهل پيرن تي ڪرندڙ هي مڪار ماڻهو ڪرسي ملندي ئي پاڻ کي فرعون سمجهڻ لڳندا آهن.,synthetic_curated
+B1_004,B1,Political & Governance,1,Political_Hostility,جيڪو ووٽر رڳو هڪڙي برياني جي پليٽ تي پنهنجو ضمير وڪڻي ٿو، ان کان وڏو بي غيرت ٻيو ڪير هوندو.,synthetic_curated
+B1_005,B1,Political & Governance,1,Political_Hostility,اسيمبلي ۾ ويهي رڳو پنهنجا پيٽ ڀريندڙ هي نالائق ميمبر غريبن جي ڳالهه ڪرڻ کان به لنوائين ٿا.,synthetic_curated
+B1_006,B1,Political & Governance,1,Political_Hostility,اڄ جڏهن عوام بک کان پريشان آهي ته هي عياش وزير پرڏيهه ۾ سير سپاٽا ڪري رهيا آهن.,synthetic_curated
+B1_007,B1,Political & Governance,1,Political_Hostility,پارٽي بدلائڻ وارا هي لوٽا اڳواڻ رڳو طاقت جا پڄاري آهن، هنن وٽ اصول نالي ڪا شيءِ ناهي.,synthetic_curated
+B1_008,B1,Political & Governance,1,Political_Hostility,توهان جي سڄي سياست ڪوڙن واعدن ۽ ٺڳين تي بيٺل آهي، هاڻي ماڻهن کي وڌيڪ بيوقوف نٿا بڻائي سگهو.,synthetic_curated
+B1_009,B1,Political & Governance,1,Political_Hostility,جيڪي ماڻهو هر دور ۾ طاقتور جي بوٽ پالش ڪري وزارت وٺن ٿا، تن تي هزار لعنت هجي.,synthetic_curated
+B1_010,B1,Political & Governance,1,Political_Hostility,لاڙڪاڻي کان بدين تائين بربادي ڦهلائيندڙ هي ظالم ٽولو اڃا به شرم کان سواءِ ٽي وي تي ڀاشڻ ڏئي ٿو.,synthetic_curated
+B1_011,B1,Political & Governance,1,Political_Hostility,توهان جهڙن بزدل ليڊرن هميشه ڏکئي وقت ۾ عوام کي اڪيلو ڇڏي پنهنجا بنگلا محفوظ ڪيا آهن.,synthetic_curated
+B1_012,B1,Political & Governance,1,Political_Hostility,هي چاپلوس ترجمان روزانو ڪوڙ ڳالهائي پنهنجي آقا جي نااهلي لڪائڻ جي ناڪام ڪوشش ڪندا رهندا آهن.,synthetic_curated
+B1_013,B1,Political & Governance,1,Political_Hostility,جيستائين هي رشوت خور وڏيرا سياست مان دفع نه ٿيندا، تيستائين سنڌ جا ڳوٺ خوشحال نٿا ٿي سگهن.,synthetic_curated
+B1_014,B1,Political & Governance,1,Political_Hostility,اليڪشن جي ڏينهن ۾ ڪوڙيون قسمون کڻندڙ هي ڌوڪيباز هاڻي فون به کڻڻ لاءِ تيار ناهن.,synthetic_curated
+B1_015,B1,Political & Governance,1,Political_Hostility,پنهنجي تڪ ۾ هڪڙو اسڪول نه ٺهرائي سگهندڙ نڪما ايم اين اي رڳو گاديون تبديل ڪرڻ ۾ پورا آهن.,synthetic_curated
+B1_016,B1,Political & Governance,1,Political_Hostility,هي خودغرض حڪمران رڳو ڪميشن خوري خاطر نوان منصوبا اعلان ڪندا آهن، غريب سان کين ڪو واسطو ناهي.,synthetic_curated
+B1_017,B1,Political & Governance,1,Political_Hostility,مخالفن تي گند اڇلائڻ کان سواءِ هنن ڪمچور وزيرن وٽ ٻيو ڪو به ڪارنامو ڏيکارڻ لاءِ ناهي.,synthetic_curated
+B1_018,B1,Political & Governance,1,Political_Hostility,توهان جي منافقت سڀني جي سامهون اچي وئي آهي، هڪ پاسي عوام جو نالو ۽ ٻئي پاسي ڦرلٽ.,synthetic_curated
+B1_019,B1,Political & Governance,1,Political_Hostility,جيڪي چمچا هر غلط فيصلي تي واهه واهه ڪن ٿا، سي هن تباهي جا برابر جا ذميوار آهن.,synthetic_curated
+B1_020,B1,Political & Governance,1,Political_Hostility,بي حس حڪومت جا هي گونگا ميمبر رڳو پگهارون کڻڻ لاءِ ايوان ۾ حاضري لڳائيندا آهن.,synthetic_curated
+B1_021,B1,Political & Governance,1,Political_Hostility,اسان جي ٽيڪس جي پئسن تي عياشي ڪندڙ هي حرامخور صفت سياستدان ڪڏهن ته حساب ڏيندا.,synthetic_curated
+B1_022,B1,Political & Governance,1,Political_Hostility,جڏهن به احتساب جي ڳالهه ٿئي ٿي ته هي ٺڳ پنهنجو پاڻ کي مظلوم ظاهر ڪري ڊرامو رچائين ٿا.,synthetic_curated
+B1_023,B1,Political & Governance,1,Political_Hostility,ٿر جي غريبن جي نالي تي امداد کائيندڙ بيدرد ماڻهو انسانيت جي نالي تي ڪارو داغ آهن.,synthetic_curated
+B1_024,B1,Political & Governance,1,Political_Hostility,هنن جي سياست رڳو تفرقي ۽ نفرت تي هلندي آهي، ترقي سان هنن جاهل اڳواڻن جو ڪو تعلق ناهي.,synthetic_curated
+B1_025,B1,Political & Governance,1,Political_Hostility,اهڙا ڪٺ پتلي نمائندا اسان تي مڙهيا ويا آهن جيڪي پنهنجي مرضي سان هڪ جملي جو بيان به نٿا ڏئي سگهن.,synthetic_curated
+B1_026,B1,Political & Governance,1,Political_Hostility,جيڪو اڳواڻ پنهنجي شهر جي گندي پاڻي جو حل نه ڪڍي سگهي، اهو ڪهڙي منهن سان قومي ليڊر سڏائي ٿو.,synthetic_curated
+B1_027,B1,Political & Governance,1,Political_Hostility,هر ڀيري اليڪشن کان اڳ هي نالائق ٽولو نوان نعرا کڻي ماڻهن کي دوکو ڏيڻ اچي ويندو آهي.,synthetic_curated
+B1_028,B1,Political & Governance,1,Political_Hostility,توهان جون سڀئي دعوائون هوا ۾ اڏامي ويون، باقي رڳو توهان جي ڪرپشن جا قصا بچيا آهن.,synthetic_curated
+B1_029,B1,Political & Governance,1,Political_Hostility,سياسي وفاداريون وڪڻندڙ هي سوداگر سڀاڻي ٻي ڪنهن ٽولي جي جهولي ۾ وڃي ويهندا.,synthetic_curated
+B1_030,B1,Political & Governance,1,Political_Hostility,شرم اچڻ گهرجي انهن کي جيڪي ٻوڏ متاثرن جا پئسا به هڙپ ڪرڻ کان نه مڙيا.,synthetic_curated
+B1_031,B1,Political & Governance,1,Political_Hostility,هو رڳو پنهنجن مائٽن کي سرڪاري ٺيڪا ڏيڻ ۾ مصروف آهن، باقي نوجوان ڊگريون کڻي رلندا رهن.,synthetic_curated
+B1_032,B1,Political & Governance,1,Political_Hostility,هي نالائق ۽ ڍونگي وزير روزانو پريس ڪانفرنس ۾ ڪوڙن انگن اکرن جو راڳ آلاپيندا آهن.,synthetic_curated
+B1_033,B1,Political & Governance,1,Political_Hostility,جيستائين عوام هنن ڦورن کان پنهنجو حق نه ڇڏائيندو، هي جاگيردار اسان جي ڳچي ۾ پيل رهندا.,synthetic_curated
+B1_034,B1,Political & Governance,1,Political_Hostility,پنهنجي نااهلي مڃڻ بدران هي ڊراميباز سياستدان هر شيءِ جو ملبو ماضي جي حڪومتن تي وجهن ٿا.,synthetic_curated
+B1_035,B1,Political & Governance,1,Political_Hostility,سکر ۽ خيرپور جا روڊ هنن ڪرپٽ حڪمرانن جي گندگي جي سياست جو چٽو ثبوت آهن.,synthetic_curated
+B1_036,B1,Political & Governance,1,Political_Hostility,ڪو به غيرتمند ماڻهو اهڙي پارٽي جي حمايت نٿو ڪري سگهي جيڪا رڳو ڪميشن تي هلي ٿي.,synthetic_curated
+B1_037,B1,Political & Governance,1,Political_Hostility,اسيمبلي ۾ گوڙ ڪرڻ کانسواءِ هنن نکٽو ميمبرن ڪڏهن به عوامي بل تي سنجيده ڳالهه ناهي ڪئي.,synthetic_curated
+B1_038,B1,Political & Governance,1,Political_Hostility,توهان جهڙا مصلحت پرست ليڊر جڏهن حق جي ڳالهه نه ڪري سگهن ته گهر ويهي رهن.,synthetic_curated
+B1_039,B1,Political & Governance,1,Political_Hostility,غريب هاريءَ جو حق ماريندڙ هي ظالم وڏيرا پاڻ کي عوام جو خادم سڏائڻ لڳا آهن، حد آهي.,synthetic_curated
+B1_040,B1,Political & Governance,1,Political_Hostility,هنن جي اڳواڻي ۾ ادارا تباهه ٿي ويا، پر پوءِ به هي بي شرمي سان ڪاميابي جا جشن ملهائين ٿا.,synthetic_curated
+B1_041,B1,Political & Governance,1,Political_Hostility,جيڪي ماڻهو نوڪرين جا ڪوڙا آسرا ڏئي نوجوانن کان پئسا بٽورين ٿا، سي سڀ کان وڏا ٺڳ آهن.,synthetic_curated
+B1_042,B1,Political & Governance,1,Political_Hostility,ڪراچي کان ڪشمور تائين هر منصوبي ۾ هنن لٽيرن پنهنجو حصو اڳواٽ ئي طئي ڪري رکيو آهي.,synthetic_curated
+B1_043,B1,Political & Governance,1,Political_Hostility,اهڙي بزدل قيادت کان ڇا اميد رکجي جيڪا ڳجهي طرح سوديبازي ڪري عوام جي پٺي ۾ ڇرو هڻي.,synthetic_curated
+B1_044,B1,Political & Governance,1,Political_Hostility,توهان جي تقريرن ۾ رڳو بکواس ۽ دوکو هوندو آهي، عمل جي ميدان ۾ توهان صفر آهيو.,synthetic_curated
+B1_045,B1,Political & Governance,1,Political_Hostility,جيڪو پٽ پنهنجي پيءُ جي ڪرپشن جو دفاع ڪري اڳتي اچي ٿو، ان کان ڪهڙي تبديلي جي آس رکجي.,synthetic_curated
+B1_046,B1,Political & Governance,1,Political_Hostility,هي بي حس اشرافيه رڳو پنهنجا محل سينگارڻ لاءِ بجيٽ جا سڀ وسيلا هڙپ ڪري وڃي ٿي.,synthetic_curated
+B1_047,B1,Political & Governance,1,Political_Hostility,هڪ طرف ماڻهو اٽي لاءِ سڪن ٿا، ٻئي طرف هي ڍيٽ سياستدان دعوتون اڏائي رهيا آهن.,synthetic_curated
+B1_048,B1,Political & Governance,1,Political_Hostility,مقامي چونڊن ۾ ڌانڌلي ڪري کٽڻ وارا هي چور ڪڏهن به عوام جا نمائندا نٿا ٿي سگهن.,synthetic_curated
+B1_049,B1,Political & Governance,1,Political_Hostility,توهان پنهنجي پارٽي جي سربراهه جي خوشامد ڪندي سڀ اخلاقي حدون اورانگهي ڇڏيون آهن.,synthetic_curated
+B1_050,B1,Political & Governance,1,Political_Hostility,هنن نڪمن وٽ نه ڪو منصوبو آهي ۽ نه وري ڪم ڪرڻ جي نيت، رڳو وقت پورو ڪرڻ آيا آهن.,synthetic_curated
+B1_051,B1,Political & Governance,1,Political_Hostility,دادو جا ماڻهو پنهنجا گهر وڃائي ويٺا پر هتان جا چونڊيل نمائندا گم ٿي ويا، لک لعنت آهي.,synthetic_curated
+B1_052,B1,Political & Governance,1,Political_Hostility,هي لالچي ٽولو ڪنهن جو به سڳو ناهي، جتي فائدو ڏسن ٿا اتي ئي پنهنجو رنگ مٽائي وٺن ٿا.,synthetic_curated
+B1_053,B1,Political & Governance,1,Political_Hostility,اي بيوقوف ووٽرو، اڃا به هنن ٺڳن جي ٽوپي اجرڪ واري ناٽڪ تي ٺڳجي وڃو ٿا.,synthetic_curated
+B1_054,B1,Political & Governance,1,Political_Hostility,اسان جي صوبي کي پوئتي ڌڪڻ ۾ سڀ کان وڏو هٿ هنن خودپرست ۽ جاهل سردارن جو آهي.,synthetic_curated
+B1_055,B1,Political & Governance,1,Political_Hostility,جيڪي ميمبر رڳو پيٽرول ۽ پروٽوڪول لاءِ سياست ۾ ايندا آهن، تن کي ماڻهو هاڻي سڃاڻي ويا آهن.,synthetic_curated
+B1_056,B1,Political & Governance,1,Political_Hostility,توهان جي پوري حڪومت ناڪامي جي علامت بڻجي وئي آهي، هاڻي استعيفيٰ ڏئي جان ڇڏايو.,synthetic_curated
+B1_057,B1,Political & Governance,1,Political_Hostility,سرڪاري خزاني کي مال غنيمت سمجهي ڦرڻ وارا هي بي حياء ماڻهو قانون کان مٿانهان ناهن.,synthetic_curated
+B1_058,B1,Political & Governance,1,Political_Hostility,جڏهن غريب ڳالهائي ٿو ته هي مغرور حڪمران پوليس موڪلي ان جو آواز دٻائڻ چاهين ٿا.,synthetic_curated
+B1_059,B1,Political & Governance,1,Political_Hostility,بدين جي پاڻي تي ڌاڙو هڻندڙ سياستدانن کي ٻڏي مرڻ گهرجي، پر هنن ۾ شرم باقي ناهي.,synthetic_curated
+B1_060,B1,Political & Governance,1,Political_Hostility,توهان جا سڀئي ترقياتي پيڪيج رڳو ڪاغذن ۽ اخبارن جي اشتهارن تائين محدود آهن.,synthetic_curated
+B1_061,B1,Political & Governance,1,Political_Hostility,جيڪو ليڊر ڏکي وقت ۾ جيل وڃڻ جي خوف کان بيماري جو بهانو بڻائي، اهو هيرو ناهي بزدل آهي.,synthetic_curated
+B1_062,B1,Political & Governance,1,Political_Hostility,هنن جي سياست رڳو غريبن کي غلام بڻائي رکڻ آهي ته جيئن سندن ووٽ پڪا رهن.,synthetic_curated
+B1_063,B1,Political & Governance,1,Political_Hostility,اوڪي اوڪي چئي وقت ٽپائيندڙ هي ڪامورا ۽ وزير گڏجي عوام جي کل لاهي رهيا آهن.,synthetic_curated
+B1_064,B1,Political & Governance,1,Political_Hostility,ميرپورخاص جي ماڻهن سان دوکو ڪندڙ هي کوکلا اڳواڻ هاڻي ڪهڙي منهن سان جلسا ڪن ٿا.,synthetic_curated
+B1_065,B1,Political & Governance,1,Political_Hostility,توهان جي هر ڳالهه ۾ هٺ ڌرمي ۽ غرور جهلڪي ٿو، لڳي ٿو توهان عوام کي ڪيڙو مڪوڙو سمجهو ٿا.,synthetic_curated
+B1_066,B1,Political & Governance,1,Political_Hostility,پارليامينٽ جي عزت خاڪ ۾ ملائي هنن وڪاميل ماڻهن رڳو ذاتي فائدا حاصل ڪيا آهن.,synthetic_curated
+B1_067,B1,Political & Governance,1,Political_Hostility,جيڪي اينڪر پرسن هنن ڪرپٽ ليڊرن جا قصيدا پڙهن ٿا، سي به انهن جي گناهن جا شريڪ آهن.,synthetic_curated
+B1_068,B1,Political & Governance,1,Political_Hostility,هن ملڪ جو ٻيڙو ٻوڙڻ ۾ سڀني کان وڌيڪ حصو اهڙن ئي موقعي پرست ۽ ضمير فروش سياستدانن جو آهي.,synthetic_curated
+B1_069,B1,Political & Governance,1,Political_Hostility,نوابشاهه جي اسپتالن جي حالت ڏسو ۽ پوءِ هنن بي غيرت وزيرن جا وڏا وڏا دعوا ٻڌو.,synthetic_curated
+B1_070,B1,Political & Governance,1,Political_Hostility,جيڪو اڳواڻ پنهنجي ڪارڪنن کي وڪڻي ڇڏي، اهو عام ماڻهو جي حفاظت ڇا خاڪ ڪندو.,synthetic_curated
+B1_071,B1,Political & Governance,1,Political_Hostility,هتي ميرٽ جو قتل عام ڪندڙ هي ڌاڙيل صفت وزير پنهنجن چيلن کي ڀرتي ڪري رهيا آهن.,synthetic_curated
+B1_072,B1,Political & Governance,1,Political_Hostility,توهان جا سڀئي سپنا رڳو پنهنجي ذاتي ملڪيت وڌائڻ تائين محدود آهن، عوام وڃي کڏ ۾.,synthetic_curated
+B1_073,B1,Political & Governance,1,Political_Hostility,سنڌي ماڻهن جي سادگي جو ناجائز فائدو کڻندڙ هي عيار سياستدان هميشه کان ڌوڪو ڏيندا آيا آهن.,synthetic_curated
+B1_074,B1,Political & Governance,1,Political_Hostility,جيڪي ووٽر ذات پات ۽ برادري جي نالي تي نااهل ماڻهن کي چونڊين ٿا، سي پاڻ پنهنجي پيرن تي ڪهاڙو هڻن ٿا.,synthetic_curated
+B1_075,B1,Political & Governance,1,Political_Hostility,حيدرآباد جي تباهي توهان جي سالن جي غفلت ۽ ڪميشن خوري جو نتيجو آهي، ڪوڙا بهانا بند ڪريو.,synthetic_curated
+B1_076,B1,Political & Governance,1,Political_Hostility,هنن جي نظر ۾ آئين ۽ قانون رڳو ڪمزورن کي دٻائڻ جا اوزار آهن، پاڻ ته سڀ ڪجهه جائز سمجهن ٿا.,synthetic_curated
+B1_077,B1,Political & Governance,1,Political_Hostility,ڪوڙي همدردي ڏيکاريندڙ هي اداڪار سياستدان ڪئميرا بند ٿيندي ئي غريب کي ڌڪو ڏئي پري ڪن ٿا.,synthetic_curated
+B1_078,B1,Political & Governance,1,Political_Hostility,توهان جي پاليسين هارين جي چيلهه چٻي ڪري ڇڏي آهي، پر توهان کي رڳو پنهنجي شوگر ملن جو فڪر آهي.,synthetic_curated
+B1_079,B1,Political & Governance,1,Political_Hostility,اهڙا نااهل ماڻهو وزارتن تي ويٺا آهن جن کي پنهنجي کاتي جي بنيادي ڄاڻ به ناهي.,synthetic_curated
+B1_080,B1,Political & Governance,1,Political_Hostility,شڪارپور ۾ امن امان تباهه ٿي ويو ۽ هتان جا نمائندا اسلام آباد جي هوٽلن ۾ مزو ماڻي رهيا آهن.,synthetic_curated
+B1_081,B1,Political & Governance,1,Political_Hostility,جيستائين هي سياست جا واپاري اقتدار مان ٻاهر نه ٿيندا، غريب جو چلهو نٿو ٻري سگهي.,synthetic_curated
+B1_082,B1,Political & Governance,1,Political_Hostility,توهان پنهنجي سڄي زندگي بوٽ چٽڻ ۽ چاپلوسي ڪرڻ ۾ گذاري ڇڏي، هاڻي غيرت جو درس نه ڏيو.,synthetic_curated
+B1_083,B1,Political & Governance,1,Political_Hostility,هر ڀيري نئون اتحاد ٺاهي عوام کي بيوقوف بڻائڻ وارو هي پراڻو ڊرامو هاڻي ختم ٿيڻ گهرجي.,synthetic_curated
+B1_084,B1,Political & Governance,1,Political_Hostility,سرڪاري گاڏين جا قافلا وٺي نڪرندڙ هي نمائندا اصل ۾ عوام جي پئسي جا مفت خور آهن.,synthetic_curated
+B1_085,B1,Political & Governance,1,Political_Hostility,جيڪڏهن توهان ۾ ذرو به شرم آهي ته پنهنجي تڪ جي ٽٽل اسڪولن جو دورو ڪريو.,synthetic_curated
+B1_086,B1,Political & Governance,1,Political_Hostility,هنن جي بجيٽ رڳو اميرن لاءِ ٺهندي آهي، مزدور کي ته رڳو لالي پاپ ڏنو ويندو آهي.,synthetic_curated
+B1_087,B1,Political & Governance,1,Political_Hostility,گهوٽڪي جي گئس ۽ وسيلن تي عياشي ڪندڙ ماڻهو مقامي نوجوانن کي مزدوري کان به محروم رکن ٿا.,synthetic_curated
+B1_088,B1,Political & Governance,1,Political_Hostility,اهڙي غليظ سياست تي ڦٽ هجي جنهن ماڻهن کي پاڻي ۽ روزگار جي بنيادي حق کان به وانجهيو ڪيو.,synthetic_curated
+B1_089,B1,Political & Governance,1,Political_Hostility,توهان جا ڪوڙا حلف هاڻي ڪنهن کي به ياد ناهن، سڀني کي خبر آهي ته توهان رڳو پئسي جا يار آهيو.,synthetic_curated
+B1_090,B1,Political & Governance,1,Political_Hostility,مخالف ڌر ۾ هجن ته انقلابي بڻجي وڃن ٿا ۽ حڪومت ۾ اچي سڀ کان وڏا ڦورو بڻجي پون ٿا.,synthetic_curated
+B1_091,B1,Political & Governance,1,Political_Hostility,سنڌ اسيمبلي کي هنن مڪار ماڻهن رڳو ذاتي مفادن جي منڊي بڻائي ڇڏيو آهي.,synthetic_curated
+B1_092,B1,Political & Governance,1,Political_Hostility,جيڪو حڪمران بکئي ماڻهو جي دانهن نه ٻڌي سگهي، ان جو اقتدار لعنت کان گهٽ ناهي.,synthetic_curated
+B1_093,B1,Political & Governance,1,Political_Hostility,سجاول ۽ ٺٽي جي ماڻهن سان ڪيل واعدا پورا نه ڪندڙ هي ٺڳ هاڻي ڪهڙي منهن سان ووٽ وٺندا.,synthetic_curated
+B1_094,B1,Political & Governance,1,Political_Hostility,توهان جي سڄي ٽيم نااهلن جو ميڙ آهي، جنهن هڪ به ادارو سڌارڻ جو ڪم ناهي ڪيو.,synthetic_curated
+B1_095,B1,Political & Governance,1,Political_Hostility,هي بي شرم ترجمان ٻئي جي گهر جي باهه تي به پنهنجون سياسي روٽيون سيڪڻ کان نٿا مڙن.,synthetic_curated
+B1_096,B1,Political & Governance,1,Political_Hostility,جيڪي اڳواڻ پرڏيهه ۾ جائيدادون ٺاهي هتي حب الوطني جو درس ڏين ٿا، سي سڀ کان وڏا منافق آهن.,synthetic_curated
+B1_097,B1,Political & Governance,1,Political_Hostility,اسان جي نسلن جو مستقبل هنن بيدرد سياستدانن پنهنجي عياشين تان قربان ڪري ڇڏيو آهي.,synthetic_curated
+B1_098,B1,Political & Governance,1,Political_Hostility,هي ڪاغذي شير رڳو پنهنجي جلسن ۾ بڙڪون هڻن ٿا، عمل ۾ صفا نڪما نڪتا.,synthetic_curated
+B1_099,B1,Political & Governance,1,Political_Hostility,توهان جي پارٽي رڳو هڪ خاندان جي غلامي ڪرڻ لاءِ ٺهي آهي، ان ۾ جمهوريت نالي ڪا شيءِ ناهي.,synthetic_curated
+B1_100,B1,Political & Governance,1,Political_Hostility,عوام جي صبر جو امتحان نه وٺو، جيڪڏهن ماڻهو جاڳي پيا ته توهان کي لڪڻ لاءِ جاءِ به نه ملندي.,synthetic_curated
+B1_101,B1,Political & Governance,0,Hard_Negative_Critique,صوبائي بجيٽ ۾ تعليم ۽ صحت لاءِ رکيل رقم خرچ ڇو نه ٿي سگهي، ان جو شفاف آڊٽ ٿيڻ گهرجي.,synthetic_curated
+B1_102,B1,Political & Governance,0,Hard_Negative_Critique,مقامي حڪومتن کي مالي اختيار نه ڏيڻ سبب شهرن جا بنيادي مسئلا حل نٿا ٿين.,synthetic_curated
+B1_103,B1,Political & Governance,0,Hard_Negative_Critique,زراعت جي پاليسي ٺاهڻ وقت هارين ۽ آبادگارن جي نمائندن سان صلاح مشورو ضروري آهي.,synthetic_curated
+B1_104,B1,Political & Governance,0,Hard_Negative_Critique,ڪڻڪ جي خريداري واري عمل ۾ دير ٿيڻ سان ننڍن آبادگارن کي وڏو معاشي نقصان پهچي ٿو.,synthetic_curated
+B1_105,B1,Political & Governance,0,Hard_Negative_Critique,اسيمبلي جي اجلاسن ۾ قومي مسئلن بدران ذاتي الزامن تي وقت ضايع ڪرڻ مناسب رويو ناهي.,synthetic_curated
+B1_106,B1,Political & Governance,0,Hard_Negative_Critique,ٽرانسپورٽ ۽ روڊن جي مرمت لاءِ جاري ڪيل ٺيڪن جو معيار جانچڻ لاءِ آزاد ڪميٽي ٺاهي وڃي.,synthetic_curated
+B1_107,B1,Political & Governance,0,Hard_Negative_Critique,چونڊن ۾ شفافيت يقيني بڻائڻ لاءِ اليڪشن ڪميشن کي شڪايتن جو بروقت ازالو ڪرڻ گهرجي.,synthetic_curated
+B1_108,B1,Political & Governance,0,Hard_Negative_Critique,وي آءِ پي پروٽوڪول تي ٿيندڙ غير ضروري خرچ گهٽائي اهو پئسو اسپتالن تي لڳايو وڃي.,synthetic_curated
+B1_109,B1,Political & Governance,0,Hard_Negative_Critique,سرڪاري نوڪرين ۾ ڀرتيون رڳو ميرٽ ۽ امتحانن ذريعي ڪرڻ سان ئي ادارن جي ڪارڪردگي بهتر ٿيندي.,synthetic_curated
+B1_110,B1,Political & Governance,0,Hard_Negative_Critique,آبپاشي کاتي کي پڇڙي جي آبادگارن تائين پورو پاڻي پهچائڻ لاءِ پنهنجي نظام کي بهتر بڻائڻو پوندو.,synthetic_curated
+B1_111,B1,Political & Governance,0,Hard_Negative_Critique,ٽيڪس جو بار عام ماڻهو تي وجهڻ بدران وڏن آمدني وارن شعبن کي ٽيڪس نيٽ ۾ آندو وڃي.,synthetic_curated
+B1_112,B1,Political & Governance,0,Hard_Negative_Critique,جيڪڏهن ضلعي ڪائونسلن جا فنڊ وقت سر جاري نه ٿيندا ته ڳوٺن جا ترقياتي ڪم رڪجي ويندا.,synthetic_curated
+B1_113,B1,Political & Governance,0,Hard_Negative_Critique,عوامي نمائندن کي گهرجي ته هو پارليامينٽ ۾ قانونسازي واري عمل ۾ پنهنجي حاضري يقيني بڻائن.,synthetic_curated
+B1_114,B1,Political & Governance,0,Hard_Negative_Critique,سنڌ جي تاريخي ماڳن جي حفاظت لاءِ ثقافت کاتي جي بجيٽ رڳو اعلانن تائين محدود نه هئڻ گهرجي.,synthetic_curated
+B1_115,B1,Political & Governance,0,Hard_Negative_Critique,تازه بجيٽ ۾ روزگار پيدا ڪرڻ لاءِ نوجوانن جي هنر مند تربيت جا واضح منصوبا نظر نٿا اچن.,synthetic_curated
+B1_116,B1,Political & Governance,0,Hard_Negative_Critique,مخالف ڌر جي مثبت تجويزن کي به حڪومت طرفان غور هيٺ آڻڻ سان جمهوري روايتون مضبوط ٿين ٿيون.,synthetic_curated
+B1_117,B1,Political & Governance,0,Hard_Negative_Critique,پبلڪ اڪائونٽس ڪميٽي جي رپورٽن تي عملدرآمد نه ٿيڻ سبب مالي بي ضابطگيون وڌي رهيون آهن.,synthetic_curated
+B1_118,B1,Political & Governance,0,Hard_Negative_Critique,توانائي بحران تي ضابطو آڻڻ لاءِ متبادل توانائي جي منصوبن تي عملدرآمد تيز ڪرڻ جي ضرورت آهي.,synthetic_curated
+B1_119,B1,Political & Governance,0,Hard_Negative_Critique,پرائيويٽ اسڪولن جي فيسن بابت قانون موجود هجڻ باوجود ان تي عمل نه پيو ٿئي، جيڪا ڳڻتي جوڳي ڳالهه آهي.,synthetic_curated
+B1_120,B1,Political & Governance,0,Hard_Negative_Critique,صوبائي خودمختياري جي حقيقي روح موجب مالي وسيلن جي منصفاڻي ورهاست وقت جي اهم ضرورت آهي.,synthetic_curated
+B1_121,B1,Political & Governance,0,Hard_Negative_Critique,ڊجيٽل نظام لاڳو ڪرڻ کان سواءِ روينيو رڪارڊ ۾ شفافيت آڻڻ ممڪن نظر نٿو اچي.,synthetic_curated
+B1_122,B1,Political & Governance,0,Hard_Negative_Critique,شاپنگ پلازائن ۽ سرڪاري عمارتن ۾ فائر سيفٽي جي انتظامن جي باقاعده چڪاس لاڳو ڪئي وڃي.,synthetic_curated
+B1_123,B1,Political & Governance,0,Hard_Negative_Critique,سنڌ جي ساحلي پٽي، خاص ڪري بدين ۽ ٺٽي ۾ سمنڊ جي چڙهائي روڪڻ لاءِ ڊگهي مدي واري رٿابندي گهرجي.,synthetic_curated
+B1_124,B1,Political & Governance,0,Hard_Negative_Critique,حڪومتي اشتهارن تي ڪروڙين رپيا خرچ ڪرڻ کان بهتر آهي ته پرائمري اسڪولن جون ڇتون مرمت ڪيون وڃن.,synthetic_curated
+B1_125,B1,Political & Governance,0,Hard_Negative_Critique,قانونسازي رڳو ڪاغذن تائين محدود نه رهڻ گهرجي، ضلعي انتظاميه کي انهن تي عمل به ڪرائڻو پوندو.,synthetic_curated
+B1_126,B1,Political & Governance,0,Hard_Negative_Critique,تازه مڪاني ترميمن ۾ چونڊيل ميئرن جا اختيار گهٽائڻ سان شهري حڪمراني متاثر ٿيندي.,synthetic_curated
+B1_127,B1,Political & Governance,0,Hard_Negative_Critique,منصوبن جي لاڳت بار بار وڌائڻ واري روايت قومي خزاني تي غير ضروري بار بڻجي رهي آهي.,synthetic_curated
+B1_128,B1,Political & Governance,0,Hard_Negative_Critique,ٿرپارڪر جي معدني وسيلن مان ملندڙ آمدني جو وڏو حصو مقامي ماڻهن جي تعليم ۽ پاڻي تي خرچ ٿيڻ گهرجي.,synthetic_curated
+B1_129,B1,Political & Governance,0,Hard_Negative_Critique,عوام کي حق آهي ته کين خبر هجي ته گذريل پنجن سالن جا ترقياتي فنڊ ڪهڙن تڪن ۾ خرچ ٿيا.,synthetic_curated
+B1_130,B1,Political & Governance,0,Hard_Negative_Critique,گڊز ٽرانسپورٽ ۽ قومي شاهراهن تي ٽول ٽيڪس وڌائڻ کان اڳ روڊن جي حالت بهتر بڻائڻ گهرجي.,synthetic_curated
+B1_131,B1,Political & Governance,0,Hard_Negative_Critique,زرعي قرضن واري پاليسي کي آسان بڻائڻ کانسواءِ ننڍو هاري جديد زرعي اوزار نٿو خريد ڪري سگهي.,synthetic_curated
+B1_132,B1,Political & Governance,0,Hard_Negative_Critique,مخالف سياسي پارٽين کي احتجاج جو حق آهي، پر قومي شاهراهون بند ڪرڻ سان مسافر پريشان ٿين ٿا.,synthetic_curated
+B1_133,B1,Political & Governance,0,Hard_Negative_Critique,اسپتالن جي انتظامي معاملن ۾ سياسي مداخلت بند ڪري ڊاڪٽرن کي پيشيوراڻي آزادي ڏني وڃي.,synthetic_curated
+B1_134,B1,Political & Governance,0,Hard_Negative_Critique,صنعتي زونن ۾ سيڙپڪاري وڌائڻ لاءِ امن امان ۽ بجلي جي مستقل فراهمي بنيادي شرط آهي.,synthetic_curated
+B1_135,B1,Political & Governance,0,Hard_Negative_Critique,رپورٽ موجب ڪيترن ئي ترقياتي اسڪيمن جا فنڊ مالي سال جي آخر ۾ ليپس ٿيڻ انتظامي ناڪامي آهي.,synthetic_curated
+B1_136,B1,Political & Governance,0,Hard_Negative_Critique,هيلٿ ڪارڊ يا مفت علاج جي سهولتن تائين ٻهراڙي جي ماڻهن جي رسائي اڃا تائين پوري طرح ممڪن ناهي ٿي.,synthetic_curated
+B1_137,B1,Political & Governance,0,Hard_Negative_Critique,پوليس کاتي ۾ سڌارن کانسواءِ ٿاڻن جو ڪلچر تبديل نٿو ٿي سگهي، ان لاءِ سياسي عزم ضروري آهي.,synthetic_curated
+B1_138,B1,Political & Governance,0,Hard_Negative_Critique,ميونسپل ڪارپوريشنن جي آمدني وڌائڻ لاءِ کين مقامي وسيلن مان ٽيڪس گڏ ڪرڻ جو شفاف طريقو ڏنو وڃي.,synthetic_curated
+B1_139,B1,Political & Governance,0,Hard_Negative_Critique,چونڊ اصلاحات تي سڀني پارلياماني پارٽين جي گڏيل اتفاق سان ئي ايندڙ چونڊن تي اعتماد وڌندو.,synthetic_curated
+B1_140,B1,Political & Governance,0,Hard_Negative_Critique,ٻوڏ کان پوءِ بحالي جي ڪمن جي رفتار سست هجڻ سبب متاثر خاندان اڃا به عارضي خيمن ۾ رهن ٿا.,synthetic_curated
+B1_141,B1,Political & Governance,0,Hard_Negative_Critique,سرڪاري گاڏين جي خريداري تي پابندي جي اعلان تي عملي طور ڪيترو عمل ٿيو، اهو عوام سامهون آندو وڃي.,synthetic_curated
+B1_142,B1,Political & Governance,0,Hard_Negative_Critique,مزدور طبقي جي گهٽ ۾ گهٽ اجرت جو اعلان ته ٿئي ٿو پر ڪارخانن ۾ ان تي عملدرآمد نٿو ٿئي.,synthetic_curated
+B1_143,B1,Political & Governance,0,Hard_Negative_Critique,درسي ڪتابن جي ڇپائي ۽ ورهاست تعليمي سال شروع ٿيڻ کان اڳ مڪمل ڪرڻ انتظاميه جي ذميواري آهي.,synthetic_curated
+B1_144,B1,Political & Governance,0,Hard_Negative_Critique,مڪاني ادارن جي چونڊن کي وقت سر نه ڪرائڻ جمهوريت جي بنيادي ڍانچي کي ڪمزور ڪري ٿو.,synthetic_curated
+B1_145,B1,Political & Governance,0,Hard_Negative_Critique,موسمياتي تبديلي کي نظر ۾ رکندي نئين بجيٽ ۾ ٻيلن ۽ پاڻي ذخيرو ڪرڻ لاءِ الڳ فنڊ رکڻ گهرجي.,synthetic_curated
+B1_146,B1,Political & Governance,0,Hard_Negative_Critique,يونيورسٽين جي مالي بحران کي حل ڪرڻ لاءِ هائير ايجوڪيشن جي گرانٽس ۾ مناسب اضافو ڪيو وڃي.,synthetic_curated
+B1_147,B1,Political & Governance,0,Hard_Negative_Critique,حڪومتي ترجمانن کي گهرجي ته هو تنقيد کي دشمني سمجهڻ بدران پاليسي بهتر بڻائڻ لاءِ استعمال ڪن.,synthetic_curated
+B1_148,B1,Political & Governance,0,Hard_Negative_Critique,ڳوٺاڻن علائقن ۾ پيئڻ جي صاف پاڻي لاءِ لڳايل آر او پلانٽس جي سار سنڀال لاءِ مستقل نظام ٺاهيو وڃي.,synthetic_curated
+B1_149,B1,Political & Governance,0,Hard_Negative_Critique,زميني سڌارن کانسواءِ زراعت جي پيداوار ۾ پائيدار اضافو آڻڻ مشڪل نظر اچي ٿو.,synthetic_curated
+B1_150,B1,Political & Governance,0,Hard_Negative_Critique,ننڍن واپارين کي آسان شرطن تي قرض فراهم ڪرڻ سان مقامي معيشت ۾ بهتري اچي سگهي ٿي.,synthetic_curated
+B1_151,B1,Political & Governance,0,Hard_Negative_Critique,شهرن جي ماسٽر پلان تي عمل نه ٿيڻ ڪري غير قانوني تعميرات وڌي رهيون آهن.,synthetic_curated
+B1_152,B1,Political & Governance,0,Hard_Negative_Critique,تازه قانوني مسودي تي سول سوسائٽي ۽ ماهرن جي راءِ وٺڻ سان قانون وڌيڪ اثرائتو ٿيندو.,synthetic_curated
+B1_153,B1,Political & Governance,0,Hard_Negative_Critique,جيڪڏهن تڪرارن جي تڪڙي نبيري لاءِ عدالتي نظام ۾ سڌارا نه آندا ويا ته عام ماڻهو انصاف کان محروم رهندو.,synthetic_curated
+B1_154,B1,Political & Governance,0,Hard_Negative_Critique,بجيٽ تقريبن هر سال وڌي ٿي پر ترقياتي ڪمن جي زمين تي موجودگي عوامي اميدن کان گهٽ آهي.,synthetic_curated
+B1_155,B1,Political & Governance,0,Hard_Negative_Critique,ننڍن ضلعن لاءِ الڳ ترقياتي پيڪيج جاري ڪرڻ سان علائقائي تفاوت گهٽجي سگهي ٿو.,synthetic_curated
+B1_156,B1,Political & Governance,0,Hard_Negative_Critique,سموريون سياسي جماعتون جيڪڏهن گڏيل قومي معاشي چارٽر تي متفق ٿين ته غير يقيني صورتحال ختم ٿيندي.,synthetic_curated
+B1_157,B1,Political & Governance,0,Hard_Negative_Critique,آئيني ادارن جي حدن جو احترام ڪرڻ سان ئي سياسي استحڪام پيدا ٿي سگهي ٿو.,synthetic_curated
+B1_158,B1,Political & Governance,0,Hard_Negative_Critique,عوامي شڪايتن جي پورٽل تي داخل درخواستن جي وقت سر حل جي نگراني جو نظام وڌيڪ مضبوط ڪيو وڃي.,synthetic_curated
+B1_159,B1,Political & Governance,0,Hard_Negative_Critique,جيڪي تڪ ٻوڏ کان وڌيڪ متاثر ٿيا هئا، اتي متبادل رهائشي اسڪيمن جي رفتار تيز ڪرڻ جي ضرورت آهي.,synthetic_curated
+B1_160,B1,Political & Governance,0,Hard_Negative_Critique,سينيٽ ۽ اسيمبلي جي اسٽينڊنگ ڪميٽين جون گڏجاڻيون باقاعدگي سان ٿيڻ گهرجن ته جيئن کاتن جي نگراني ٿئي.,synthetic_curated
+B1_161,B1,Political & Governance,0,Benign_General,اڄ حيدرآباد ۾ مقامي حڪومت جي اختيارين ۽ واپاري تنظيمن وچ ۾ شهر جي صفائي بابت گڏجاڻي ٿي.,synthetic_curated
+B1_162,B1,Political & Governance,0,Benign_General,سنڌ اسيمبلي جي اڄوڪي اجلاس ۾ نئين تعليمي پاليسي تي پيش ڪيل بل متعلقه ڪميٽي ڏانهن اماڻيو ويو.,synthetic_curated
+B1_163,B1,Political & Governance,0,Benign_General,نوجوانن کي ووٽ جي اهميت بابت آگاهي ڏيڻ لاءِ لاڙڪاڻي يونيورسٽي ۾ سيمينار منعقد ڪيو ويو.,synthetic_curated
+B1_164,B1,Political & Governance,0,Benign_General,نئين مالي سال جي بجيٽ تي خيالن جي ڏي وٺ لاءِ معاشي ماهرن جو اجلاس ڪراچي ۾ ٿي گذريو.,synthetic_curated
+B1_165,B1,Political & Governance,0,Benign_General,سکر بئراج جي مرمت واري ڪم جو جائزو وٺڻ لاءِ آبپاشي انجنيئرن جو وفد دوري تي پهتو.,synthetic_curated
+B1_166,B1,Political & Governance,0,Benign_General,ضلعي انتظاميه اعلان ڪيو آهي ته سڀاڻي کان سمورن سرڪاري اسڪولن ۾ نوان درسي ڪتاب ورهايا ويندا.,synthetic_curated
+B1_167,B1,Political & Governance,0,Benign_General,مقامي چونڊن جي مرحلي کي پرامن بڻائڻ لاءِ سمورين پارٽين جي ضلعي اڳواڻن گڏيل پڌرائي جاري ڪئي.,synthetic_curated
+B1_168,B1,Political & Governance,0,Benign_General,نوابشاهه ۾ عورتن جي خودمختياري لاءِ حڪومتي اسڪيم تحت بلا سود قرضن جي ورهاست شروع ڪئي وئي.,synthetic_curated
+B1_169,B1,Political & Governance,0,Benign_General,اسان سڀني کي گهرجي ته ووٽ جو حق استعمال ڪندي پنهنجي علائقي جي بهتري لاءِ صحيح فيصلو ڪريون.,synthetic_curated
+B1_170,B1,Political & Governance,0,Benign_General,ڄامشوري ۾ رٿيل ترقياتي رٿائن بابت عوامي ٻڌڻي منعقد ڪئي وئي جنهن ۾ شهرين شرڪت ڪئي.,synthetic_curated
+B1_171,B1,Political & Governance,0,Benign_General,صوبائي وزير زراعت چيو آهي ته آبادگارن کي معياري ٻج فراهم ڪرڻ لاءِ ضلعي سطح تي مرڪز کولي رهيا آهيون.,synthetic_curated
+B1_172,B1,Political & Governance,0,Benign_General,جيڪب آباد ۾ پيئڻ جي صاف پاڻي جي فراهمي لاءِ نئين فلٽريشن پلانٽ جو افتتاح ڪيو ويو.,synthetic_curated
+B1_173,B1,Political & Governance,0,Benign_General,سياسي اختلاف پنهنجي جاءِ تي، پر قومي ترقي جي معاملن تي سڀني ڌرين جو گڏ ويهڻ سٺو سنوڻ آهي.,synthetic_curated
+B1_174,B1,Political & Governance,0,Benign_General,ارڙهين آئيني ترميم جي حوالي سان قانوني ماهرن جو مذاڪرو سنڌ هاءِ ڪورٽ بار روم ۾ ٿيو.,synthetic_curated
+B1_175,B1,Political & Governance,0,Benign_General,ثقافت کاتي پاران ڀٽ شاهه ۾ ميلي جي انتظامن کي حتمي شڪل ڏيڻ لاءِ اجلاس ڪوٺايو ويو.,synthetic_curated
+B1_176,B1,Political & Governance,0,Benign_General,ضلعي ڪائونسل ميرپورخاص پنهنجي سالياني ترقياتي پروگرام ۾ اسپتالن جي بهتري لاءِ فنڊ منظور ڪيا.,synthetic_curated
+B1_177,B1,Political & Governance,0,Benign_General,پرامن سياسي سرگرميون هر شهري جو آئيني حق آهن، جنهن جو سڀني کي احترام ڪرڻ گهرجي.,synthetic_curated
+B1_178,B1,Political & Governance,0,Benign_General,خيرپور جي قديم عمارتن جي بحالي واري منصوبي تي ڪم تيزي سان جاري آهي.,synthetic_curated
+B1_179,B1,Political & Governance,0,Benign_General,سنڌ حڪومت پاران سرڪاري ملازمن جي حاضري يقيني بڻائڻ لاءِ بايوميٽرڪ نظام وڌايو پيو وڃي.,synthetic_curated
+B1_180,B1,Political & Governance,0,Benign_General,بدين جي هارين لاءِ نئين زرعي آگاهي مهم شروع ڪئي وئي آهي ته جيئن پاڻي جي بچت ٿي سگهي.,synthetic_curated
+B1_181,B1,Political & Governance,0,Benign_General,اڄ اسيمبلي ۾ اپوزيشن ۽ حڪومتي ميمبرن ماحولياتي تحفظ واري قرارداد گڏجي منظور ڪئي.,synthetic_curated
+B1_182,B1,Political & Governance,0,Benign_General,شهري منصوبابندي بابت ورڪشاپ ۾ ڪراچي جي پبلڪ ٽرانسپورٽ وڌائڻ تي خيال ونڊيا ويا.,synthetic_curated
+B1_183,B1,Political & Governance,0,Benign_General,ٽنڊو محمد خان ۾ نئين لائبريري ۽ راندين جي ميدان جي تعمير لاءِ زمين مختص ڪئي وئي آهي.,synthetic_curated
+B1_184,B1,Political & Governance,0,Benign_General,اليڪشن کان اڳ ووٽر لسٽن جي درستگي لاءِ ضلعي آفيسن ۾ خاص ڊيسڪون قائم ڪيون ويون آهن.,synthetic_curated
+B1_185,B1,Political & Governance,0,Benign_General,مٽياري جي ڳوٺن ۾ شمسي توانائي ذريعي اسٽريٽ لائيٽون لڳائڻ جو منصوبو مڪمل ٿي ويو.,synthetic_curated
+B1_186,B1,Political & Governance,0,Benign_General,عوامي ڀلائي جا منصوبا تڏهن ئي ڪامياب ٿيندا جڏهن شهري به انهن جي سار سنڀال ۾ حصو وٺن.,synthetic_curated
+B1_187,B1,Political & Governance,0,Benign_General,نوشهرو فيروز ۾ ڊجيٽل لينڊ رڪارڊ سينٽر کولڻ سان زميندارن کي ڪاغذن جي سهولت ملي آهي.,synthetic_curated
+B1_188,B1,Political & Governance,0,Benign_General,ٿر ۾ برساتن کان پوءِ گاهه ۽ چاري جي صورتحال بهتر ٿيڻ تي مالوند ماڻهن خوشي جو اظهار ڪيو.,synthetic_curated
+B1_189,B1,Political & Governance,0,Benign_General,سياست ۾ برداشت ۽ دليل جي کلچر کي هٿي وٺرائڻ اسان جي سماج جي پهرين ضرورت آهي.,synthetic_curated
+B1_190,B1,Political & Governance,0,Benign_General,عمرڪوٽ ۾ تاريخي قلعي جي سياحتي سهولتن کي وڌائڻ لاءِ نوان رستا ٺاهيا پيا وڃن.,synthetic_curated
+B1_191,B1,Political & Governance,0,Benign_General,چيمبر آف ڪامرس سکر جي وفد واپاري سهولتن بابت صوبائي مشير سان تفصيلي ملاقات ڪئي.,synthetic_curated
+B1_192,B1,Political & Governance,0,Benign_General,ٻارن جي مزدوري روڪڻ لاءِ ليبر کاتي پاران مختلف ضلعن ۾ آگاهي ريليون ڪڍيون ويون.,synthetic_curated
+B1_193,B1,Political & Governance,0,Benign_General,سانگهڙ ۾ آبادگارن کي جديد آبپاشي طريقن بابت تربيت ڏيڻ لاءِ ٽن ڏينهن جو پروگرام رکيو ويو.,synthetic_curated
+B1_194,B1,Political & Governance,0,Benign_General,صوبائي محتسب جي آفيس هن مهيني شهرين جون ڪيتريون ئي انتظامي شڪايتون حل ڪري ڇڏيون.,synthetic_curated
+B1_195,B1,Political & Governance,0,Benign_General,اسان جي پارلياماني نظام کي مضبوط بڻائڻ لاءِ ووٽرن جي تعليم تمام گهڻي ضروري آهي.,synthetic_curated
+B1_196,B1,Political & Governance,0,Benign_General,قمبر شهدادڪوٽ ۾ نئين وومين ڊولپمينٽ سينٽر جي قيام سان مقامي هنرمند عورتن کي فائدو پهچندو.,synthetic_curated
+B1_197,B1,Political & Governance,0,Benign_General,اڄوڪي اجلاس ۾ اسيمبلي ميمبرن سارين جي فصل جي اگهه تي تعميري بحث ڪيو.,synthetic_curated
+B1_198,B1,Political & Governance,0,Benign_General,ٺٽي ۾ ڪينجهر ڍنڍ جي صفائي ۽ سياحن لاءِ سهولتن بابت انتظامي پلان جاري ڪيو ويو.,synthetic_curated
+B1_199,B1,Political & Governance,0,Benign_General,شهري حقن جي تنظيمن پر امن طريقي سان پنهنجون تجويزون بجيٽ ڪميٽي اڳيان پيش ڪيون.,synthetic_curated
+B1_200,B1,Political & Governance,0,Benign_General,توهان سڀني کي گهرجي ته قومي ڏينهن جي موقعي تي ملڪ جي ترقي ۽ اتحاد لاءِ دعا ڪريو.,synthetic_curated

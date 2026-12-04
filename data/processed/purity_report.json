@@ -1,0 +1,162 @@
+{
+  "input_dir": "/home/kashif-ali/Desktop/Sindhi Hate Speech/data/batches",
+  "skipped_templates": [
+    "batch_B15_hate_ext_label1_template.csv",
+    "batch_B2_direct_abuse_label1_template.csv",
+    "batch_B3_B4_B5_group_hate_label1_template.csv"
+  ],
+  "total_input_rows": 2450,
+  "total_clean_rows": 2449,
+  "total_rejected_rows": 1,
+  "overall_pass_rate": 0.9996,
+  "rejection_reasons": {
+    "REJECT_LENGTH": 1
+  },
+  "per_batch": {
+    "B1": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B10": {
+      "input_rows": 200,
+      "clean_rows": 199,
+      "rejected_rows": 1,
+      "pass_rate": 0.995,
+      "label_counts": {
+        "0": 100,
+        "1": 99
+      }
+    },
+    "B11": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B12": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B13": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B14": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B15": {
+      "input_rows": 150,
+      "clean_rows": 150,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 150
+      }
+    },
+    "B2": {
+      "input_rows": 100,
+      "clean_rows": 100,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100
+      }
+    },
+    "B3": {
+      "input_rows": 100,
+      "clean_rows": 100,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100
+      }
+    },
+    "B4": {
+      "input_rows": 100,
+      "clean_rows": 100,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100
+      }
+    },
+    "B5": {
+      "input_rows": 100,
+      "clean_rows": 100,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100
+      }
+    },
+    "B6": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B7": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "B8": {
+      "input_rows": 100,
+      "clean_rows": 100,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 50,
+        "1": 50
+      }
+    },
+    "B9": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 100,
+        "1": 100
+      }
+    }
+  }
+}

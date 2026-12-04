@@ -1,0 +1,151 @@
+id,batch_id,domain,label,subtype,text_sindhi_pa,source
+B15_L0_001,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,فيس بڪ جي ڪمينٽ سيڪشن ۾ گاريون ڏيڻ سان دليل مضبوط نٿو ٿئي، مهرباني ڪري پنهنجي ڳالهه شائستگي سان رکو.,synthetic_curated
+B15_L0_002,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,يوٽيوب وڊيو هيٺان ذاتي حملا ڪرڻ بدران موضوع تي ڳالهايو، اسان سڀني کي هڪ ٻئي جي عزت جو خيال رکڻ گهرجي.,synthetic_curated
+B15_L0_003,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ٽڪ ٽاڪ تي ماڻهن جو مذاق اڏائڻ وارا ياد رکن ته اسڪرين جي ٻئي پاسي به هڪ جيتو جاڳندو انسان ويٺو آهي.,synthetic_curated
+B15_L0_004,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ادا جيڪڏهن توهان کي ڪنهن جي راءِ پسند ناهي آئي ته اختلاف لکو، پر بيهودي زبان استعمال ڪرڻ کان پاسو ڪريو.,synthetic_curated
+B15_L0_005,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سوشل ميڊيا تي گندگي پکيڙيندڙ اڪائونٽ رڳو پنهنجي تربيت جو مظاهرو ڪن ٿا، بحث ۾ تهذيب جو دامن نه ڇڏيو.,synthetic_curated
+B15_L0_006,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪمينٽن ۾ عورتن خلاف گهٽيا جملا لکندڙن کي شرم اچڻ گهرجي، اختلاف جو مطلب اهو ناهي ته اخلاق ئي وساري ويهو.,synthetic_curated
+B15_L0_007,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڀائو جڏهن ڳالهه دليل سان کٽي سگهجي ٿي ته پوءِ تهمت ۽ گارگند جو سهارو ڇو وٺو ٿا؟,synthetic_curated
+B15_L0_008,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,توهان سڀني کان گذارش آهي ته نفرت انگيز تبصرا ڪرڻ وارن کي رپورٽ ڪريو ته جيئن اسان جو ڊجيٽل ماحول صاف رهي.,synthetic_curated
+B15_L0_009,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪنهن به ليڊر يا فنڪار سان اختلاف رکڻ توهان جو حق آهي، پر سندس گهر وارن کي گاريون ڏيڻ سراسر ناانصافي آهي.,synthetic_curated
+B15_L0_010,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هي پيج علمي بحث لاءِ ٺاهيو ويو آهي، مهرباني ڪري هتي ذاتي ڪينو ڪڍي پوسٽ جو ماحول خراب نه ڪريو.,synthetic_curated
+B15_L0_011,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اڄڪلهه فيس بڪ تي هر سنجيده پوسٽ هيٺان ٻه چار ماڻهو بغير سوچي سمجهي زهر اوڳاڇڻ اچي ويندا آهن.,synthetic_curated
+B15_L0_012,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جواب ڏيڻو آهي ته حقيقتن ۽ انگن اکرن سان ڏيو، لٺ کڻي گاريون ڏيڻ سان ڪو سچو ثابت نٿو ٿي وڃي.,synthetic_curated
+B15_L0_013,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,پيءُ ماءُ جي عزت سڀني جي هڪجهڙي هوندي آهي، ڪمينٽ ۾ ڪنهن جي ماءُ ڀيڻ جو نالو وٺڻ کان اڳ پنهنجو گهر ياد ڪريو.,synthetic_curated
+B15_L0_014,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ٽرولنگ ڪندڙ دوست هڪ منٽ لاءِ سوچين ته جيڪڏهن سندن پنهنجي تصوير تي اهڙا لفظ لکيا وڃن ته ڪيئن لڳندو.,synthetic_curated
+B15_L0_015,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,وڊيو پسند نه آئي ته اسڪرول ڪري اڳتي هليا وڃو، بلاوجه ڪنهن جي محنت تي گنديون ڳالهيون لکڻ ڪهڙي بهادري آهي؟,synthetic_curated
+B15_L0_016,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسان ته شاهه عبداللطيف ڀٽائي جي ڌرتي جا ماڻهو آهيون، جتي نفرت جي باهه تي به محبت جو پاڻي ڇڻڪيو ويندو آهي.,synthetic_curated
+B15_L0_017,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سچل سرمست جو پيغام پيار ۽ رواداري آهي، پوءِ اسان جو نوجوان آن لائين بحثن ۾ ايتري تلخي ڇو آڻي رهيو آهي؟,synthetic_curated
+B15_L0_018,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سنڌ جي سڃاڻپ مهمان نوازي ۽ نرم لهجو رهيو آهي، سوشل ميڊيا تي بدتميزي ڪري اسان پنهنجي روايت کي داغدار نه ڪريون.,synthetic_curated
+B15_L0_019,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڀٽائي سائين سيکاريو آهي ته سڀني سان نئون نينهن نڀايو، پر هتي ته هڪ معمولي اختلاف تي ماڻهو دشمن بڻجي وڃن ٿا.,synthetic_curated
+B15_L0_020,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,دل آزاري ڪنهن به مذهب يا صوفي مسلڪ ۾ جائز ناهي، پنهنجي قلم ۽ ڪي بورڊ کي امن لاءِ استعمال ڪريو.,synthetic_curated
+B15_L0_021,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسان جي بزرگن هميشه انسانيت جي عزت جو درس ڏنو آهي، ان ڪري ڪنهن به ڪمزور طبقي تي طنز ڪرڻ بند ڪريو.,synthetic_curated
+B15_L0_022,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ميٺ محبت سان ڪيل هڪ ڳالهه پٿر جهڙي دل کي به موم ڪري سگهي ٿي، جڏهن ته گار رڳو فاصلو وڌائي ٿي.,synthetic_curated
+B15_L0_023,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سنڌي ادب ۽ شاعري اسان کي برداشت سيکاري ٿي، اچو ته انهيءَ سونهري روايت کي پنهنجي انٽرنيٽ واري رويي ۾ به آڻيون.,synthetic_curated
+B15_L0_024,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سامي جا سلوڪ پڙهندڙ قوم کي گهرجي ته هو لفظن جي طاقت سمجهي ۽ ڪنهن جي دل ڏکوئڻ کان پاسو ڪري.,synthetic_curated
+B15_L0_025,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪنهن جي لهجي يا رنگ نسل تي کلڻ بجاءِ سندس انسان هجڻ جو احترام ڪريو، اهو ئي سچو سنڌي اخلاق آهي.,synthetic_curated
+B15_L0_026,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,نفرت جي ٻج مان ڪڏهن به سڪون جو فصل ناهي اڀرندو، پنهنجي پوسٽن ذريعي هم آهنگي پکيڙڻ جي ڪوشش ڪريو.,synthetic_curated
+B15_L0_027,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سنڌ صدين کان امن جو گهوارو رهي آهي، چند شرپسندن جي ڪري انٽرنيٽ تي اسان جو گڏيل چهرو خراب نه ٿيڻ گهرجي.,synthetic_curated
+B15_L0_028,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڳالهه اها ڪريو جيڪا جوڙي، اهڙي زبان نه ڳالهايو جيڪا صديون پراڻن رشتن ۾ ڏار وجهي ڇڏي.,synthetic_curated
+B15_L0_029,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هتي هر مذهب ۽ برادري جا ماڻهو برابر جا شهري آهن، تنهنڪري ڪنهن به اقليت خلاف طعنا لکڻ بند ڪريو.,synthetic_curated
+B15_L0_030,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جيڪو شخص ٻين جي عزت محفوظ رکي ٿو، سماج ۾ اصل عزت به انهيءَ کي نصيب ٿيندي آهي.,synthetic_curated
+B15_L0_031,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,گروپ ايڊمنز کي گهرجي ته جيڪي ميمبر هر پوسٽ تي گارگند ڪن ٿا تن کي فوري طور بلاڪ ڪيو وڃي.,synthetic_curated
+B15_L0_032,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اختلاف راءِ جمهوريت جي خوبصورتي آهي، پر جڏهن بحث گارين تي لهي اچي ته پوءِ سوچڻ وارا ماڻهو خاموش ٿي وڃن ٿا.,synthetic_curated
+B15_L0_033,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسان پنهنجي ٻارن کي موبائل ته ڏئي ڇڏيون ٿا، پر انهن کي آن لائين ڳالهائڻ جا ادب ۽ آداب نٿا سيکاريون.,synthetic_curated
+B15_L0_034,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪو به سچو ڪارڪن پنهنجي مخالف کي گلي محلي واري گندي زبان سان جواب ناهي ڏيندو، دليل ئي اصل هٿيار هوندو آهي.,synthetic_curated
+B15_L0_035,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,فلاڻي يوٽيوبر سان توهان کي ڪيترو به اختلاف هجي، پر ڪمينٽن ۾ سندس خاندان کي نشانو بڻائڻ انتهائي غلط رويو آهي.,synthetic_curated
+B15_L0_036,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جڏهن ڪو پڙهيو لکيو نوجوان به سوشل ميڊيا تي تشدد جي حمايت ڪري ٿو ته ڏاڍو ڏک لڳي ٿو.,synthetic_curated
+B15_L0_037,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,توهان جي لکيل هڪ زهر آلود سٽ ڪنهن نوجوان جي ذهني سڪون کي هفتن تائين تباهه ڪري سگهي ٿي.,synthetic_curated
+B15_L0_038,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,فيڪ آءِ ڊيز ٺاهي ٻين کي تنگ ڪرڻ بزدلي آهي، جيڪڏهن همت آهي ته پنهنجي اصل نالي سان سٺي تنقيد ڪريو.,synthetic_curated
+B15_L0_039,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جيڪڏهن اسان پنهنجي ڪمينٽ باڪس کي گارگند کان پاڪ نٿا رکي سگهون ته پوءِ سڌاري جون وڏيون ڳالهيون ڪرڻ بيڪار آهن.,synthetic_curated
+B15_L0_040,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هار جيت راند يا سياست جو حصو آهي، پر هر ڀيري گاريون کولي ويهي رهڻ ڪنهن به شعور جي نشاني ناهي.,synthetic_curated
+B15_L0_041,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,مهرباني ڪري ڪنهن جي بيماري، معذوري يا غربت تي ٺٺول نه ڪريو، اهو مزاح ناهي بلڪه ظلم آهي.,synthetic_curated
+B15_L0_042,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,آئون هن پوسٽ سان متفق ناهيان، پر ڪمينٽن ۾ جنهن نموني سڀني گڏجي گاريون ڏنيون آهن تنهن جي سخت مذمت ڪريان ٿو.,synthetic_curated
+B15_L0_043,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هر ماڻهو کي پنهنجي زندگي عزت سان گذارڻ جو حق آهي، ٽڪ ٽاڪ لائيو تي اچي ڪنهن کي ذليل ڪرڻ بند ڪريو.,synthetic_curated
+B15_L0_044,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سوشل ميڊيا اسان کي سکڻ ۽ ڳنڍڻ جو ذريعو مليو هو، افسوس جو ڪجهه ماڻهن ان کي لڙائي جو ميدان بڻائي ڇڏيو آهي.,synthetic_curated
+B15_L0_045,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اچو ته اڄ کان پڪو پهه ڪريون ته اسان نه ڪنهن کي گار ڏينداسين ۽ نه ئي گاريون ڏيندڙن جي واهه واهه ڪنداسين.,synthetic_curated
+B15_L0_046,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ادي توهان پنهنجو تعليمي مواد جاري رکو، ڪمينٽن ۾ بيهوده ڳالهيون ڪندڙ چند ماڻهن جي پرواهه هرگز نه ڪريو.,synthetic_curated
+B15_L0_047,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جڏهن به ڪا نياڻي آن لائين پنهنجو هنر ڏيکاري ٿي ته حوصلي افزائي بدران گهٽيا تبصرا ڪندڙن کي شرمسار ٿيڻ گهرجي.,synthetic_curated
+B15_L0_048,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,صحافي جي رپورٽ تي تنقيد ضرور ڪريو، پر کيس غدار يا بڪائو چوڻ کان اڳ ثبوت ته پيش ڪريو.,synthetic_curated
+B15_L0_049,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڀاءُ هيءَ وڊيو محنت سان ٺاهي وئي آهي، جيڪڏهن توهان کي پسند ناهي ته سٺي مشوري سان اصلاح ڪريو نه ڪي تذليل.,synthetic_curated
+B15_L0_050,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪنهن به مذهبي يا لساني گروهه تي گڏيل الزام هڻڻ بند ڪريو، هر سماج ۾ سٺا ۽ خراب ماڻهو ٻئي هوندا آهن.,synthetic_curated
+B15_L0_051,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اوهان سڀ پنهنجي گهرن ۾ ويهي ٻين جي پگڙي اڇلايو ٿا، ڇا اهو ئي اسان جي سنڌي ثقافت اسان کي سيکاريو آهي؟,synthetic_curated
+B15_L0_052,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,مان توهان جي راءِ کان بلڪل الڳ سوچيان ٿو، تنهن هوندي به توهان کي گاريون ڏيندڙن خلاف توهان سان گڏ بيٺو آهيان.,synthetic_curated
+B15_L0_053,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,لفظن جو زخم تلوار جي زخم کان وڌيڪ گهرو هوندو آهي، تنهنڪري پوسٽ بٽڻ دٻائڻ کان اڳ ٻه ڀيرا سوچي وٺو.,synthetic_curated
+B15_L0_054,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,انٽرنيٽ تي بهادري ڏيکارڻ آسان آهي، پر اصل انسانيت اها آهي جو غصي ۾ به زبان کي قابو ۾ رکيو وڃي.,synthetic_curated
+B15_L0_055,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪراچي کان ڪشمور تائين سڀ ماڻهو هڪ ٻئي جا ڀائر آهن، اسان کي ورهائڻ واري هر نفرت آميز مهم کي رد ڪرڻ گهرجي.,synthetic_curated
+B15_L0_056,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,نئين نسل کي ڊجيٽل اخلاقيات سکڻ جي سخت ضرورت آهي ته جيئن آن لائين هراساني جو خاتمو اچي سگهي.,synthetic_curated
+B15_L0_057,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,توهان جي کل مذاق ڪنهن لاءِ شديد ذهني تڪليف جو سبب بڻجي سگهي ٿي، خدارا حدن اندر رهي تبصرو ڪريو.,synthetic_curated
+B15_L0_058,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,پوسٽ هيٺان مذهب جو نالو کڻي ٻين کي ڪافر چوڻ يا ڌمڪيون ڏيڻ تمام خطرناڪ رجحان آهي، ان کي روڪڻو پوندو.,synthetic_curated
+B15_L0_059,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسان کي گهرجي ته جتي به ڪو ٽرول ڪنهن معصوم صارف کي تنگ ڪري، اتي سڀ گڏجي عزت سان جواب ڏيون.,synthetic_curated
+B15_L0_060,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ٻين جا عيب ڳولڻ بدران پنهنجي ڪردار تي نظر وجهو، شايد پوءِ توهان کي ڪمينٽن ۾ گند لکڻ جو وقت ئي نه ملي.,synthetic_curated
+B15_L0_061,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جيڪو پاڻ عزت نٿو ڪري سگهي، اهو ٻين کان عزت جي اميد ڪيئن رکي سگهي ٿو؟,synthetic_curated
+B15_L0_062,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,يوٽيوب چينلن کي گهرجي ته اهڙن ماڻهن جا ڪمينٽ فلٽر ڪن جيڪي هر وقت تشدد ۽ نفرت ڀڙڪائين ٿا.,synthetic_curated
+B15_L0_063,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,توهان سڀني دوستن کي عرض آهي ته لساني تعصب پکيڙيندڙ پوسٽون شيئر نه ڪريو، اهو اسان سڀني لاءِ نقصانڪار آهي.,synthetic_curated
+B15_L0_064,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,سچ چوڻ جو مطلب بدزباني ڪرڻ هرگز ناهي، تلخ حقيقت به نرم ۽ مدلل انداز ۾ بيان ڪري سگهجي ٿي.,synthetic_curated
+B15_L0_065,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,ڪنهن به ڇوڪري جي وڊيو تي گندي نظر رکندڙ ۽ بيهودا جملا لکندڙ ماڻهو پنهنجي ذهني بيماري ظاهر ڪن ٿا.,synthetic_curated
+B15_L0_066,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسان جو معاشرو اڳ ئي ڪيترن ئي مسئلن جو شڪار آهي، هاڻي سوشل ميڊيا تي هڪ ٻئي جو خون خشڪ ڪرڻ بند ڪريو.,synthetic_curated
+B15_L0_067,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,جڏهن ٻه ماڻهو سليقي سان بحث ڪن ٿا ته پڙهندڙن کي به ڪجهه سکڻ لاءِ ملندو آهي، گارين مان ڪجهه ناهي ورڻو.,synthetic_curated
+B15_L0_068,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,غلط ڳالهه تي ٽوڪڻ سٺو عمل آهي، پر تنقيد جو مقصد اصلاح هئڻ گهرجي نه ڪي ڪنهن کي نيچو ڏيکارڻ.,synthetic_curated
+B15_L0_069,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,پنهنجي اڪائونٽ تان ڪوڙيون خبرون ۽ بدنامي وارا ميمز هلائڻ بند ڪريو، افواهه پکيڙڻ پڻ هڪ وڏو گناهه آهي.,synthetic_curated
+B15_L0_070,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هر ڳالهه ۾ ماڻهن جي ذات پات کي وچ ۾ آڻڻ جهالت آهي، انسان جي پرک سندس عملن مان ٿيندي آهي.,synthetic_curated
+B15_L0_071,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,اسٽيج تي يا ڪيمرا اڳيان غلطي سڀني کان ٿي سگهي ٿي، ان تي تعميري راءِ ڏيو نه ڪي لائين لڳائي گاريون ڏيو.,synthetic_curated
+B15_L0_072,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,هي جيڪي به ماڻهو ڪمينٽن ۾ هڪ ٻئي کي ماري ڇڏڻ جون ڌمڪيون ڏين ٿا، قانون کي انهن خلاف ڪارروائي ڪرڻ گهرجي.,synthetic_curated
+B15_L0_073,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,خوش اخلاقي ڪا مهانگي شيءِ ناهي، بس ٿورو صبر ۽ ٻئي جي احساسن جو خيال رکڻ سکڻو پوندو آهي.,synthetic_curated
+B15_L0_074,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,توهان جيتري طاقت نفرت پکيڙڻ تي لڳايو ٿا، جيڪڏهن ان جو اڌ به تعليم ۽ ڀلائي تي لڳايو ته سنڌ سنورجي وڃي.,synthetic_curated
+B15_L0_075,B15,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,آخر ۾ سڀني کي هڪ ئي گذارش ته اختلاف ڪريو، تنقيد ڪريو، پر انسانيت جي ليڪ هرگز پار نه ڪريو.,synthetic_curated
+B15_L0_076,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڪراچي جي لياري ۽ ملير وارن علائقن ۾ پيئڻ جو صاف پاڻي اڻلڀ آهي، پر انتظاميه رڳو واعدن تي گذارو پئي ڪري.,synthetic_curated
+B15_L0_077,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شهر قائد جا روڊ برساتن کان پوءِ کڏن ۾ تبديل ٿي ويا آهن، اسان ٽيڪس ڀري ڀري ٿڪجي پيا آهيون پر سهولتون زيرو آهن.,synthetic_curated
+B15_L0_078,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڪي اليڪٽرڪ جي غير اعلاني لوڊشيڊنگ ڪراچي جي پورهيتن جو جيئڻ جنجال ڪري ڇڏيو آهي، بل وڌن پيا پر بجلي غائب رهي ٿي.,synthetic_curated
+B15_L0_079,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڪراچي ۾ اسٽريٽ ڪرائم ايترو وڌي ويو آهي جو شهري شام جو گهر کان ٻاهر نڪرڻ مهل به ڊڄن ٿا، پوليس ڪٿي ستل آهي؟,synthetic_curated
+B15_L0_080,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٽينڪر مافيا کي کلي ڇوٽ مليل آهي جڏهن ته سرڪاري لائينن ۾ مهينن کان پاڻي جو هڪ ڦڙو به ناهي آيو.,synthetic_curated
+B15_L0_081,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شاهراهه فيصل کان سواءِ باقي ڪراچي جا گهٽا گندگي ۽ اٿلندڙ گٽرن هيٺ دٻيل آهن، بلدياتي ادارا مڪمل ناڪام ٿي چڪا آهن.,synthetic_curated
+B15_L0_082,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,منگهوپير ۽ اورنگي ٽائون جي عوام کي پبلڪ ٽرانسپورٽ نه ملڻ سبب روزانو مهانگن رڪشن ۾ ڌڪا کائڻا پون ٿا.,synthetic_curated
+B15_L0_083,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڪراچي جي سرڪاري اسپتالن ۾ دوائن جي کوٽ سبب غريب مريض خانگي ليبارٽرين جا ڳرا بل ڀرڻ تي مجبور آهن.,synthetic_curated
+B15_L0_084,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شاپنگ مالز ته روز نوان ٺهن ٿا، پر ڪراچي جي ٻارن لاءِ سرڪاري راند جا ميدان ۽ پارڪ تباهه حال پيا آهن.,synthetic_curated
+B15_L0_085,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,حيدرآباد جي قاسم آباد واري علائقي ۾ سيوريج جو نظام مڪمل طور ويهي رهيو آهي، گندو پاڻي گهرن اندر داخل پيو ٿئي.,synthetic_curated
+B15_L0_086,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,لطيف آباد جي روڊن تي کوٽيل کڏن کي مهينا گذري ويا پر ڪو عملدار مرمت ڪرڻ لاءِ تيار ناهي، ٽريفڪ جام معمول بڻجي ويو.,synthetic_curated
+B15_L0_087,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,واسا حيدرآباد پنهنجا بل ته وقت سر موڪلي ٿو، پر نلڪن مان مٽي مليل پاڻي اچي رهيو آهي جيڪو بيماريون پکيڙي ٿو.,synthetic_curated
+B15_L0_088,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,حيسڪو طرفان گرمين ۾ ڪلاڪن جا ڪلاڪ بجلي بند رکڻ حيدرآباد جي مزدورن ۽ شاگردن سان کليل ظلم آهي.,synthetic_curated
+B15_L0_089,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڦليلي واهه ۾ گندگي ۽ ڪيميائي پاڻي وجهڻ بند ڪيو وڃي، انتظاميه جي غفلت سڄي شهر جي صحت داءُ تي لڳائي ڇڏي آهي.,synthetic_curated
+B15_L0_090,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,حيدرآباد جي سول اسپتال ۾ ايمرجنسي سهولتون بهتر ڪرڻ بدران فنڊ ڪاغذن ۾ خرچ ڏيکاريا وڃن ٿا.,synthetic_curated
+B15_L0_091,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شهر جي مک بازارن ۾ قبضن سبب ايمبولينس لاءِ به رستو نٿو بچي، ٽريفڪ انتظاميه رڳو موٽرسائيڪل وارن جا چالان ڪٽيندي رهي ٿي.,synthetic_curated
+B15_L0_092,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,قاسم آباد جي سرڪاري اسڪولن جون ڇتيون ڪرڻ واريون آهن، تعليم کاتو خبر ناهي ڪهڙي خواب غفلت ۾ سمهي پيو آهي.,synthetic_curated
+B15_L0_093,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,حيدرآباد جي صنعتي علائقي سائيٽ مان نڪرندڙ گندو دونهون ۽ ڪچرو مقامي رهواسين لاءِ ساهه جون بيماريون پيدا ڪري رهيو آهي.,synthetic_curated
+B15_L0_094,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سکر بئراج جي دروازن جي مرمت ۾ دير اسان جي سڄي زرعي معيشت لاءِ خطرو آهي، لاڳاپيل وزارت فوري جواب ڏئي.,synthetic_curated
+B15_L0_095,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,روهڙي ۽ سکر شهر ۾ صفائي جو حال ايترو خراب آهي جو هر چوڪ تي ڪچري جا ڍير لڳل نظر اچن ٿا.,synthetic_curated
+B15_L0_096,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سکر جي شديد گرمي ۾ ٻارهن ڪلاڪ لوڊشيڊنگ ڪرڻ انساني حقن جي خلاف ورزي آهي، بجلي جا بل به چوٽ چڙهي ويا آهن.,synthetic_curated
+B15_L0_097,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سکر جي سول اسپتال ۾ ڊاڪٽرن جي غير حاضري ۽ دوائن جي کوٽ غريب مريضن جي تڪليف وڌائي ڇڏي آهي.,synthetic_curated
+B15_L0_098,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,بند روڊ ۽ باءِ پاس جي تباهه حالي سبب روزانو حادثا پيا ٿين، پر ضلعي انتظاميه اکيون پوري ويٺي آهي.,synthetic_curated
+B15_L0_099,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سکر ۾ پيئڻ جي پاڻي جا فلٽر پلانٽ سالن کان بند پيا آهن، سرڪاري خزاني جو پئسو آخر ڪٿي خرچ ٿي رهيو آهي؟,synthetic_curated
+B15_L0_100,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سکر ميونسپل ڪارپوريشن رڳو پگهارون کڻڻ تائين محدود آهي، گهٽين مان برساتي پاڻي نيڪال ڪرڻ وارو ڪو ناهي.,synthetic_curated
+B15_L0_101,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور روڊ کان سکر ايندي روڊ جي ٻنهي پاسن کان قبضا هٽائڻ ۾ انتظاميه مڪمل طور بيوس نظر اچي ٿي.,synthetic_curated
+B15_L0_102,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,لاڙڪاڻي جي چانڊڪا ميڊيڪل اسپتال ۾ مريضن کي بسترن بدران زمين تي لٽايو پيو وڃي، هي صحت جي کاتي جي وڏي ناڪامي آهي.,synthetic_curated
+B15_L0_103,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٿوري برسات کان پوءِ لاڙڪاڻو شهر تلاءُ جو منظر پيش ڪندو آهي، نالين جي صفائي نه ٿيڻ سبب گندگي گهرن ۾ گهڙي ٿي.,synthetic_curated
+B15_L0_104,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,لاڙڪاڻي جي تاريخي اهميت جي باوجود هتي ريلوي اسٽيشن ۽ بس اڏي جي حالت انتهائي ابتر آهي.,synthetic_curated
+B15_L0_105,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,يونيورسٽين ۽ ڪاليجن ۾ وقت سر نتيجا نه اچڻ سبب لاڙڪاڻي جي شاگردن جو قيمتي سال ضايع ٿي رهيو آهي.,synthetic_curated
+B15_L0_106,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شهر ۾ مهانگائي ۽ منافعي خوري عروج تي آهي، پر پرائيس ڪنٽرول ڪميٽيون رڳو فوٽو سيشن تائين محدود آهن.,synthetic_curated
+B15_L0_107,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,لاڙڪاڻي جي ڳوٺاڻن رستن جي حالت ايتري خراب آهي جو هارين کي پنهنجو فصل منڊي تائين آڻڻ ۾ ڏکيائي پيش اچي ٿي.,synthetic_curated
+B15_L0_108,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ميونسپل پاران صفائي جا نوان واعدا هر ڀيري ڪيا وڃن ٿا، پر لاڙڪاڻي جا مکيه بازار اڃا به مٽي ۽ دونهين ۾ وڪوڙيل آهن.,synthetic_curated
+B15_L0_109,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,جيڪڏهن وڏن شهرن ۾ به پيئڻ جو صاف پاڻي ميسر ناهي ته پوءِ ترقياتي منصوبن جا اشتهار هلائڻ بند ڪيا وڃن.,synthetic_curated
+B15_L0_110,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٿرپارڪر جي ڳوٺن ۾ پيئڻ جي پاڻي لاءِ لڳايل اڪثر آر او پلانٽ خراب پيا آهن، مائرون اڃا به ميلن تائين پاڻي ڀرڻ وڃن ٿيون.,synthetic_curated
+B15_L0_111,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,مٺي ۽ اسلام ڪوٽ جي اسپتالن ۾ ٻارن جي علاج جون سهولتون اڃا به اڻپوريون آهن، وڏا دعوا رڳو اخبارن تائين محدود آهن.,synthetic_curated
+B15_L0_112,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٿر مان کوئلي جا منصوبا ته هلي رهيا آهن، پر مقامي پڙهيل لکيل نوجوانن کي روزگار ۾ ترجيح ڇو نٿي ڏني وڃي؟,synthetic_curated
+B15_L0_113,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ننگرپارڪر جي خوبصورت پهاڙن ۽ رستن جي حفاظت تي ڪو ڌيان ناهي، سياحت جي نالي تي رڳو بيان بازي هلندي رهي ٿي.,synthetic_curated
+B15_L0_114,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٿر جي غريب مالدارن لاءِ گاهه ۽ چاري جي کوٽ سبب مال مرڻ لڳو آهي، پر لائيو اسٽاڪ کاتو خاموش تماشائي بڻيل آهي.,synthetic_curated
+B15_L0_115,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ڊيپلو ۽ ڇاڇرو جي ڪيترن ئي اسڪولن ۾ استاد ئي نٿا اچن، ٻارن جو مستقبل اونداهي ۾ ڌڪيو پيو وڃي.,synthetic_curated
+B15_L0_116,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٿر ۾ بجلي جي تارن جو ڄار ايترو پراڻو آهي جو معمولي هوا سان ٽٽي پوي ٿو ۽ ڳوٺ هفتن تائين اوندهه ۾ رهن ٿا.,synthetic_curated
+B15_L0_117,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,مقامي وسيلن مان نڪرندڙ آمدني جو حصو پهرين ٿر جي صحت ۽ تعليم تي خرچ ٿيڻ گهرجي، اهو هتان جي عوام جو حق آهي.,synthetic_curated
+B15_L0_118,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,بدين جي ساحلي پٽي تي سمنڊ زمينون کائي رهيو آهي، پر ٻيڙا ۽ بند مضبوط ڪرڻ لاءِ ڪا سنجيده رٿابندي نظر نٿي اچي.,synthetic_curated
+B15_L0_119,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,پڇڙي جي آبادگارن کي بدين ۾ ساريون پوکڻ لاءِ پورو پاڻي نٿو ملي، جڏهن ته بااثر ماڻهو پاڻي چوري ڪن پيا.,synthetic_curated
+B15_L0_120,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,بدين شهر ۾ کاري پاڻي سبب ماڻهو پيٽ ۽ چمڙي جي بيمارين ۾ مبتلا آهن، صاف پاڻي جا منصوبا ڪاغذن ۾ گم آهن.,synthetic_curated
+B15_L0_121,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ٽنڊو باگو ۽ گولاڙچي جا روڊ مڪمل طور ٽٽي چڪا آهن، مريضن کي اسپتال پهچائڻ دوران رستي ۾ ئي حالت خراب ٿي وڃي ٿي.,synthetic_curated
+B15_L0_122,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,بدين جي ماهيگيرن جا روزگار تباهه ٿي رهيا آهن، سرڪار پاران متبادل سهولتون نه ملڻ سبب فاقا ڪشي وڌي رهي آهي.,synthetic_curated
+B15_L0_123,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سيم نالي جي صفائي نه ٿيڻ ڪري بدين جون هزارين ايڪڙ زرعي زمينون بنجر بڻجي رهيون آهن، آبپاشي کاتو ڪٿي آهي؟,synthetic_curated
+B15_L0_124,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,بدين جي ضلعي اسپتال ۾ جديد مشينري خراب پئي آهي ۽ مريضن کي علاج لاءِ حيدرآباد ريفر ڪري جان ڇڏائي وڃي ٿي.,synthetic_curated
+B15_L0_125,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,کاڌ خوراڪ جي شين جا اگهه بدين ۾ آسمان سان ڳالهيون ڪن پيا، مزدور طبقو ٻه وقت جي ماني لاءِ پريشان آهي.,synthetic_curated
+B15_L0_126,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,نوابشاهه جي شگر ملن پاران آبادگارن جا اربين رپيا روڪي رکڻ هارين جو معاشي قتل آهي، انتظاميه نوٽيس ڇو نٿي وٺي؟,synthetic_curated
+B15_L0_127,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,پيپلز ميڊيڪل اسپتال نوابشاهه تي سڄي خطي جو بار آهي، پر هتي ٽيسٽن جون مفت سهولتون ۽ دوائون اڪثر غائب هونديون آهن.,synthetic_curated
+B15_L0_128,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,نوابشاهه شهر جي سڪرنڊ روڊ تي ايترو رش ۽ بدانتظامي آهي جو پنجن منٽن جو سفر اڌ ڪلاڪ ۾ طئي ٿئي ٿو.,synthetic_curated
+B15_L0_129,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شهيد بينظيرآباد ضلعي ۾ بوگس اسڪولن ۽ غير حاضر استادن خلاف حقيقي ڪارروائي کان سواءِ تعليم بهتر نٿي ٿي سگهي.,synthetic_curated
+B15_L0_130,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,نوابشاهه ۾ گئس جو پريشر صبح شام غائب هجڻ سبب گهرو عورتن لاءِ ماني پچائڻ به عذاب بڻجي ويو آهي.,synthetic_curated
+B15_L0_131,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,قاضي احمد ۽ دوڙ جي علائقن ۾ تيز لوڊشيڊنگ زرعي ٽيوب ويلن ۽ فصلن کي سخت نقصان پهچائي رهي آهي.,synthetic_curated
+B15_L0_132,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,نوابشاهه ميونسپل انتظاميه رڳو خاص روڊن تي صفائي ڪرائي ٿي، غريب بستيون اڃا تائين گندگي جي ور چڙهيل آهن.,synthetic_curated
+B15_L0_133,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ضلعو اهم سياسي مرڪز هجڻ باوجود نوابشاهه جي نوجوانن لاءِ سرڪاري روزگار ۽ هنر سکڻ جا ادارا نه هجڻ برابر آهن.,synthetic_curated
+B15_L0_134,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,خيرپور جي کجور جي باغن کي تباهي کان بچائڻ لاءِ زرعي ماهر ۽ سستي دوائون نه ڏيڻ آبادگارن سان سراسر زيادتي آهي.,synthetic_curated
+B15_L0_135,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,ميرواهه ۽ روهڙي ڪئنال مان وهندڙ پاڻي خيرپور جي ڪيترن ئي شاخن تائين وقت سر نٿو پهچي، جنهن سان فصل سڪن پيا.,synthetic_curated
+B15_L0_136,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,گمبٽ ۽ ڪوٽ ڏيجي جا اندروني رستا کڏن سبب حادثن جو گهر بڻجي ويا آهن، تعميرات کاتو رڳو ٺيڪا ورهائڻ ۾ مصروف آهي.,synthetic_curated
+B15_L0_137,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,خيرپور ۾ شاهه عبداللطيف يونيورسٽي جا شاگرد هاسٽل ۽ ٽرانسپورٽ جي کوٽ خلاف احتجاج ڪن پيا پر ڪير به ٻڌڻ لاءِ تيار ناهي.,synthetic_curated
+B15_L0_138,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,خيرپور جي ڳوٺن ۾ بنيادي صحت مرڪزن کي تالا لڳل آهن، معمولي علاج لاءِ به ماڻهن کي شهر ڀڄڻو پوي ٿو.,synthetic_curated
+B15_L0_139,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,کجور جي فصل تي پيل مزدورن کي مناسب اجرت نٿي ملي ۽ مٿان منڊي جا اگهه به هارين کي ٻوڙي ڇڏين ٿا.,synthetic_curated
+B15_L0_140,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,خيرپور شهر جي گهٽين ۾ مٺي پاڻي جون پائپ لائينون ٽٽل هجڻ ڪري گندو پاڻي ملي اچي ٿو، انتظاميه فوري توجهه ڏئي.,synthetic_curated
+B15_L0_141,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,تعليم يافته نوجوان ڊگريون هٿن ۾ کڻي خيرپور جي روڊن تي دربدر آهن، ميرٽ جي لتاڙ هاڻي بند ٿيڻ گهرجي.,synthetic_curated
+B15_L0_142,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,گمبٽ جي روڊن تي اسٽريٽ لائيٽون نه هجڻ سبب رات جو سفر غير محفوظ بڻجي ويو آهي، بلدياتي فنڊ ڪيڏانهن ويا؟,synthetic_curated
+B15_L0_143,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور ۾ امن امان جي بگڙيل صورتحال واپارين ۽ عام شهرين جي ننڊ حرام ڪري ڇڏي آهي، پوليس رڳو ناڪن تائين محدود آهي.,synthetic_curated
+B15_L0_144,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور جا قديمي ۽ تاريخي عمارتي ورثا لاپرواهي سبب ڊهي رهيا آهن، ثقافت کاتي کي فوري بچاءُ جا قدم کڻڻ گهرجن.,synthetic_curated
+B15_L0_145,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,لکي در ۽ هاٿي در جي چوڌاري گندي پاڻي جا تلاءَ بيٺل آهن، شڪارپور جي بلدياتي انتظاميه مڪمل ناڪام ثابت ٿي آهي.,synthetic_curated
+B15_L0_146,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور سکر هاءِ وي تي ڦرن جون وارداتون روز جو معمول بڻجي ويون آهن، مسافر خوف جي فضا ۾ سفر ڪرڻ تي مجبور آهن.,synthetic_curated
+B15_L0_147,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور جي سول اسپتال ۾ ليڊي ڊاڪٽرن جي کوٽ سبب ٻهراڙي جون مائرون تمام گهڻيون تڪليفون سهي رهيون آهن.,synthetic_curated
+B15_L0_148,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,جيڪب آباد ۽ شڪارپور جي بارڊر واري پٽي تي تعليم جو معيار زوال پذير آهي، پر چونڊيل نمائندن کي ڪا پرواهه ناهي.,synthetic_curated
+B15_L0_149,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,شڪارپور ۾ پيئڻ جي پاڻي ۽ ڊرينيج لاءِ رکيل ڪروڙين رپين جا فنڊ ڪٿي لڳا، عوام کي ان جو شفاف حساب گهرجي.,synthetic_curated
+B15_L0_150,B15,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,سنڌ جي سڀني ضلعن ۾ مقامي حڪومتن کي بااختيار بڻائڻ کان سواءِ نه روڊ ٺهندا ۽ نه ئي گهٽين مان گندگي ختم ٿيندي.,synthetic_curated

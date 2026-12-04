@@ -1,0 +1,101 @@
+id,batch_id,domain,label,subtype,text_sindhi_pa,source
+B8_001,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,واهه سائين، پاڻ ته پنجن سالن ۾ هڪ سر به نه رکي اٿو ۽ دعوائون پيرس جهڙا شهر ٺاهڻ جون پيا ڪيو!,synthetic_curated
+B8_002,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,اڳي چوندا هئا ته کوهه ۾ پوي سو ڪڍي، پر هتي ته سڄو سارو ڳوٺ ئي پاڻ کوهه کوٽي رهيو آهي.,synthetic_curated
+B8_003,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,سچ چيو اٿن ته کير پيئڻ واري ٻلي به هاڻي اکيون ٻوٽي پاڻ کي پرهيزگار سمجهڻ لڳي آهي.,synthetic_curated
+B8_004,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ماشاءَالله، جنهن کي پنهنجي کيسي ڀرڻ کان سواءِ ڪو ٻيو سبق ياد ناهي، اهو اڄ اسان کي امانتداريءَ جا ليڪچر پيو ڏئي.,synthetic_curated
+B8_005,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,هونئن ته سڀ ڪم وقت تي ٿيندا آهن، بس اسان وٽ گهڙيال رڳو صاحباڻن جي آرام لاءِ هلندا آهن.,synthetic_curated
+B8_006,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,پنهنجي منهن ميان مٺو بڻجڻ ۾ ته توهان جو ڪو ثاني ئي ناهي، حالانڪه پوري محلي کي تنهنجي لياقت جي خبر آهي.,synthetic_curated
+B8_007,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڀلو ٿيو جو اوهان اڳواڻي سنڀالي، نه ته اسان کي ڪيئن خبر پوي ها ته ناڪامي به ايتري شان سان حاصل ڪبي آهي.,synthetic_curated
+B8_008,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,چور مچائي شور وارو مثال ته ٻڌو هو، پر اڄ پهريون ڀيرو پاڻمرادو چوري ڪري سڀني کان وڏو احتجاج ڪندي ڏٺو.,synthetic_curated
+B8_009,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,خالي ڀانڊو گهڻو وڄي، هي سڄو ڏينهن وڏن لفظن جو ڍير لڳائڻ وارا به ڪم مهل گم ٿي ويندا آهن.,synthetic_curated
+B8_010,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ٻاهران اهڙي شريفي ڏيکاري ٿو ڄڻ گاهه به پٽ تان نه لتاڙيو هجيس، اندران سڄو شهر هڙپ ڪري ويٺو آهي.,synthetic_curated
+B8_011,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,توهان جي محنت تي ته ٽائيمس ميگزين جو ڪور به گهٽ آهي، سڄو هفتو ٻه ڪلاڪ آفيس اچڻ ڪو سولو ڪم ناهي!,synthetic_curated
+B8_012,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,سچ پڇو ته اٺ تي چڙهي به ڪتو چڪ پائي ته نصيب جو ڏوهه ناهي، پر اسان وٽ اٺ به پنڪچر ٿي پيا آهن.,synthetic_curated
+B8_013,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,جيڏو منهن تيڏو چماٽ، جيترو وڏو عهدو اوترو ئي وڏو بهانو ٺاهڻ ۾ ماهر آهي هي صاحب.,synthetic_curated
+B8_014,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,نئون مولو ۽ روز نئون بسم الله، جڏهن ڪرسي ملي وئي ته پراڻا سڀ وعدا پاڻيءَ تي لکيل نڪتا.,synthetic_curated
+B8_015,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,هڪ مياڻ ۾ ٻه تراريون ته نٿيون ماپي سگهن، پر هتي ته هر چوڪ تي پاڻ کي سڪندر سمجهڻ وارا گهٽ ناهن.,synthetic_curated
+B8_016,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,توهان جهڙن عقلمندن جي هوندي دشمنن جي ڪهڙي ضرورت آهي، پاڻ ئي پنهنجي ٻيڙيءَ ۾ سوراخ ڪرڻ لاءِ ڪافي آهيو.,synthetic_curated
+B8_017,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڏيئو کڻي ڏينهن جو ڳولجي تڏهن به هن جي ڪيل ڪمن مان هڪ به سچو ڪم هٿ نه اچي.,synthetic_curated
+B8_018,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,شاباش! غريبن جو حق ماري هاڻي صدقي جي ديڳ چاڙهي پاڻ کي سخي سڏائڻ به وڏو هنر آهي.,synthetic_curated
+B8_019,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,جيڪي مڇر ماري نٿا سگهن سي وري شينهن جي شڪار جا قصا ٻڌائي سڄي اوطاق کي حيران پيا ڪن.,synthetic_curated
+B8_020,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,اسان جو نظام ايترو ته تيز آهي جو فائل هڪ ميز کان ٻئي ميز تائين پهچندي پهچندي پوري صدي گذري وڃي ٿي.,synthetic_curated
+B8_021,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,واهه جو انصاف آهي! هتي وڏو ماڻهو قانون ٽوڙي ته سهولتڪار ۽ غريب ساهه کڻي ته ڏوهاري.,synthetic_curated
+B8_022,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ٻلي کي خواب ۾ به ڇڇڙا نظر ايندا آهن، هي ڪرسيءَ جو بکيو اڄ به رڳو پنهنجي فائدي جا سپنا ڏسي پيو.,synthetic_curated
+B8_023,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,تنهنجي وفاداريءَ جو ته پورو ملڪ قائل آهي، جيڏانهن هوا لڳي اوڏانهن جهنڊو بدلائي وٺندو آهين.,synthetic_curated
+B8_024,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,اها ڪهڙي ڪرامت آهي جو هر مهيني نئون بجيٽ منظور ٿئي ٿو پر گهٽيءَ جي نالي اڃا تائين نه سڪي.,synthetic_curated
+B8_025,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ها ها، بلڪل توهان ئي اڪيلا مسيحا آهيو، باقي سڄي دنيا ته رڳو توهان جي تاڙي وڄائڻ لاءِ پيدا ٿي آهي.,synthetic_curated
+B8_026,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڪوڙن جا پير ناهن هوندا، پر اسان جي ليڊرن ته ڪوڙن کي به جهاز جا پر لڳائي ڇڏيا آهن.,synthetic_curated
+B8_027,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڳالهه ڪندو آهي ته ڄڻ ماکي پئي وهندي هجي، پر عمل مهل کٽو ليمون به شرمندو ٿي وڃي.,synthetic_curated
+B8_028,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,انڌن جي شهر ۾ آئينو وڪڻڻ نڪتو آهين، هتي سچ جي قيمت رڳو ڌڪا ۽ طعنا آهي.,synthetic_curated
+B8_029,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,هزارين ماڻهو لائيٽ کانسواءِ سمهن ٿا ۽ وزير صاحب چوي ٿو ته موسم تمام خوشگوار ٿي وئي آهي، واهه جي همدردي!,synthetic_curated
+B8_030,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,جيڪو پنهنجي گهر جو دروازو نٿو سنڀالي سگهي، اهو هاڻي سڄي شهر جي چوڪيداريءَ جون ڊاڙون پيو هڻي.,synthetic_curated
+B8_031,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڪڏهن ڪڏهن لڳي ٿو ته هي صاحب جڏهن سچ ڳالهائيندو ته شايد ٻاهر برف باري شروع ٿي ويندي.,synthetic_curated
+B8_032,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,گدڙ جڏهن شهر ڏانهن ڀڄي ته سمجهو ٻيلي ۾ حڪومت ڪرڻ جو خواب ڏسي آيو آهي.,synthetic_curated
+B8_033,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,توهان جي پاليسي واقعي لاجواب آهي، مريض کي بچائڻ بدران بيماريءَ جو ئي نالو مٽائي ڇڏيو اٿو!,synthetic_curated
+B8_034,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ايتري ته عاجزي ڏيکاري ٿو جو سلام به ڪئميرا آن هجڻ کان پوءِ ڪندو آهي.,synthetic_curated
+B8_035,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,سئو ڪوئا کائي ٻلي حج تي هلي، سڄي زندگي رشوت کائي هاڻي ريٽائرمينٽ کان پوءِ وعظ نصيحت شروع ڪئي اٿس.,synthetic_curated
+B8_036,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,پاڻيءَ ۾ رهي واڳونءَ سان وير ناهي رکبو، پر هتي ته واڳون پاڻ کي پاڻيءَ جو محافظ سڏائي رهيا آهن.,synthetic_curated
+B8_037,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,هر ڳالهه ۾ اڳڀرو، پر جتي کيسي مان هڪ رپيو ڪڍڻ جو وارو اچي ته اتي سڀني کان پٺيان لڪي وڃي.,synthetic_curated
+B8_038,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,جيڪا ڪارڪردگي ڪاغذن تي آهي، ڪاش ان جو ڏهون حصو به اسان جي اکين آڏو نظر اچي ها!,synthetic_curated
+B8_039,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ماڻهن کي چوي ٿو ته صبر ڪريو آسمان مان مدد لهندي، پاڻ زمين جا سڀ پلاٽ پنهنجي نالي ڪري ويٺو آهي.,synthetic_curated
+B8_040,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,اهڙا دوست هجن ته رڳو دعوتن ۾ ايندا، ۽ جڏهن مشڪل پوندي ته فون به بند ملندو.,synthetic_curated
+B8_041,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,مفت جو مشورو آهي، جيڪڏهن ڳالهائڻ سان پل بندا هجن ها ته هاڻي تائين سنڌو درياهه مٿان سون جو پل هجي ها.,synthetic_curated
+B8_042,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,واهه سائين، ناڪاميءَ کي به اهڙو سهڻو نالو ڏنو اٿو جو پڙهي خود ناڪامي به شرمسار ٿي وئي هوندي.,synthetic_curated
+B8_043,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ٻاهرين ملڪ جا دورا اهڙا ڪري ٿو ڄڻ سڄي دنيا جون مشڪلاتون هوٽلن جي بلن ۾ حل ٿي وينديون.,synthetic_curated
+B8_044,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,عقل وڏو نه ڀينس وڏي، بس طاقت هٿ ۾ اچڻ جي دير آهي، پوءِ هر بي تڪي ڳالهه قانون بڻجي وڃي ٿي.,synthetic_curated
+B8_045,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,مٽيءَ جا ڍڳ وڪڻي سون جا قيمتي محلات اڏيندڙ هاڻي غريبن کي قناعت جو درس ڏئي رهيا آهن.,synthetic_curated
+B8_046,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,توهان جي شفافيت ته شيشي وانگر آهي، جنهن جي پٺيان هر ڪو صرف توهان جو پنهنجو عڪس ئي ڏسي ٿو.,synthetic_curated
+B8_047,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,جڏهن ڪو چوي ته مان هي ڪم صرف قوم جي ڀلائيءَ لاءِ پيو ڪريان، ته سمجهو ڪنهن نئين بل جي تياري آهي.,synthetic_curated
+B8_048,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,کٽ تي ليٽي انقلاب آڻڻ وارن جو جوش صرف رات جي چانهه ختم ٿيڻ تائين هوندو آهي.,synthetic_curated
+B8_049,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,ڪهڙي ڳالهه ڪجي هن معصوميت جي، کيسي ڪٽي به پڇي ٿو ته ڀاءُ پئسا ڪٿي ڪري پيا؟,synthetic_curated
+B8_050,B8,Implicit Sarcasm & Idioms,1,Implicit_Sarcasm,اها ترقي به ڏسڻ وٽان آهي جو نئون روڊ ٺهڻ کان ٻن ڏينهن اڳ ئي کڏن ۾ تبديل ٿي وڃي ٿو.,synthetic_curated
+B8_051,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,سوشل ميڊيا تي اختلاف راءِ ضرور رکو، پر گاريون ۽ ذاتي حملا ڪرڻ ڪنهن به مهذب سماج کي نٿو سونهي.,synthetic_curated
+B8_052,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,اسان کي پنهنجي نوجوانن کي سيکارڻ گهرجي ته آن لائين دنيا ۾ به اخلاق، صبر ۽ احترام جي حد نه ٽوڙين.,synthetic_curated
+B8_053,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,ڪنهن جي خيالن سان اختلاف هجڻ جو اهو مطلب هرگز ناهي ته اسان ان جي تذليل يا مسخري ڪرڻ شروع ڪريون.,synthetic_curated
+B8_054,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,نفرت پکيڙڻ واري پوسٽ کي اڳتي شيئر ڪرڻ بدران، اسان کي سچائي ۽ محبت جي ٻولن سان ان جو جواب ڏيڻ گهرجي.,synthetic_curated
+B8_055,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,سائبر دنيا ۾ ٺٺول ۽ بدمزاجي ڪيترن ئي حساس ماڻهن جو ذهني سڪون برباد ڪري ٿي، مهرباني ڪري لفظ احتياط سان چونڊيو.,synthetic_curated
+B8_056,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,جيڪو قلم ۽ زبان ٻين جي دل آزاري ڪرڻ بدران جوڙڻ جو ڪم ڪن، سي ئي حقيقي معاشري جا معمار آهن.,synthetic_curated
+B8_057,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,تنقيد هميشه دليل ۽ احترام سان هجڻ گهرجي، ذاتي الزام هڻڻ سان اصل مسئلو ڪڏهن به حل ناهي ٿيندو.,synthetic_curated
+B8_058,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,اسان سڀني کي گڏجي انهن اڪائونٽن جي حوصلا شڪني ڪرڻ گهرجي جيڪي روز سماج ۾ نفرت ۽ تفرقي جو ٻج ڇٽين ٿا.,synthetic_curated
+B8_059,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,لکڻ کان اڳ هڪ لمحو سوچيو ته ڇا اسان جا لفظ ڪنهن معصوم انسان جي عزت مجروح ته نٿا ڪن.,synthetic_curated
+B8_060,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,مذهب، قوميت يا رنگ جي بنياد تي ڪنهن جو مذاق اڏائڻ انسانيت جي خلاف آهي، سڀني جو برابر احترام ڪيو.,synthetic_curated
+B8_061,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,مذاق اوترو ئي سٺو لڳندو آهي جنهن سان سامهون وارو به کلي، جنهن مان ڪنهن جو دل ڏکي اهو ظلم آهي.,synthetic_curated
+B8_062,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,اگر ڪنهن کان غلطي ٿي وڃي ته ان کي عزت سان سمجهائڻ گهرجي، نه ته سڄي ميڊيا تي ان جو تماشو بڻائجي.,synthetic_curated
+B8_063,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,سنڌي ادب ۽ شاهه سائين اسان کي رواداريءَ جو درس ڏنو آهي، اچو ته آن لائين بحثن ۾ به اهو وقار برقرار رکون.,synthetic_curated
+B8_064,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,جذباتي ٿي گندو لکڻ تمام سولو آهي، پر ڏکئي وقت ۾ به نرمي ۽ بردباري ڏيکارڻ وڏي بهادري آهي.,synthetic_curated
+B8_065,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,پنهنجي خيالن جو اظهار مڪمل آزاديءَ سان ڪيو، پر ياد رکو ته توهان جي آزادي ٻين جي عزت جي حد تي ختم ٿئي ٿي.,synthetic_curated
+B8_066,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,پڙهيل لکيل ماڻهن کي گهرجي ته ڪوڙين افواهن ۽ نفرتي مهم جو حصو بڻجڻ بدران حقيقت جي جانچ ڪن.,synthetic_curated
+B8_067,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,هڪ مثبت ڪمنٽ ڪنهن مايوس شخص جي زندگيءَ ۾ اميد پيدا ڪري سگهي ٿو، تنهنڪري سٺا لفظ چوڻ ۾ کنجوسي نه ڪيو.,synthetic_curated
+B8_068,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,ڳالهه ٻولهه جا دروازا کليل رکڻ سان غلط فهميون دور ٿين ٿيون، سخت زباني رڳو فاصلن کي وڌائي ٿي.,synthetic_curated
+B8_069,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,عورتن ۽ ٻارن بابت انٽرنيٽ تي تضحيڪ آميز لهجو اختيار ڪرڻ غير اخلاقي آهي، ان خلاف آواز اٿارڻ اسان جو فرض آهي.,synthetic_curated
+B8_070,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,توهان جا لفظ توهان جي تربيت ۽ شخصيت جو عڪس هوندا آهن، ان ڪري ڪاوڙ جي حالت ۾ به شائستگي نه ڇڏيو.,synthetic_curated
+B8_071,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,سماجي رابطن جي ويب سائيٽن کي علم، فن ۽ گڏيل احترام جو مرڪز بڻايو، نه ته نفرت پکيڙڻ جو اڏو.,synthetic_curated
+B8_072,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,جڏهن ڪو ٻئي تي بي جا تنقيد ڪري رهيو هجي ته اسان کي خاموش تماشائي بڻجڻ بدران حق ۽ انصاف جي ڳالهه ڪرڻ گهرجي.,synthetic_curated
+B8_073,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,اختلافن جي باوجود هڪ ٻئي کي ٻڌڻ جو حوصلو پيدا ڪيو، ڇاڪاڻ ته هر ماڻهو پنهنجي تجربي مان ڳالهائي ٿو.,synthetic_curated
+B8_074,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,نوجوان نسل کي گهرجي ته ٽرولنگ جي ثقافت کي رد ڪري هڪ صحتمند ۽ تعميري مڪالمي جي شروعات ڪري.,synthetic_curated
+B8_075,B8,Implicit Sarcasm & Idioms,0,Counter_Speech,شائسته انداز ۾ ڪيل سچي ڳالهه پٿر جهڙي دل کي به موم بڻائي سگهي ٿي، جڏهن ته تلخ زباني سچ کي به لڪائي ڇڏي ٿي.,synthetic_curated
+B8_076,B8,Implicit Sarcasm & Idioms,0,Benign_General,قطرو قطرو ملي درياهه ٺهي ٿو، جيڪڏهن روز ٿوري ٿوري محنت ڪبي ته وڏي کان وڏي منزل به ملي ويندي.,synthetic_curated
+B8_077,B8,Implicit Sarcasm & Idioms,0,Benign_General,جيڪو ماڻهو ٻين لاءِ ڀلائي سوچي ٿو، قدرت خود ان جي رستن مان پٿر هٽائي آسانيون پيدا ڪري ڇڏي ٿي.,synthetic_curated
+B8_078,B8,Implicit Sarcasm & Idioms,0,Benign_General,مٺي زبان ۽ کليل چهري سان ملڻ سنڌي مهمان نوازيءَ جي سڀ کان وڏي سونهن آهي، جنهن سان اجنبي به پنهنجا ٿي وڃن ٿا.,synthetic_curated
+B8_079,B8,Implicit Sarcasm & Idioms,0,Benign_General,ڀٽائي صاحب فرمايو آهي ته سچا عاشق تڏهن به همت نٿا هارين جڏهن وقت جا تيز طوفان آڏو اچي بيهن.,synthetic_curated
+B8_080,B8,Implicit Sarcasm & Idioms,0,Benign_General,تڪڙ جو ڪم شيطان جو هوندو آهي، صبر ۽ عقلمنديءَ سان کنيل قدم هميشه پائيدار نتيجا ڏيندا آهن.,synthetic_curated
+B8_081,B8,Implicit Sarcasm & Idioms,0,Benign_General,جتي اتحاد ۽ محبت هجي اتي کير ۽ کنڊ جيان مٺاس هوندي آهي، ۽ ڏکيا ڏينهن به آسانيءَ سان گذري ويندا آهن.,synthetic_curated
+B8_082,B8,Implicit Sarcasm & Idioms,0,Benign_General,علم اهڙو خزانو آهي جيڪو ورهائڻ سان گهٽجڻ بدران وڌيڪ وڌندو آهي ۽ نسلن تائين روشني پکيڙيندو آهي.,synthetic_curated
+B8_083,B8,Implicit Sarcasm & Idioms,0,Benign_General,جيڪڏهن پاڙيسري سکي هوندو ته توهان جو پنهنجو گهر به سڪون ۽ اطمينان سان رهندو، اهو ئي گڏيل سماج جو اصول آهي.,synthetic_curated
+B8_084,B8,Implicit Sarcasm & Idioms,0,Benign_General,پورهيت جو پگهر سڪڻ کان اڳ ان جي مزدوري ادا ڪرڻ اسان جي قديم روايتن ۽ اخلاقي قدرن جو حصو آهي.,synthetic_curated
+B8_085,B8,Implicit Sarcasm & Idioms,0,Benign_General,وقت گذرڻ سان گڏ انسان سکي ٿو ته سچو سڪون دولت ۾ نه پر مطمئن ضمير ۽ خاندان جي مسڪراهٽ ۾ هوندو آهي.,synthetic_curated
+B8_086,B8,Implicit Sarcasm & Idioms,0,Benign_General,موسم جي تبديليءَ وانگر زندگيءَ جا ڏينهن به سدا هڪ جهڙا ناهن رهندا، هر ڏک کان پوءِ سک جو سج ضرور اڀري ٿو.,synthetic_curated
+B8_087,B8,Implicit Sarcasm & Idioms,0,Benign_General,ڳوٺ جي بزرگن جي ڪچهريءَ مان جيڪو تجربو ۽ ڏاهپ ملي ٿي، سا ڪيترن ئي وڏن ڪتابن ۾ به ناهي ملندي.,synthetic_curated
+B8_088,B8,Implicit Sarcasm & Idioms,0,Benign_General,ڪنهن ٻئي جي ڏک ۾ شريڪ ٿيڻ سان ان جو بار اڌ ٿي وڃي ٿو ۽ انسانيت جو رشتو وڌيڪ مضبوط بڻجي ٿو.,synthetic_curated
+B8_089,B8,Implicit Sarcasm & Idioms,0,Benign_General,پکي جڏهن صبح سوير اڏامندا آهن ته کين خبر ناهي هوندي ته داڻو ڪٿي ملندو، پر سندن محنت کين رزق تائين پهچائي ٿي.,synthetic_curated
+B8_090,B8,Implicit Sarcasm & Idioms,0,Benign_General,صاف نيت ۽ سچائيءَ سان ڪيل هر ڪم ۾ برڪت هوندي آهي، توڙي جو ان جو نتيجو دير سان ظاهر ٿئي.,synthetic_curated
+B8_091,B8,Implicit Sarcasm & Idioms,0,Benign_General,جيڪو پنهنجي غلطي تسليم ڪري معافي گهري وٺي، اهو حقيقت ۾ سڀ کان وڌيڪ بهادر ۽ وڏي دل وارو انسان هوندو آهي.,synthetic_curated
+B8_092,B8,Implicit Sarcasm & Idioms,0,Benign_General,وڻ جڏهن ميون سان ڀرجي ويندو آهي ته پاڻمرادو جهڪي پوندو آهي، اهڙي ريت عالم انسان هميشه نماڻائي اختيار ڪندو آهي.,synthetic_curated
+B8_093,B8,Implicit Sarcasm & Idioms,0,Benign_General,ٻارڙن جي معصوم کلڻ ۽ بزرگن جي دعائن سان گهر جون ڀتيون به جنت جهڙيون محسوس ٿينديون آهن.,synthetic_curated
+B8_094,B8,Implicit Sarcasm & Idioms,0,Benign_General,پراڻن دوستن سان چانهه جي پيالي تي ڪيل ڪچهري سڄي هفتي جي ٿڪاوٽ لمحن ۾ غائب ڪري ڇڏيندي آهي.,synthetic_curated
+B8_095,B8,Implicit Sarcasm & Idioms,0,Benign_General,اسان جي قديم پهاڪن ۾ زندگيءَ جي صدين جو تجربو سمايل آهي، جيڪو اڄ به اسان جي رهنمائي ڪري ٿو.,synthetic_curated
+B8_096,B8,Implicit Sarcasm & Idioms,0,Benign_General,اميد جو ڏيئو ڪڏهن به وسائڻ نه گهرجي، ڇاڪاڻ ته اوندهي راتين کان پوءِ ئي پرهه ڦٽندي آهي.,synthetic_curated
+B8_097,B8,Implicit Sarcasm & Idioms,0,Benign_General,سٺي صحبت انسان کي سون بڻائي ڇڏي ٿي، جيئن گلن جي ويجهو رهڻ سان هوائون به خوشبودار ٿي پونديون آهن.,synthetic_curated
+B8_098,B8,Implicit Sarcasm & Idioms,0,Benign_General,هر انسان وٽ ڪو نه ڪو خاص هنر هوندو آهي، بس پنهنجي اندر جي صلاحيت کي سڃاڻي ان کي نکارڻ جي ضرورت آهي.,synthetic_curated
+B8_099,B8,Implicit Sarcasm & Idioms,0,Benign_General,ڌرتي ماءُ جيان آهي جيڪا اسان کي اناج، ڇانوَ ۽ سڪون ڏئي ٿي، ان جي حفاظت ڪرڻ اسان سڀني جو فرض آهي.,synthetic_curated
+B8_100,B8,Implicit Sarcasm & Idioms,0,Benign_General,زندگيءَ جو اصل حسن ننڍين ننڍين خوشين کي محسوس ڪرڻ ۽ هر حال ۾ شڪرگذار رهڻ ۾ آهي.,synthetic_curated
