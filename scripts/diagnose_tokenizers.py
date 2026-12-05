@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Zero-dependency local WordPiece tokenizer diagnostic: mBERT vs sindhi-mbert-base-136k-cpt."""
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import csv
 import json

@@ -1,0 +1,162 @@
+[
+  {
+    "run_tag": "DistilmBERT_Full_136K_CPT",
+    "hf_repo": "Kashif786/Mdistillbert-Sindhi-Hate-Speech",
+    "url": "https://huggingface.co/Kashif786/Mdistillbert-Sindhi-Hate-Speech",
+    "uploaded_files": [
+      "README.md",
+      "__pycache__",
+      "config.json",
+      "eval_results.json",
+      "label_maps.json",
+      "model.safetensors",
+      "modeling_sihsold.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "sanity_preds": [
+      {
+        "label": 0,
+        "label_name": "Normal",
+        "confidence": 0.9999,
+        "target_category": "NONE",
+        "target_confidence": 1.0
+      },
+      {
+        "label": 1,
+        "label_name": "Toxic/Hate",
+        "confidence": 0.9997,
+        "target_category": "ORGANIZATION_INSTITUTION",
+        "target_confidence": 0.9931
+      }
+    ]
+  },
+  {
+    "run_tag": "Sindhi_mBERT_136K_CPT",
+    "hf_repo": "Kashif786/Sindhi-mBERT-136K-Sindhi-Hate-Speech",
+    "url": "https://huggingface.co/Kashif786/Sindhi-mBERT-136K-Sindhi-Hate-Speech",
+    "uploaded_files": [
+      "README.md",
+      "__pycache__",
+      "config.json",
+      "eval_results.json",
+      "label_maps.json",
+      "model.safetensors",
+      "modeling_sihsold.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "sanity_preds": [
+      {
+        "label": 0,
+        "label_name": "Normal",
+        "confidence": 1.0,
+        "target_category": "NONE",
+        "target_confidence": 1.0
+      },
+      {
+        "label": 1,
+        "label_name": "Toxic/Hate",
+        "confidence": 0.9994,
+        "target_category": "ORGANIZATION_INSTITUTION",
+        "target_confidence": 0.999
+      }
+    ]
+  },
+  {
+    "run_tag": "mBERT_Base",
+    "hf_repo": "Kashif786/mBERT-Base-Sindhi-Hate-Speech",
+    "url": "https://huggingface.co/Kashif786/mBERT-Base-Sindhi-Hate-Speech",
+    "uploaded_files": [
+      "README.md",
+      "__pycache__",
+      "config.json",
+      "eval_results.json",
+      "label_maps.json",
+      "model.safetensors",
+      "modeling_sihsold.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "sanity_preds": [
+      {
+        "label": 0,
+        "label_name": "Normal",
+        "confidence": 0.9802,
+        "target_category": "NONE",
+        "target_confidence": 1.0
+      },
+      {
+        "label": 1,
+        "label_name": "Toxic/Hate",
+        "confidence": 0.6512,
+        "target_category": "REGION_ORIGIN",
+        "target_confidence": 0.8511
+      }
+    ]
+  },
+  {
+    "run_tag": "XLMR_Base",
+    "hf_repo": "Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech",
+    "url": "https://huggingface.co/Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech",
+    "uploaded_files": [
+      "README.md",
+      "__pycache__",
+      "config.json",
+      "eval_results.json",
+      "label_maps.json",
+      "model.safetensors",
+      "modeling_sihsold.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "sanity_preds": [
+      {
+        "label": 0,
+        "label_name": "Normal",
+        "confidence": 0.9998,
+        "target_category": "NONE",
+        "target_confidence": 1.0
+      },
+      {
+        "label": 1,
+        "label_name": "Toxic/Hate",
+        "confidence": 0.9978,
+        "target_category": "ORGANIZATION_INSTITUTION",
+        "target_confidence": 0.9955
+      }
+    ]
+  },
+  {
+    "run_tag": "DistilmBERT_Base",
+    "hf_repo": "Kashif786/DistilmBERT-Base-Sindhi-Hate-Speech",
+    "url": "https://huggingface.co/Kashif786/DistilmBERT-Base-Sindhi-Hate-Speech",
+    "uploaded_files": [
+      "README.md",
+      "__pycache__",
+      "config.json",
+      "eval_results.json",
+      "label_maps.json",
+      "model.safetensors",
+      "modeling_sihsold.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "sanity_preds": [
+      {
+        "label": 0,
+        "label_name": "Normal",
+        "confidence": 0.8177,
+        "target_category": "NONE",
+        "target_confidence": 1.0
+      },
+      {
+        "label": 1,
+        "label_name": "Toxic/Hate",
+        "confidence": 0.9339,
+        "target_category": "REGION_ORIGIN",
+        "target_confidence": 0.9755
+      }
+    ]
+  }
+]
