@@ -7,4 +7,6 @@ venv/
 .ipynb_checkpoints/
 *.log
 *.tmp
+.cache/
+outputs/
 

@@ -1,0 +1,138 @@
+{
+  "full_5k": {
+    "google-bert/bert-base-multilingual-cased": {
+      "vocab_size": 119547,
+      "num_sentences": 5000,
+      "total_words": 102409,
+      "total_subwords": 168719,
+      "tokens_per_word_fertility": 1.6475,
+      "split_word_ratio": 0.4039,
+      "unk_word_ratio": 0.346591,
+      "avg_seq_tokens": 35.74,
+      "max_seq_tokens": 55
+    },
+    "Kashif786/sindhi-mbert-base-136k-cpt": {
+      "vocab_size": 136521,
+      "num_sentences": 5000,
+      "total_words": 102409,
+      "total_subwords": 112522,
+      "tokens_per_word_fertility": 1.0988,
+      "split_word_ratio": 0.0831,
+      "unk_word_ratio": 0.0,
+      "avg_seq_tokens": 24.5,
+      "max_seq_tokens": 37
+    }
+  },
+  "test_750": {
+    "google-bert/bert-base-multilingual-cased": {
+      "vocab_size": 119547,
+      "num_sentences": 750,
+      "total_words": 15327,
+      "total_subwords": 25275,
+      "tokens_per_word_fertility": 1.6491,
+      "split_word_ratio": 0.4037,
+      "unk_word_ratio": 0.343055,
+      "avg_seq_tokens": 35.7,
+      "max_seq_tokens": 52
+    },
+    "Kashif786/sindhi-mbert-base-136k-cpt": {
+      "vocab_size": 136521,
+      "num_sentences": 750,
+      "total_words": 15327,
+      "total_subwords": 16840,
+      "tokens_per_word_fertility": 1.0987,
+      "split_word_ratio": 0.0823,
+      "unk_word_ratio": 0.0,
+      "avg_seq_tokens": 24.45,
+      "max_seq_tokens": 35
+    }
+  },
+  "sample_word_splits": [
+    {
+      "word": "سياستدان",
+      "google-bert/bert-base-multilingual-cased": [
+        "سي",
+        "##است",
+        "##دان"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "سياستدان"
+      ]
+    },
+    {
+      "word": "يونيورسٽي",
+      "google-bert/bert-base-multilingual-cased": [
+        "[UNK]"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "يونيورسٽي"
+      ]
+    },
+    {
+      "word": "بيوقوفي",
+      "google-bert/bert-base-multilingual-cased": [
+        "بي",
+        "##وق",
+        "##وف",
+        "##ي"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "بيوقوفي"
+      ]
+    },
+    {
+      "word": "ڳوٺاڻي",
+      "google-bert/bert-base-multilingual-cased": [
+        "[UNK]"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "ڳوٺاڻي"
+      ]
+    },
+    {
+      "word": "ڇوڪرا",
+      "google-bert/bert-base-multilingual-cased": [
+        "[UNK]"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "ڇوڪرا"
+      ]
+    },
+    {
+      "word": "محنت",
+      "google-bert/bert-base-multilingual-cased": [
+        "م",
+        "##حن",
+        "##ت"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "محنت"
+      ]
+    },
+    {
+      "word": "سماج",
+      "google-bert/bert-base-multilingual-cased": [
+        "س",
+        "##ما",
+        "##ج"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "سماج"
+      ]
+    },
+    {
+      "word": "آباديء",
+      "google-bert/bert-base-multilingual-cased": [
+        "آباد",
+        "##ي",
+        "##ء"
+      ],
+      "Kashif786/sindhi-mbert-base-136k-cpt": [
+        "آبادي",
+        "##ء"
+      ]
+    }
+  ],
+  "full_5k_token_reduction_pct": 33.31,
+  "test_750_token_reduction_pct": 33.38
+}
