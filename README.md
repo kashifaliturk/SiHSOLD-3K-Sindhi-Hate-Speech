@@ -214,6 +214,18 @@ python3 scripts/eval_gemma4_target.py \
   --model gemma4
 ```
 
+## Published Hugging Face Models (`seed=42`, Hierarchical Multi-Task)
+
+All 5 benchmarked encoders (`model.safetensors` + `modeling_sihsold.py` + `tokenizer` + full Model Cards) are published publicly on Hugging Face:
+
+| Model | Det F1 (3-Seed) | Target F1 (3-Seed) | Joint Exact | Hugging Face Repo |
+| :--- | :---: | :---: | :---: | :--- |
+| **`Sindhi-mBERT-136K-CPT` (12L, Ours)** | `95.42 ± 0.27%` | **`90.06 ± 0.26%`** | `90.71 ± 0.23%` | [`Kashif786/Sindhi-mBERT-136K-Sindhi-Hate-Speech`](https://huggingface.co/Kashif786/Sindhi-mBERT-136K-Sindhi-Hate-Speech) |
+| **`Mdistillbert-Sindhi-Hate-Speech` (6L, Ours)** | `95.47 ± 0.57%` | `87.81 ± 1.23%` | `89.69 ± 0.60%` | [`Kashif786/Mdistillbert-Sindhi-Hate-Speech`](https://huggingface.co/Kashif786/Mdistillbert-Sindhi-Hate-Speech) |
+| **`XLM-RoBERTa-Base` (12L)** | **`96.14 ± 0.38%`** | `88.37 ± 0.04%` | **`90.76 ± 0.52%`** | [`Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech`](https://huggingface.co/Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech) |
+| **`mBERT-Base` (12L)** | `87.15 ± 0.60%` | `70.57 ± 3.07%` | `74.89 ± 1.59%` | [`Kashif786/mBERT-Base-Sindhi-Hate-Speech`](https://huggingface.co/Kashif786/mBERT-Base-Sindhi-Hate-Speech) |
+| **`DistilmBERT-Base` (6L, seed 42)** | `87.20%` | `68.58%` | `72.93%` | [`Kashif786/DistilmBERT-Base-Sindhi-Hate-Speech`](https://huggingface.co/Kashif786/DistilmBERT-Base-Sindhi-Hate-Speech) |
+
 ---
 
 ## Ethical Use & References

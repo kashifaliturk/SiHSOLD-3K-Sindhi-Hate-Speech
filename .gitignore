@@ -10,3 +10,5 @@ venv/
 .cache/
 outputs/
 
+config.bat
+node_modules
