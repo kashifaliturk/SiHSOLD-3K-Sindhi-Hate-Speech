@@ -1,0 +1,56 @@
+% Auto-generated IEEE LaTeX Tables for SiHSOLD-5K (INCCST'27)
+
+% === Table III: Main 3-Seed Benchmark ===
+\begin{table}[t]
+\centering
+\caption{Main Benchmark on SiHSOLD-5K Gold Test Split (Mean $\pm$ Std over 3 Seeds: 42, 123, 2027).}
+\label{tab:main_benchmark}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\hline
+\textbf{Model} & \textbf{Det F1 (\%)} & \textbf{Tgt F1 (\%)} & \textbf{Joint (\%)} & \textbf{Fertility} \\
+\hline
+TF-IDF + LinearSVC & 93.47 & 85.14 & -- & -- \\
+mBERT Base (12L, 119K) & 87.15 $\pm$ 0.60 & 70.57 $\pm$ 3.07 & 74.89 $\pm$ 1.59 & 1.77 \\
+XLM-RoBERTa Base (12L, 250K) & 96.14 $\pm$ 0.38 & 88.37 $\pm$ 0.04 & 90.76 $\pm$ 0.52 & 1.49 \\
+Sindhi-DistilmBERT-136K-CPT (6L, Ours) & 95.47 $\pm$ 0.57 & 87.81 $\pm$ 1.23 & 89.69 $\pm$ 0.60 & 1.25 \\
+Sindhi-mBERT-136K-CPT (12L, Ours) & 95.42 $\pm$ 0.27 & 90.06 $\pm$ 0.26 & 90.71 $\pm$ 0.23 & 1.25 \\
+\hline
+\end{tabular}}
+\end{table}
+
+% === Table IV: 2x2 DistilmBERT Factorial Ablation ===
+\begin{table}[t]
+\centering
+\caption{2$\times$2 Factorial Ablation on 6-Layer DistilmBERT (Seed 42): Vocabulary Extension vs. Continued Pretraining.}
+\label{tab:distil_ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Variant} & \textbf{Vocab} & \textbf{CPT} & \textbf{Det F1 (\%)} & \textbf{Tgt F1 (\%)} & \textbf{Joint (\%)} & \textbf{Fert.} \\
+\hline
+Base DistilmBERT & 119K & No & 87.20 & 68.58 & 72.93 & 1.77 \\
++ Vocab Extension Only & 136K & No & 88.63 & 63.68 & 73.60 & 1.25 \\
++ CPT Only & 119K & Yes & 87.86 & 75.11 & 77.07 & 1.77 \\
++ Vocab Ext. + CPT (Ours) & 136K & Yes & 96.00 & 86.10 & 89.33 & 1.25 \\
+\hline
+\end{tabular}}
+\end{table}
+
+% === Table V: Normalization & Multi-Task Loss Ablation ===
+\begin{table}[t]
+\centering
+\caption{Ablation of Unicode Normalization and Multi-Task Target Loss Weight ($\lambda$) on Sindhi-mBERT-136K-CPT (Seed 42).}
+\label{tab:norm_lambda_ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\hline
+\textbf{Configuration} & \textbf{Det F1 (\%)} & \textbf{Tgt F1 (\%)} & \textbf{Joint (\%)} \\
+\hline
+Full (text\_norm, $\lambda=0.7$) & 95.07 & 90.36 & 90.80 \\
+w/o Unicode Norm (text\_raw, $\lambda=0.7$) & 94.93 & 91.18 & 90.93 \\
+Detection-Only ($\lambda=0.0$) & 95.33 & 14.52 & 58.40 \\
+Equal Weight ($\lambda=1.0$) & 94.67 & 90.67 & 90.53 \\
+\hline
+\end{tabular}}
+\end{table}
