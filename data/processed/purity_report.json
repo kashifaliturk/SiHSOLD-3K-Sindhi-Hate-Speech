@@ -5,19 +5,19 @@
     "batch_B2_direct_abuse_label1_template.csv",
     "batch_B3_B4_B5_group_hate_label1_template.csv"
   ],
-  "total_input_rows": 3000,
-  "total_clean_rows": 3000,
+  "total_input_rows": 5000,
+  "total_clean_rows": 5000,
   "total_rejected_rows": 0,
   "overall_pass_rate": 1.0,
   "rejection_reasons": {},
   "target_category_counts": {
     "INDIVIDUAL": 515,
-    "NONE": 1500,
-    "ORGANIZATION_INSTITUTION": 204,
-    "POLITICAL_FIGURE_PARTY": 191,
-    "PUBLIC_CREATOR_ATHLETE": 200,
-    "REGION_ORIGIN": 200,
-    "UNTARGETED": 190
+    "NONE": 2500,
+    "ORGANIZATION_INSTITUTION": 400,
+    "POLITICAL_FIGURE_PARTY": 400,
+    "PUBLIC_CREATOR_ATHLETE": 400,
+    "REGION_ORIGIN": 400,
+    "UNTARGETED": 385
   },
   "per_batch": {
     "B1": {
@@ -116,6 +116,15 @@
         "1": 190
       }
     },
+    "B19": {
+      "input_rows": 209,
+      "clean_rows": 209,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 209
+      }
+    },
     "B2": {
       "input_rows": 100,
       "clean_rows": 100,
@@ -123,6 +132,87 @@
       "pass_rate": 1.0,
       "label_counts": {
         "0": 100
+      }
+    },
+    "B20": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 200
+      }
+    },
+    "B21": {
+      "input_rows": 196,
+      "clean_rows": 196,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 196
+      }
+    },
+    "B22": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 200
+      }
+    },
+    "B23": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 200
+      }
+    },
+    "B24": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 200
+      }
+    },
+    "B25": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 200
+      }
+    },
+    "B26": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 200
+      }
+    },
+    "B27": {
+      "input_rows": 195,
+      "clean_rows": 195,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 195
+      }
+    },
+    "B28": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "0": 200
       }
     },
     "B3": {

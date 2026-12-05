@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B26_001,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين بحث ۾ گاريون ۽ ذاتي حملا ڪرڻ سان ڪو مسئلو حل ناهي ٿيندو، مهرباني ڪري اخلاق جو خيال رکو.,synthetic_curated
+B26_002,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن جي ضلعي يا ڳوٺ جي لهجي تي کلڻ بداخلاقي آهي، سنڌ جا سڀ علائقا اسان لاءِ هڪ جهڙو احترام رکن ٿا.,synthetic_curated
+B26_003,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,فيس بڪ تي جعلي اڪائونٽ ٺاهي ٻين جي پگڙي اڇلائڻ بزدلي آهي، اختلاف راءِ شائستگيءَ سان بيان ڪرڻ سکڻ گهرجي.,synthetic_curated
+B26_004,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,شهري ۽ ڳوٺاڻي جي تفريق پکيڙيندڙ پوسٽون اسان جي سماج ۾ نفرت وڌائين ٿيون، اهڙي سوچ کي رد ڪرڻ گهرجي.,synthetic_curated
+B26_005,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ٽڪ ٽاڪ يا يوٽيوب جي ڪمينٽن ۾ ڪنهن نوجوان جي شڪل يا لباس جو مذاق اڏائڻ ذهني تشدد جي برابر آهي.,synthetic_curated
+B26_006,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي گهرجي ته سوشل ميڊيا تي سائبر بليئنگ جو شڪار ٿيندڙ شاگردن جو ساٿ ڏيون ۽ نفرتي اڪائونٽ رپورٽ ڪريون.,synthetic_curated
+B26_007,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪراچي هجي يا ٿر، حيدرآباد هجي يا ڪنڌڪوٽ، ڪنهن به علائقي جي ماڻهن کي گهٽ سمجهڻ سراسر جهالت آهي.,synthetic_curated
+B26_008,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن توهان کي ڪنهن جي وڊيو پسند ناهي آئي ته اڳتي وڌي وڃو، گهٽيا جملا لکي پنهنجو وقت برباد نه ڪريو.,synthetic_curated
+B26_009,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,لساني يا علائقائي طعنا ڏيڻ بدران اسان کي گهرجي ته هڪ ٻئي جي ثقافت ۽ لهجن مان سٺيون ڳالهيون سکون.,synthetic_curated
+B26_010,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين هراسمينٽ خاص طور تي پڙهندڙ نينگرين جو اعتماد ٽوڙي ٿي، سڀني کي ان خلاف آواز اٿارڻ گهرجي.,synthetic_curated
+B26_011,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جو لهجو الڳ هجڻ ڪا گهٽتائي ناهي، جيڪي ماڻهو زبان تي کلن ٿا سي پاڻ احساسِ ڪمتريءَ جو شڪار آهن.,synthetic_curated
+B26_012,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,واٽس ايپ گروپن ۾ بغير تصديق جي ڪنهن جي عزت خلاف افواهون پکيڙڻ نه رڳو غلط آهي پر قانوني جرم به آهي.,synthetic_curated
+B26_013,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا تي پنهنجي سياسي مخالفن کي به عزت سان مخاطب ٿيو، گارگند رڳو توهان جي ڪمزور دليل کي ظاهر ڪري ٿي.,synthetic_curated
+B26_014,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,يونيورسٽيءَ جي هاسٽلن ۾ نوان آيل ڳوٺاڻا شاگرد اسان جا مهمان ۽ ڀائر آهن، سندن مٿان ٺٺول ڪرڻ بند ڪيو.,synthetic_curated
+B26_015,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪيبورڊ پويان لڪي ماڻهن کي مايوس ڪندڙ تبصرا لکڻ آسان آهي، پر حقيقي دنيا ۾ همدردي وڌائڻ وڏو ڪم آهي.,synthetic_curated
+B26_016,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,نفرت انگيز ميمز شيئر ڪرڻ کان اڳ سوچيو ته ان سان ڪنهن جي دل آزاري ۽ ذهني دٻاءُ ۾ اضافو ٿي سگهي ٿو.,synthetic_curated
+B26_017,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان جي سنڌي تهذيب اسان کي مهمان نوازي ۽ پيار سيکاري ٿي، انٽرنيٽ تي بدتميزي اسان جي روايت ناهي.,synthetic_curated
+B26_018,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن غريب ولاگر يا فنڪار جي محنت تي طنز ڪرڻ بدران کيس تعميري مشورو ڏيو ته جيئن هو اڳتي وڌي سگهي.,synthetic_curated
+B26_019,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين دنيا ۾ به اخلاقي حدون قائم رکڻ ضروري آهي، آزاديءَ جو مطلب اهو ناهي ته هر ڪنهن جي تذليل ڪجي.,synthetic_curated
+B26_020,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪي ماڻهو شهرين کي خودغرض يا ڳوٺاڻن کي اٻوجهه سڏين ٿا، سي حقيقت کان بلڪل بي خبر آهن.,synthetic_curated
+B26_021,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسڪرين جي سامهون ويهي ٻين جي خاندانن تي حملو ڪرڻ واري عادت اسان جي نوجوان نسل جو اخلاق تباهه ڪري رهي آهي.,synthetic_curated
+B26_022,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن ڪو شاگرد انگريزي ڳالهائڻ ۾ هٻڪي ٿو ته مٿس کلڻ بدران سندس همت افزائي ڪرڻ اسان جو فرض آهي.,synthetic_curated
+B26_023,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان سڀني کان التجا آهي ته ٽرولنگ واري ماحول کي هٿي نه ڏيو ۽ مثبت گفتگو کي عام ڪريو.,synthetic_curated
+B26_024,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,علائقائي تعصب رڳو سماج کي ورهائيندو آهي، ترقي تڏهن ايندي جڏهن اسان هڪ ٻئي جي صلاحيتن جو اعتراف ڪنداسين.,synthetic_curated
+B26_025,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا پليٽ فارمن تي جڏهن ڪو غلط تبصرو ڪري ته ان جي جواب ۾ گار ڏيڻ بدران کيس مهذب طريقي سان سمجهايو.,synthetic_curated
+B26_026,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن به انسان کي ان جي معاشي حالت يا ڪپڙن تان پرکڻ بند ڪريو، عزت جو معيار ڪردار هئڻ گهرجي.,synthetic_curated
+B26_027,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين بدنامي ۽ بليڪ ميلنگ خلاف سائبر ڪرائم قانون موجود آهن، متاثر ماڻهن کي خاموش نه رهڻ گهرجي.,synthetic_curated
+B26_028,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان جا لاڙ، اتر، ٿر ۽ ڪوهستان جا سڀئي رنگ گڏجي هڪ خوبصورت سنڌ ٺاهين ٿا، ڪنهن هڪ تي کلڻ ناداني آهي.,synthetic_curated
+B26_029,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,بحث دوران جڏهن اوهان وٽ جواب نه هجي ته مهذب انداز ۾ اختلاف تسليم ڪريو، ذاتي عيب ڳولڻ ڇڏي ڏيو.,synthetic_curated
+B26_030,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ٽوئيٽر ۽ ايڪس تي نفرت ڀريل ٽرينڊ هلائڻ بدران تعليم ۽ روزگار جهڙن اهم مسئلن تي تعميري ڳالهه ٻولهه ڪيو.,synthetic_curated
+B26_031,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ٻارن ۽ نوجوانن کي گهر ۽ اسڪول مان ڊجيٽل اخلاقيات سيکارڻ وقت جي اهم ترين ضرورت بڻجي چڪي آهي.,synthetic_curated
+B26_032,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن جي ذاتي تصويرن کي ايڊٽ ڪري مزاحيه پوسٽون ٺاهڻ سائبر تشدد آهي، ان کي مذاق سمجهڻ بند ڪريو.,synthetic_curated
+B26_033,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪي دوست علائقن جي نالي تي گروپ بندي ڪن ٿا، سي ياد رکن ته مشڪل وقت ۾ انسان ئي انسان جي ڪم ايندو آهي.,synthetic_curated
+B26_034,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جي هڪ تلخ ڪمينٽ ڪنهن حساس ماڻهوءَ کي سخت ڊپريشن ۾ وجهي سگهي ٿي، لکڻ کان اڳ لفظن کي توريو.,synthetic_curated
+B26_035,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,عورتن جي سوشل ميڊيا پوسٽن هيٺان گندي نظر ۽ گهٽيا لفظن جو استعمال هڪ بيمار ذهنيت جي علامت آهي.,synthetic_curated
+B26_036,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن به محنت ڪندڙ ماڻهوءَ جي پيشي تي شرمندو ڪرڻ جي ڪوشش نه ڪريو، حلال روزي کائيندڙ هر ماڻهو عزت لائق آهي.,synthetic_curated
+B26_037,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڳوٺ مان شهر پڙهڻ آيل شاگردن کي پنهنجو سمجهو، کين ڌاريو محسوس ڪرائڻ اسان جي گڏيل قدرن جي خلاف آهي.,synthetic_curated
+B26_038,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,شهري زندگيءَ جي دٻاءُ ۾ رهندڙ ماڻهن تي به بنا سبب جي الزام هڻڻ مناسب ناهي، هر علائقي جا پنهنجا مسئلا آهن.,synthetic_curated
+B26_039,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سائبر بليئنگ کي روڪڻ لاءِ والدين کي گهرجي ته پنهنجي ٻارن جي آن لائين سرگرمين بابت کليل ڳالهه ٻولهه ڪن.,synthetic_curated
+B26_040,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,مهرباني ڪري پنهنجي پيج تان اهڙيون وڊيوز هٽايو جن ۾ معصوم ماڻهن جي مجبوريءَ جو تماشو بڻايو ويو هجي.,synthetic_curated
+B26_041,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان سڀني کي گهرجي ته اختلاف هوندي به هڪ ٻئي جي نجي زندگيءَ ۽ وقار جو پورو پورو احترام ڪريون.,synthetic_curated
+B26_042,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن ڪو شخص آن لائين گارگند ڪري ٿو ته کيس بلاڪ ڪرڻ ۽ رپورٽ ڪرڻ سڀ کان بهترين جواب آهي.,synthetic_curated
+B26_043,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,مختلف لهجا ڪنهن به ٻوليءَ جي شاهوڪاريءَ جي نشاني هوندا آهن، لهجن جي بنياد تي تعصب پکيڙڻ غلط آهي.,synthetic_curated
+B26_044,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جو هڪ سٺو جملو ڪنهن مايوس نوجوان جي همت وڌائي سگهي ٿو، تنهنڪري ٽوڪبازي ڇڏي حوصله افزائي ڪريو.,synthetic_curated
+B26_045,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,لائيڪس ۽ ويوز وڌائڻ خاطر ٻين جي عزت سان کيڏڻ سستو طريقو آهي، معياري مواد تخليق ڪرڻ سکڻ گهرجي.,synthetic_curated
+B26_046,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,پوري علائقي يا شهر کي ڪجهه ماڻهن جي غلطيءَ سبب خراب سڏڻ انصاف جي تقاضائن جي سراسر خلاف آهي.,synthetic_curated
+B26_047,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين ڪلاس هجي يا گروپ چيٽ، هم ڪلاسين جي جسماني بناوت تي تبصرا ڪرڻ انتهائي نامناسب حرڪت آهي.,synthetic_curated
+B26_048,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,مذمت ڪريو ان سوچ جي جيڪا انسان کي انسان کان گهٽ سمجهي، اسان سڀ برابر جا شهري آهيون.,synthetic_curated
+B26_049,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,هڪ صحتمند سماج تڏهن جڙندو جڏهن اسان انٽرنيٽ تي به رواداري ۽ صبر جو مظاهرو ڪنداسين.,synthetic_curated
+B26_050,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,تنهنجي گاريون ڏيڻ سان سچائي نٿي بدلجي، بهتر آهي ته پنهنجي ڳالهه ثبوتن ۽ احترام سان پيش ڪئي وڃي.,synthetic_curated
+B26_051,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ماضيءَ جي غلطين کي بار بار اڇالي ڪنهن شخص کي آن لائين هراسان ڪرڻ انساني همدرديءَ کان خالي عمل آهي.,synthetic_curated
+B26_052,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي پنهنجي ڪمينٽ سيڪشن کي گندگيءَ کان پاڪ رکڻو پوندو ته جيئن شريف ماڻهو به پنهنجي راءِ رکي سگهن.,synthetic_curated
+B26_053,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن به ٻار يا نوجوان کي گهٽ نمبر کڻڻ تي سوشل ميڊيا تي شرمسار نه ڪريو، هر ڪنهن جي رفتار الڳ هوندي آهي.,synthetic_curated
+B26_054,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,علائقائي لطيفا ٺاهي پوري ضلعي جي ماڻهن جو مذاق اڏائڻ بند ڪيو، اهي لطيفا دلين ۾ فاصلا پيدا ڪن ٿا.,synthetic_curated
+B26_055,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا انفلواينسرز تي به وڏي ذميواري عائد ٿئي ٿي ته هو پنهنجي فالوورز کي شائستگيءَ جو درس ڏين.,synthetic_curated
+B26_056,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن معذور يا بيمار شخص جي وڊيو هيٺان کلڻ وارا ايموجي لڳائڻ سنگدلي جي انتها آهي.,synthetic_curated
+B26_057,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي اهڙو ڊجيٽل ماحول جوڙڻ گهرجي جتي هر علائقي جو ماڻهو بنا ڪنهن خوف جي پنهنجي ٻولي ڳالهائي سگهي.,synthetic_curated
+B26_058,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن اوهان کي ڪنهن جي راءِ سان سخت اختلاف آهي تڏهن به سندس خاندان کي وچ ۾ آڻڻ بالڪل غلط آهي.,synthetic_curated
+B26_059,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪوڙيون تصويرون ۽ ٺاهوڪيون وڊيوز هلائي ڪنهن به شهريءَ جي ڪردار ڪشي ڪرڻ وڏو اخلاقي گناهه آهي.,synthetic_curated
+B26_060,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,دوستو، اسان سڀني کي گهرجي ته آن لائين نفرت پکيڙڻ بدران علم، ادب ۽ سٺين خبرن کي هٿي ڏيون.,synthetic_curated
+B26_061,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جڏهن ڪو ٻاهريون مهمان توهان جي شهر اچي ته سندس رهنمائي ڪريو، مٿس چرچا ڪري کيس پريشان نه ڪريو.,synthetic_curated
+B26_062,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,پروفيشنل تنقيد هميشه ڪم تي هئڻ گهرجي نه ڪي ڪنهن جي ذات، رنگ، نسل يا اباڻي علائقي تي.,synthetic_curated
+B26_063,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ياد رکو ته انٽرنيٽ تي لکيل هر لفظ هڪ رڪارڊ بڻجي وڃي ٿو، پنهنجي لاءِ عزت ۽ سٺو نالو ڇڏي وڃو.,synthetic_curated
+B26_064,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن جي غربت يا سادگيءَ جو مذاق اڏائڻ وارن کي سمجهڻ گهرجي ته وقت ڪڏهن به هڪ جهڙو ناهي رهندو.,synthetic_curated
+B26_065,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان جي صوبي جي طاقت اسان جي اتحاد ۾ آهي، شهر ۽ ڳوٺ جو تڪرار رڳو نقصان ڏيندو.,synthetic_curated
+B26_066,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,آن لائين ڌمڪيون ڏيڻ يا ڊيڄارڻ ڪنهن به مهذب بحث جو حصو ناهن، قانون لاڳو ڪندڙ ادارن کي نوٽيس وٺڻ گهرجي.,synthetic_curated
+B26_067,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,پنهنجي دوستن کي به ٽوڪيو جڏهن اهي ڪنهن علائقائي يا صنفي ٺٺول واري پوسٽ کي کلندي شيئر ڪن.,synthetic_curated
+B26_068,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن نئين ڳائڻي يا شاعر جي شروعاتي ڪوشش تي گارگند ڪرڻ بدران کيس سڌارڻ لاءِ مثبت راءِ ڏيو.,synthetic_curated
+B26_069,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جي تعليم تڏهن ڪم ايندي جڏهن توهان جي گفتگو مان صبر، ادب ۽ انسان دوستيءَ جي خوشبو اچي.,synthetic_curated
+B26_070,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا جي گرما گرم بحثن ۾ پنهنجي ذهني سڪون جي حفاظت ڪريو ۽ نفرت پکيڙيندڙن کان پري رهو.,synthetic_curated
+B26_071,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,هر ضلعي ۾ ذهين ۽ باصلاحيت نوجوان موجود آهن، رڳو موقعن جي کوٽ کي ڪنهن جي نااهلي نه سڏيو.,synthetic_curated
+B26_072,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي هڪ ٻئي جا عيب ڳولڻ بدران پنهنجي گڏيل سماجي بهتريءَ لاءِ سوچڻ گهرجي.,synthetic_curated
+B26_073,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن ڪنهن جي پوسٽ غلط آهي ته حقيقتن سان رد ڪريو، بيهودن لقبن سان پڪارڻ حل ناهي.,synthetic_curated
+B26_074,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪالونين يا ڳوٺن جي نالي تي تعصب رکندڙ سوچ اسان کي اڳتي وڌڻ بدران پوئتي ڌڪي رهي آهي.,synthetic_curated
+B26_075,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,گمنام پيجز پاران شاگردن جي ذاتي زندگيءَ تي گند اڇلائڻ بند ڪرڻ لاءِ سڀني کي گڏيل آواز اٿارڻ گهرجي.,synthetic_curated
+B26_076,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,زبان جي مٺاس ۽ رويي جي نرمي انسان کي وڏو بڻائي ٿي، سخت ڪلامي رڳو دلين کي ٽوڙي ٿي.,synthetic_curated
+B26_077,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ٻين کي هيٺ ڏيکاري پاڻ کي مٿانهون ثابت ڪرڻ جي ڪوشش ڪڏهن به سچي عزت نٿي ڏياري سگهي.,synthetic_curated
+B26_078,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان جا بزرگ سدائين اهو چوندا هئا ته ڳالهه اهڙي ڪجي جيڪا ٻئي جي دل تي بار نه بڻجي.,synthetic_curated
+B26_079,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,انٽرنيٽ جي دنيا ۾ محفوظ ماحول تڏهن ٺهندو جڏهن اسان خود پنهنجي لفظن جي چونڊ ۾ احتياط ڪنداسين.,synthetic_curated
+B26_080,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جي مخالفت پاليسيءَ سان هئڻ گهرجي، ڪنهن جي مذهب، علائقي يا مائرن ڀينرن جي عزت سان نه.,synthetic_curated
+B26_081,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سائبر هراسمينٽ خلاف آگاهي مهم هلائڻ اسڪولن ۽ ڪاليجن جي انتظاميه جي به اهم ذميواري آهي.,synthetic_curated
+B26_082,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,جيڪڏهن ڪو ماڻهو معافي گهري پنهنجي غلطي سڌاري ٿو ته کيس وڌيڪ تنگ ڪرڻ بند ڪرڻ گهرجي.,synthetic_curated
+B26_083,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا تي جعلي خبرن ذريعي ڪنهن علائقي خلاف نفرت پيدا ڪرڻ وارن کي بي نقاب ڪرڻ ضروري آهي.,synthetic_curated
+B26_084,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان سڀني کي شڪرگذار هئڻ گهرجي جو اسان مختلف لهجن ۽ ثقافتن سان گڏ هڪ ئي ڌرتيءَ جا وارث آهيون.,synthetic_curated
+B26_085,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن جي جسماني معذوري يا بيماريءَ تي ٺٺول ڪرڻ اخلاقي پستي آهي، اهڙن روين جي سخت مذمت ڪجي ٿي.,synthetic_curated
+B26_086,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اوهان جي هڪ همت ڀريل جملي سان ڪنهن جو ڏينهن سنورجي سگهي ٿو، تنهنڪري مهربان لفظ لکڻ جي عادت وجهو.,synthetic_curated
+B26_087,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,بحث ۾ شائستگي رکڻ جو مطلب ڪمزوري ناهي، اها مضبوط اخلاق ۽ خود اعتماديءَ جي نشاني هوندي آهي.,synthetic_curated
+B26_088,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,شهري هجو يا ڳوٺاڻا، محنت سان پڙهندڙ هر نوجوان اسان جو مستقبل آهي ۽ احترام جو حقدار آهي.,synthetic_curated
+B26_089,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,پرائيويٽ ميسيجز اسڪرين شاٽ ڪري سوشل ميڊيا تي تماشو لڳائڻ اعتماد جي خيانت آهي، ان کان پاسو ڪريو.,synthetic_curated
+B26_090,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي گهرجي ته علائقائي اسٽيريوٽائپس کي ٽوڙيون ۽ ماڻهن کي سندن ذاتي صلاحيتن جي بنياد تي پرکون.,synthetic_curated
+B26_091,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن به مذهبي يا ثقافتي ڏڻ تي ٻين جي عقيدن جو مذاق نه اڏايو، احترام هڪ ٻئي لاءِ لازمي آهي.,synthetic_curated
+B26_092,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,فوٽو شاپ ذريعي ٺاهيل غلط پوسٽون شيئر ڪري بي گناهه ماڻهن جي زندگي مشڪل نه بڻايو.,synthetic_curated
+B26_093,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,پڙهيل لکيل طبقي کي گهرجي ته آن لائين بحثن ۾ سنجيدگي ۽ دليل جو معيار بلند رکي.,synthetic_curated
+B26_094,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,توهان جي علائقي جون روايتون جيتريون پياريون آهن، ٻين جي ثقافت به اوتري ئي عزت لائق آهي.,synthetic_curated
+B26_095,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,سوشل ميڊيا تي ڊگها جهيڙا وڌائڻ بدران کليل دل سان غلط فهمي دور ڪرڻ سيکاريو.,synthetic_curated
+B26_096,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪنهن جي رنگ يا شڪل بابت گهٽيا جملا لکڻ بدران پنهنجي سوچ کي صاف ڪرڻ تي ڌيان ڏيو.,synthetic_curated
+B26_097,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,نفرتي تبصرن کي نظرانداز ڪرڻ يا رپورٽ ڪرڻ سان اسان پنهنجو ڊجيٽل گهر گندگيءَ کان بچائي سگهون ٿا.,synthetic_curated
+B26_098,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,اسان کي اهڙي نسل جي پرورش ڪرڻي آهي جيڪا تڪرار بدران ڳالهين ۽ گاريون بدران دليل کي ترجيح ڏئي.,synthetic_curated
+B26_099,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ڪراچي کان ڪشمور تائين سڀ ماڻهو هڪ ئي قافلي جا مسافر آهن، هڪ ٻئي جي پيرن هيٺان زمين نه ڪڍو.,synthetic_curated
+B26_100,B26,Explicit Abuse & Hate Speech Social Comments,0,Counter_Speech,NONE,ٻين جي تذليل مان خوشي حاصل ڪرڻ بدران پنهنجي ڪردار ۽ علم کي سينگارڻ تي محنت ڪرڻ گهرجي.,synthetic_curated
+B26_101,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ملڪ ۾ وڌندڙ مهانگائي پگهاردار طبقي جي چيلهه چٻي ڪري ڇڏي آهي، بنيادي کاڌي پيتي جون شيون به پهچ کان ٻاهر آهن.,synthetic_curated
+B26_102,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,بجلي ۽ گئس جي وڌندڙ بلن عام پورهيت جو بجٽ مڪمل طور تي تباهه ڪري ڇڏيو آهي، حڪومت کي رليف ڏيڻ گهرجي.,synthetic_curated
+B26_103,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,سنڌ جي سرڪاري اسڪولن ۾ بنيادي سهولتن، صاف پاڻي ۽ فرنيچر جي کوٽ تعليمي معيار کي سخت متاثر ڪري رهي آهي.,synthetic_curated
+B26_104,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڳوٺن کان شهرن تائين اسپتالن ۾ دوائن جي اڻاٺ ۽ مشينريءَ جي خرابي سبب مريض تمام گهڻيون تڪليفون سهي رهيا آهن.,synthetic_curated
+B26_105,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پڙهيل لکيل نوجوانن ۾ وڌندڙ بي روزگاري انتهائي ڳڻتيءَ جوڳي صورتحال آهي، ميرٽ تي نوڪريون فراهم ڪرڻ وقت جي ضرورت آهي.,synthetic_curated
+B26_106,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,زرعي ملڪ هوندي به هارين کي وقت سر ڀاڻ ۽ معياري ٻج مناسب اگهه تي نٿو ملي، جنهن سان پيداوار متاثر ٿئي ٿي.,synthetic_curated
+B26_107,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪمند ۽ ڪپهه جي آبادگارن کي سندن فصل جو پورو معاوضو نه ملڻ معاشي ناانصافي آهي، اگهه مقرر ڪري عمل ڪرايو وڃي.,synthetic_curated
+B26_108,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٽرانسپورٽ جي ڀاڙن ۾ واڌ روزانو سفر ڪندڙ شاگردن ۽ مزدورن لاءِ وڏو مالي بار بڻجي وئي آهي.,synthetic_curated
+B26_109,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,سڄي صوبي ۾ پاڻيءَ جي منصفاڻي ورڇ نه ٿيڻ ڪري پوڇڙ جي علائقن جون زمينون بنجر ٿينديون پيون وڃن.,synthetic_curated
+B26_110,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,شاپنگ مارڪيٽن ۾ ذخيري اندوزي ۽ من مانين قيمتن تي ضابطو آڻڻ ۾ مقامي انتظاميه مڪمل طور تي ناڪام نظر اچي ٿي.,synthetic_curated
+B26_111,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,شهري علائقن ۾ ڊرينيج سسٽم جي خراب حالت سبب معمولي برسات به روڊن کي تلاءَ ۾ تبديل ڪري ڇڏي ٿي.,synthetic_curated
+B26_112,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪراچي کان سکر تائين شاهراهن جي ٽٽل حالت حادثن جو سبب بڻجي رهي آهي، فوري مرمت انتهائي ضروري آهي.,synthetic_curated
+B26_113,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,سرڪاري دفترن ۾ فائيلن جي سست رفتاري ۽ رولڙو عام شهريءَ جي وقت ۽ پئسن جو وڏو زيان ڪري ٿو.,synthetic_curated
+B26_114,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,آلودگي ۽ کارخانن جي گندي پاڻيءَ درياهه ۽ ڍنڍن جي ماحولياتي نظام کي سخت خطري ۾ وجهي ڇڏيو آهي.,synthetic_curated
+B26_115,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جيڪڏهن تڪنيڪي تعليم ۽ هنر منديءَ جا ادارا مضبوط نه ڪيا ويا ته بي روزگاريءَ جو بحران وڌيڪ سنگين ٿي ويندو.,synthetic_curated
+B26_116,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,گهرن جي ڪراين ۾ بي تحاشا اضافي وچولي طبقي لاءِ ڇت جو انتظام ڪرڻ به تمام ڏکيو بڻائي ڇڏيو آهي.,synthetic_curated
+B26_117,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,قومي خزاني مان ترقياتي فنڊ جاري ٿيڻ باوجود زميني سطح تي معياري ڪم نظر نه اچڻ احتساب جي کوٽ کي ظاهر ڪري ٿو.,synthetic_curated
+B26_118,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڊجيٽل بينڪنگ ۾ آن لائين فراڊ جا وڌندڙ واقعا عوام لاءِ خطري جي گهنٽي آهن، سيڪيورٽي نظام مضبوط بڻايو وڃي.,synthetic_curated
+B26_119,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٻوڏ متاثر علائقن ۾ سالن گذرڻ باوجود بحاليءَ جو عمل مڪمل نه ٿيڻ حڪمرانيءَ جي سنجيدگيءَ تي سوال اٿاري ٿو.,synthetic_curated
+B26_120,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جديد زرعي تحقيق نه هجڻ ڪري اسان جي في ايڪڙ پيداوار دنيا جي ٻين ملڪن جي مقابلي ۾ تمام گهٽ رهجي وئي آهي.,synthetic_curated
+B26_121,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,دوائن جي قيمتن ۾ لاڳيتو واڌ غريب مريضن لاءِ علاج ڪرائڻ ناممڪن بڻائي ڇڏيو آهي، قيمتن کي ڪنٽرول ڪيو وڃي.,synthetic_curated
+B26_122,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪرپشن ۽ سفارشي ڪلچر ادارن جي صلاحيت کي کائي ويا آهن، شفاف نظام کان سواءِ بهتريءَ جي اميد نٿي رکي سگهجي.,synthetic_curated
+B26_123,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٻهراڙيءَ جي علائقن ۾ بجليءَ جي طويل لوڊشيڊنگ نه رڳو گهريلو زندگي پر ننڍن ڪاروبارن کي به ٺپ ڪري ڇڏيو آهي.,synthetic_curated
+B26_124,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,اسڪولن مان ٻاهر رهيل لکين ٻارن جو مستقبل داءُ تي لڳل آهي، تعليمي ايمرجنسيءَ تي عملي قدم کڻڻ گهرجن.,synthetic_curated
+B26_125,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پيئڻ جي صاف پاڻيءَ جي کوٽ سبب پيٽ ۽ چمڙيءَ جون بيماريون تيزيءَ سان پکڙجي رهيون آهن، فلٽر پلانٽ فعال ڪيا وڃن.,synthetic_curated
+B26_126,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,يونيورسٽين جي فيسن ۾ اضافي سبب غريب گهرن جا ذهين شاگرد به اعلي تعليم جاري رکڻ کان قاصر ٿي رهيا آهن.,synthetic_curated
+B26_127,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,اسٽريٽ ڪرائم جي وڌندڙ لهر شهرين کان امن ۽ تحفظ جو احساس کسي ورتو آهي، گشت ۽ نگرانيءَ جو نظام بهتر بڻايو وڃي.,synthetic_curated
+B26_128,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جنگلات جي غير قانوني واڍي ماحولياتي تبديليءَ جي اثرن کي وڌيڪ خطرناڪ بڻائي رهي آهي، شجرڪاري مهم تيز ڪجي.,synthetic_curated
+B26_129,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پبلڪ ٽرانسپورٽ جو جديد نظام نه هجڻ سبب روزگار تي ويندڙ عورتن ۽ بزرگن کي سخت تڪليف منهن ڏيڻي پوي ٿي.,synthetic_curated
+B26_130,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,انٽرنيٽ جي سست رفتار ۽ مهانگن پيڪيجز فري لانسرز ۽ آن لائين پڙهندڙ شاگردن جو ڪم تمام مشڪل بڻائي ڇڏيو آهي.,synthetic_curated
+B26_131,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ثقافتي ورثي ۽ تاريخي ماڳن جي سار سنڀال نه ٿيڻ اسان جي تاريخ سان سنگين غفلت آهي، آثارِ قديمه کي بچايو وڃي.,synthetic_curated
+B26_132,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,کاڌ خوراڪ جي شين ۾ ملاوٽ انساني صحت سان کليل دشمني آهي، فوڊ اٿارٽيءَ کي سخت ڪارروائي ڪرڻ گهرجي.,synthetic_curated
+B26_133,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,مزدورن جي گهٽ ۾ گهٽ اجرت واري قانون تي فيڪٽرين ۽ دڪانن ۾ عمل نه ٿيڻ غريبن جي استحصال جو سبب آهي.,synthetic_curated
+B26_134,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪڻڪ خريداريءَ جي پاليسي واضح نه هجڻ ڪري آبادگارن کي وڏي معاشي نقصان جو خدشو لاحق رهي ٿو.,synthetic_curated
+B26_135,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ميونسپل ادارن وٽ ڪچرو کڻڻ جي موثر حڪمت عملي نه هجڻ ڪري شهرن جا روڊ گندگيءَ جي ڍيرن ۾ بدلجي ويا آهن.,synthetic_curated
+B26_136,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,توانائيءَ جي بحران صنعتي پيداوار کي سست ڪري ڇڏيو آهي، جنهن جي نتيجي ۾ برآمدات گهٽجي رهيون آهن.,synthetic_curated
+B26_137,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,صحت جي مرڪزن ۾ عملي جي غير حاضري غريب مريضن کي مهانگي خانگي اسپتالن ڏانهن ڌڪي رهي آهي.,synthetic_curated
+B26_138,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,امتحاني نظام ۾ شفافيت جي کوٽ محنتي شاگردن جي حق تلفي ڪري ٿي، نقل روڪڻ لاءِ سخت پاليسي ٺاهي وڃي.,synthetic_curated
+B26_139,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,قانون سازي ته گهڻي ٿئي ٿي پر ان تي عملدرآمد نه ٿيڻ ڪري عوامي مسئلا اتي جا اتي بيٺل رهن ٿا.,synthetic_curated
+B26_140,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ننڍن واپارين کي آسان شرطن تي قرض نه ملڻ سبب مقامي معيشت اڳتي وڌڻ بدران سڪڙجي رهي آهي.,synthetic_curated
+B26_141,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٽريفڪ قانونن جي ڀڃڪڙي ۽ ڀڳل روڊن روزانو قيمتي انساني جانيون ضايع ڪري ڇڏيون آهن.,synthetic_curated
+B26_142,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,موسمي تبديليءَ جي ڪري تيز گرميءَ جون لهرون پوکون سڪائي رهيون آهن، آبي ذخيرن جي تعمير تي ڌيان ڏيڻو پوندو.,synthetic_curated
+B26_143,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪارپوريٽ فارمنگ جي پاليسين بابت مقامي هارين جا خدشا دور ڪرڻ ۽ سندن حقن جو تحفظ تمام ضروري آهي.,synthetic_curated
+B26_144,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,عدالتن ۾ ڪيسن جي سالن تائين التوا عام ماڻهوءَ جو انصاف جي نظام تان اعتماد گهٽائي رهيو آهي.,synthetic_curated
+B26_145,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٻارن کان جبري مزدوري ڪرائڻ سماج جي مٿي تي داغ آهي، متبادل تعليم ۽ مالي مدد جو بندوبست ڪيو وڃي.,synthetic_curated
+B26_146,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,مهانگي تيل ۽ بجليءَ زرعي ٽيوب ويل هلائڻ تمام مشڪل بڻائي ڇڏيو آهي، سولر نظام لاءِ سبسڊي ڏني وڃي.,synthetic_curated
+B26_147,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ضلعي هيڊ ڪوارٽرن ۾ لائبريرين ۽ راندين جي ميدانن جي اڻاٺ نوجوانن کي صحتمند سرگرمين کان پري رکي رهي آهي.,synthetic_curated
+B26_148,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٽيڪس جو بار رڳو پگهاردار ۽ عام صارف تي وجهڻ بدران وڏين آمدنين وارن طبقن کي به نظام ۾ آندو وڃي.,synthetic_curated
+B26_149,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,غير قانوني قبضن سبب سرڪاري اسپتالن ۽ اسڪولن جون زمينون به محفوظ ناهن رهيون، فوري واگزاري گهرجي.,synthetic_curated
+B26_150,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ملڪ مان قابل ڊاڪٽرن، انجنيئرن ۽ ماهرن جو ٻاهر لڏپلاڻ ڪرڻ اسان جي مستقبل لاءِ وڏو نقصان آهي.,synthetic_curated
+B26_151,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,راندين جي تنظيمن ۾ سياست ۽ اقرباپروريءَ سبب باصلاحيت رانديگر اڳتي نٿا اچي سگهن.,synthetic_curated
+B26_152,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,چمڙي، ڪپڙي ۽ دوائن جي ڪارخانن ۾ حفاظتي انتظامن جي کوٽ سبب مزدورن جون جانيون خطري ۾ رهن ٿيون.,synthetic_curated
+B26_153,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جيڪڏهن مقامي حڪومتن کي مالي ۽ انتظامي اختيار نه ملندا ته گهٽي محلي جا بنيادي مسئلا حل نٿا ٿي سگهن.,synthetic_curated
+B26_154,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,معذور فردن لاءِ عمارتن ۽ سرڪاري نوڪرين ۾ مناسب سهولتون نه هجڻ سماجي ناانصافيءَ جو مثال آهي.,synthetic_curated
+B26_155,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,شهرن جي غير منصوبابنديءَ واري پکيڙ زرعي زمينن کي ختم ڪري رهي آهي، ماسٽر پلان تي عمل ضروري آهي.,synthetic_curated
+B26_156,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ماهيگيرن لاءِ درياهي ۽ سامونڊي وسيلن جو تحفظ نه ٿيڻ سبب هزارين گهراڻا فاقاڪشيءَ جو شڪار ٿي رهيا آهن.,synthetic_curated
+B26_157,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,برساتي پاڻيءَ کي محفوظ ڪرڻ جا ننڍا بند نه ٺاهڻ ڪري هر سال قيمتي مٺو پاڻي ضايع ٿي وڃي ٿو.,synthetic_curated
+B26_158,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جيڪي ادارا عوامي پئسي تي هلن ٿا، تن جي خرچن ۽ ڪارڪردگيءَ جو آزاد آڊٽ عوام آڏو پيش ٿيڻ گهرجي.,synthetic_curated
+B26_159,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,آوارا ڪتن جي وڌندڙ انگ ۽ وئڪسين جي کوٽ سبب شهرين، خاص طور ٻارن جون جانيون خطري ۾ پئجي ويون آهن.,synthetic_curated
+B26_160,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,صنعتي زونن ۾ انفراسٽرڪچر جي کوٽ سبب نوان سيڙپڪار سيڙپڪاري ڪرڻ کان گهٻرائين ٿا.,synthetic_curated
+B26_161,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٻهراڙيءَ جي عورتن کي پنهنجي هٿ جي هنر جو مناسب معاوضو نه ملڻ ڪري وچوليا سڄو منافعو کڻي وڃن ٿا.,synthetic_curated
+B26_162,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,لائين لاسز ۽ بجلي چوريءَ جي سزا ايماندار صارفين کي وڌيڪ بلن جي صورت ۾ ڏيڻ بلڪل غير منصفاڻو آهي.,synthetic_curated
+B26_163,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,تعليمي نصاب کي جديد دور جي گهرجن مطابق اپڊيٽ نه ڪرڻ ڪري نوجوان عالمي مارڪيٽ ۾ مقابلو نٿا ڪري سگهن.,synthetic_curated
+B26_164,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,گئس جي پريشر ۾ گهٽتائيءَ سبب گهرن ۾ چلهو ٻارڻ به عذاب بڻجي ويو آهي، متبادل انتظام ڪرڻ گهرجي.,synthetic_curated
+B26_165,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پرائيويٽ اسڪولن جون اوچيون فيسون ۽ سرڪاري اسڪولن جي زبون حالي والدين کي ٻنهي پاسن کان پريشان ڪري رهي آهي.,synthetic_curated
+B26_166,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,انصاف تي ٻڌل معاشي پاليسين کان سواءِ امير ۽ غريب جي وچ ۾ وڌندڙ خليج وڌيڪ گهري ٿيندي ويندي.,synthetic_curated
+B26_167,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٿر جي ڪوئلي مان بجلي پيدا ٿيڻ باوجود مقامي ماڻهن کي ماحولياتي نقصان کانسواءِ گهربل سهولتون ناهن مليون.,synthetic_curated
+B26_168,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,زراعت سان لاڳاپيل صنعتن کي هٿي نه ڏيڻ ڪري اسان خام مال سستو وڪڻي مهانگو تيار مال خريد ڪندا آهيون.,synthetic_curated
+B26_169,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,شاديءَ جي فضول خرچين ۽ ڏاج جي لعنت ڪيترن غريب خاندانن لاءِ زندگي ڏکي بڻائي ڇڏي آهي، سماجي اصلاح ضروري آهي.,synthetic_curated
+B26_170,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,فائربريگيڊ ۽ ايمرجنسي سروسز وٽ جديد اوزارن جي کوٽ حادثن وقت نقصان کي وڌائي ڇڏيندي آهي.,synthetic_curated
+B26_171,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,منشيات جي عام دستيابي تعليمي ادارن تائين پکڙجي وئي آهي، پوليس ۽ والدين کي گڏجي ان روڪٿام ڪرڻ گهرجي.,synthetic_curated
+B26_172,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,بينڪن جا وياج جا اگهه وڌيل هجڻ ڪري نوان ڪاروبار شروع ڪرڻ عام نوجوان جي وس کان ٻاهر ٿي ويو آهي.,synthetic_curated
+B26_173,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پينشنرن کي پنهنجي حق وٺڻ لاءِ مهينن جا مهينا قطارن ۾ بيهڻو پوي ٿو، نظام کي آن لائين ۽ آسان بڻايو وڃي.,synthetic_curated
+B26_174,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,عوامي پارک ۽ تفريحي هنڌن تي قبضا ۽ خراب حالت شهرين کان سڪون جا لمحا کسي رهي آهي.,synthetic_curated
+B26_175,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جيستائين ريلوي ۽ مال بردار نظام بهتر نه ٿيندو، تيسيتائين واپاري لاڳت گهٽجڻ ممڪن ناهي.,synthetic_curated
+B26_176,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,بنا پلاننگ جي کوٽيل روڊن سبب ٽريفڪ جام رهڻ معمول بڻجي ويو آهي، جنهن سان تيل جو وڏو زيان ٿئي ٿو.,synthetic_curated
+B26_177,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڳوٺاڻي بينڪنگ ۽ ڊجيٽل ادائگين جي کوٽ سبب هاري اڃا تائين وياج خورن جي چنبي ۾ ڦاٿل آهن.,synthetic_curated
+B26_178,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,اسڪولن ۾ سائنس ليبارٽرين ۽ ڪمپيوٽر رومز جي غير موجودگي ٻارن کي جديد علم کان پري رکي رهي آهي.,synthetic_curated
+B26_179,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پاڻيءَ جي اسڪيمن ۾ ناقص مٽيريل جي استعمال سبب نوان لڳل پائپ ڪجهه مهينن ۾ ئي ڦاٽي پون ٿا.,synthetic_curated
+B26_180,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,چوپائي مال جي وئڪسينيشن وقت سر نه ٿيڻ ڪري غريب مالوند ماڻهن جو وڏو معاشي نقصان ٿيندو آهي.,synthetic_curated
+B26_181,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جتي قانون سڀني لاءِ برابر نه هجي، اتي ڪاروباري اعتماد ۽ سماجي استحڪام پيدا نٿو ٿي سگهي.,synthetic_curated
+B26_182,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,مهانگي تعليم ۽ صحت سرڪاري وسيلن جي غلط ترجيحن جو نتيجو آهن، عوامي فلاح تي بجيٽ وڌائي وڃي.,synthetic_curated
+B26_183,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,سنڌ جي ننڍن شهرن ۾ گدلي پاڻيءَ جا تلاءَ صحت عامه لاءِ سنگين خطرو بڻجي چڪا آهن.,synthetic_curated
+B26_184,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,آفيسن ۾ بايوميٽرڪ حاضري نه هجڻ ڪري ڪيترائي ملازم پنهنجي فرض کان لاپرواهي ڪندا رهن ٿا.,synthetic_curated
+B26_185,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,نئين ٺهندڙ هائوسنگ سوسائٽين جي منظوريءَ ۾ شفافيت نه هجڻ ڪري عام شهرين جي جمع پونجي ٻڏي وڃي ٿي.,synthetic_curated
+B26_186,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڪچي جي علائقن ۾ امن امان جي خراب صورتحال سبب پوري اتر سنڌ جو واپار ۽ تعليمي نظام متاثر ٿي رهيو آهي.,synthetic_curated
+B26_187,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,خواتين کي وراثت ۾ حصو نه ملڻ واري پراڻي روايت معاشي طور کين ڪمزور رکندي آئي آهي، قانون تي عمل ڪرايو وڃي.,synthetic_curated
+B26_188,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,پاور سيڪٽر جا غلط معاهدا قومي معيشت تي ناقابلِ برداشت بار بڻجي ويا آهن، انهن تي نظرثاني جي ضرورت آهي.,synthetic_curated
+B26_189,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,اسٽارٽ اپس ۽ ٽيڪنالاجيءَ جي شعبي کي سرڪاري سرپرستي نه ملڻ ڪري نوجوانن جا جديد خيال ضايع ٿي رهيا آهن.,synthetic_curated
+B26_190,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,روڊن تي ڳري ٽريفڪ جي وقت جي پابندي نه ٿيڻ ڪري شهري علائقن ۾ حادثا روز جو معمول بڻيل آهن.,synthetic_curated
+B26_191,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,دڪاندارن وٽ ريٽ لسٽون نه هجڻ سبب صارفين کان من مانيون قيمتون وصول ڪيون وڃن ٿيون.,synthetic_curated
+B26_192,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,جيڪڏهن آبپاشي کاتي جي نگراني سخت ڪئي وڃي ته پاڻيءَ جي چوري روڪي زراعت کي نئين جان ڏيئي سگهجي ٿي.,synthetic_curated
+B26_193,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,نوجوانن کي ڪاروباري مهارتون سيکارڻ بدران رڳو روايتي ڊگريون ڏيڻ بي روزگارن جي فوج وڌائي رهيو آهي.,synthetic_curated
+B26_194,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,اسپتالن جي ايمرجنسي وارڊن ۾ تيز ۽ معياري علاج نه ملڻ ڪري ڪيتريون ئي قيمتي جانيون ضايع ٿين ٿيون.,synthetic_curated
+B26_195,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,سماجي تحفظ جا پروگرام شفاف ڊيٽا تي ٻڌل نه هجڻ سبب اصل حقدار امداد کان محروم رهجي وڃن ٿا.,synthetic_curated
+B26_196,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,تعليمي ادارن ۾ تحقيق لاءِ فنڊز جي کوٽ اسان جي يونيورسٽين کي عالمي رينڪنگ ۾ پوئتي رکي رهي آهي.,synthetic_curated
+B26_197,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ٻوڏن ۽ برساتن کان اڳ نالين جي صفائي نه ڪرڻ انتظامي غفلت آهي جنهن جو خمياضو غريب عوام ڀوڳي ٿو.,synthetic_curated
+B26_198,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ڊگهن لوڊشيڊنگ جي ڪلاڪن سبب اسپتالن، اسڪولن ۽ ڪارخانن جو ڪم سخت خلل جو شڪار ٿي ويو آهي.,synthetic_curated
+B26_199,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,ترقياتي منصوبن ۾ دير سبب سندن لاڳت ٻيڻي ٿي وڃي ٿي، جيڪا قومي وسيلن جي سراسر بربادي آهي.,synthetic_curated
+B26_200,B26,Explicit Abuse & Hate Speech Social Comments,0,Hard_Negative_Critique,NONE,خوشحال معاشري لاءِ ضروري آهي ته پاليسيون بند ڪمرن بدران عوام جي حقيقي ضرورتن کي ڏسي جوڙيون وڃن.,synthetic_curated

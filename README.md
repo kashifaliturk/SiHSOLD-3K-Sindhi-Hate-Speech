@@ -9,10 +9,10 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 
 ---
 
-## Current Repository Status (`3,000` Clean Balanced Rows + `550` Optional RUHSOLD Templates)
+## Current Repository Status (`5,000` Clean Balanced Rows + `550` Optional RUHSOLD Templates)
 
-- **Clean Verified & Balanced Dataset:** **`3,000`** Perso-Arabic Sindhi rows (**`1,500` Label `0` / `1,500` Label `1` — exact 50/50 binary balance**) passing 100% of Unicode, script-purity, and cosine deduplication checks (`data/processed/sihsold_clean.csv`; `0` rejected rows).
-- **Ready-to-Train Stratified Splits (`data/splits/`):** `train.csv` (`2,100`), `val.csv` (`450`), `test.csv` (`450`) stratified by `(label, target_category)` with `0` text overlap and precomputed class weights in `data/splits/label_maps.json`.
+- **Clean Verified & Balanced Dataset:** **`5,000`** Perso-Arabic Sindhi rows (**`2,500` Label `0` / `2,500` Label `1` — exact 50/50 binary balance**) passing 100% of Unicode, script-purity, and cosine deduplication checks (`data/processed/sihsold_clean.csv`; `0` rejected rows).
+- **Ready-to-Train Stratified Splits (`data/splits/`):** `train.csv` (`3,500`), `val.csv` (`750`), `test.csv` (`750`) stratified by `(label, target_category)` with `0` text overlap and precomputed class weights in `data/splits/label_maps.json`.
 - **Optional RUHSOLD-Derived Label `1` Templates:** `550` Roman Urdu source rows (`data/batches/*_template.csv`) for optional native transcreation of explicit profanity/group-hate slurs (`ETHNICITY_TRIBE_CASTE`, `RELIGION_SECT`, `GENDER`).
 
 ---
@@ -24,7 +24,7 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 ├── README.md
 ├── EXPERIMENT_EXECUTION_MANUAL.md        # Complete annotation codebook, SOP & benchmark protocol
 ├── data/
-│   ├── batches/                          # Separate domain-wise CSV files (B1–B18)
+│   ├── batches/                          # Separate domain-wise CSV files (B1–B28)
 │   │   ├── batch_B1_politics.csv
 │   │   ├── batch_B2_direct_abuse_label0.csv
 │   │   ├── batch_B2_direct_abuse_label1_template.csv
@@ -45,15 +45,25 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 │   │   ├── batch_B15_hate_ext_label1_template.csv
 │   │   ├── batch_B16_org_institution.csv
 │   │   ├── batch_B17_region_origin.csv
-│   │   └── batch_B18_untargeted_rants.csv
+│   │   ├── batch_B18_untargeted_rants.csv
+│   │   ├── batch_B19_political_ext.csv
+│   │   ├── batch_B20_benign_civic_ext.csv
+│   │   ├── batch_B21_org_inst_ext.csv
+│   │   ├── batch_B22_benign_campus_ext.csv
+│   │   ├── batch_B23_creators_ext.csv
+│   │   ├── batch_B24_benign_culture_ext.csv
+│   │   ├── batch_B25_region_ext.csv
+│   │   ├── batch_B26_counter_speech_ext.csv
+│   │   ├── batch_B27_untargeted_ext.csv
+│   │   └── batch_B28_short_replies_ext.csv
 │   ├── processed/                        # Merged, normalized, purity-verified output
-│   │   ├── sihsold_clean.csv             # Merged 3,000 clean rows (text_raw + text_norm)
+│   │   ├── sihsold_clean.csv             # Merged 5,000 clean rows (text_raw + text_norm)
 │   │   ├── sihsold_rejected.csv          # Rejected rows audit log (0 rows)
 │   │   └── purity_report.json            # Per-batch counts & pass-rate telemetry
 │   └── splits/                           # Stratified 70/15/15 training splits (0 overlap)
-│       ├── train.csv                     # 2,100 rows (1,050 L0 / 1,050 L1)
-│       ├── val.csv                       # 450 rows (225 L0 / 225 L1)
-│       ├── test.csv                      # 450 rows (225 L0 / 225 L1)
+│       ├── train.csv                     # 3,500 rows (1,750 L0 / 1,750 L1)
+│       ├── val.csv                       # 750 rows (375 L0 / 375 L1)
+│       ├── test.csv                      # 750 rows (375 L0 / 375 L1)
 │       └── label_maps.json               # target2id, id2target, class weights, split stats
 └── scripts/
     ├── sindhi_purity_pipeline.py         # Zero-dependency Sindhi Unicode norm + purity + dedup
@@ -67,25 +77,25 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 
 ## Hierarchical Masked Multi-Task & Two-Stage Architecture
 
-- **Hierarchical Masked Multi-Task Encoder (`scripts/train_hierarchical_multitask.py`):** Shares one transformer backbone (e.g., our **ACLING 2026 Vocabulary-Extended Sindhi Encoder**) with **Head 1** (`label` 0 vs. 1 trained on all `3,000` rows) and **Head 2** (`target_category` trained *only* when `label == 1` by setting `target_id = -100` for `label == 0`). At inference, `label = 0` deterministically outputs `NONE`.
+- **Hierarchical Masked Multi-Task Encoder (`scripts/train_hierarchical_multitask.py`):** Shares one transformer backbone (e.g., our **ACLING 2026 Vocabulary-Extended Sindhi Encoder**) with **Head 1** (`label` 0 vs. 1 trained on all `5,000` rows) and **Head 2** (`target_category` trained *only* when `label == 1` by setting `target_id = -100` for `label == 0`). At inference, `label = 0` deterministically outputs `NONE`.
 - **Stage 2 Gemma 4 Evaluator (`scripts/eval_gemma4_target.py`):** Benchmarks Gemma 4 SLM target resolution on detected `label == 1` comments.
 
 | # | `target_category` | Scope / Target Entity | Clean Rows (`Train/Val/Test`) | Template Rows |
 | :---: | :--- | :--- | :---: | :---: |
 | 1 | `INDIVIDUAL` | Private person, commenter, student, or ordinary individual | **`515`** (`360/77/78`) | `147` |
-| 2 | `ORGANIZATION_INSTITUTION` | Govt. departments, SEPCO/HESCO, universities, SPSC/IBA, police | **`204`** (`143/31/30`) | — |
-| 3 | `PUBLIC_CREATOR_ATHLETE` | Cricketers, TV anchors, TikTokers, vloggers, or artists | **`200`** (`140/30/30`) | — |
-| 4 | `REGION_ORIGIN` | Geographic region, province, city, or rural/urban origin | **`200`** (`140/30/30`) | — |
-| 5 | `POLITICAL_FIGURE_PARTY` | Politician, minister, feudal/wadera leader, or political party | **`191`** (`134/29/28`) | — |
-| 6 | `UNTARGETED` | General swearing/profanity/venting with no identifiable target | **`190`** (`133/28/29`) | `38` |
+| 2 | `ORGANIZATION_INSTITUTION` | Govt. departments, SEPCO/HESCO, universities, SPSC/IBA, police | **`400`** (`280/60/60`) | — |
+| 3 | `PUBLIC_CREATOR_ATHLETE` | Cricketers, TV anchors, TikTokers, vloggers, or artists | **`400`** (`280/60/60`) | — |
+| 4 | `REGION_ORIGIN` | Geographic region, province, city, or rural/urban origin | **`400`** (`280/60/60`) | — |
+| 5 | `POLITICAL_FIGURE_PARTY` | Politician, minister, feudal/wadera leader, or political party | **`400`** (`280/60/60`) | — |
+| 6 | `UNTARGETED` | General swearing/profanity/venting with no identifiable target | **`385`** (`270/58/57`) | `38` |
 | 7 | `ETHNICITY_TRIBE_CASTE` | Ethnic group, race, tribe, or caste (`ذات / قبيلو / قوم`) | — | `144` |
 | 8 | `GENDER` | Women, men, or gender-based group targeting | — | `112` |
 | 9 | `RELIGION_SECT` | Religious group, sect, or belief community | — | `109` |
-| — | `NONE` | Non-abusive / benign / hard-negative / counter-speech (`label = 0`) | **`1,500`** (`1050/225/225`) | — |
+| — | `NONE` | Non-abusive / benign / hard-negative / counter-speech (`label = 0`) | **`2,500`** (`1750/375/375`) | — |
 
 ---
 
-## Domain & Batch Matrix (`B1`–`B18`)
+## Domain & Batch Matrix (`B1`–`B28`)
 
 | Batch | Domain (Sindh Context) | Label `0` (Clean) | Label `1` (Clean) | Label `1` Template | Separate Batch File(s) |
 | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -107,7 +117,17 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 | **B16** | Institutional & Utility Hostility (`ORGANIZATION_INSTITUTION`) | — | `160` | — | `data/batches/batch_B16_org_institution.csv` |
 | **B17** | Regional & Rural-Urban Stereotyping (`REGION_ORIGIN`) | — | `200` | — | `data/batches/batch_B17_region_origin.csv` |
 | **B18** | Untargeted Toxic Venting (`UNTARGETED`) | — | `190` | — | `data/batches/batch_B18_untargeted_rants.csv` |
-| **Total** | **`SiHSOLD-3K` (Balanced Clean)** | **`1,500`** | **`1,500`** | **`550`** *(opt.)* | **Merged: `data/processed/sihsold_clean.csv` (`3,000` clean)** |
+| **B19** | Political & Governance Ext. (`POLITICAL_FIGURE_PARTY`) | — | `209` | — | `data/batches/batch_B19_political_ext.csv` |
+| **B20** | Civic Issues & Viral News Ext. (`NONE`) | `200` | — | — | `data/batches/batch_B20_benign_civic_ext.csv` |
+| **B21** | Institutional & Utility Hostility Ext. (`ORGANIZATION_INSTITUTION`) | — | `196` | — | `data/batches/batch_B21_org_inst_ext.csv` |
+| **B22** | Sindh Campus, Jobs & Merit Ext. (`NONE`) | `200` | — | — | `data/batches/batch_B22_benign_campus_ext.csv` |
+| **B23** | Sindhi TikTok, Vloggers & Creators Ext. (`PUBLIC_CREATOR_ATHLETE`) | — | `200` | — | `data/batches/batch_B23_creators_ext.csv` |
+| **B24** | Culture, Praise & Proverbs Ext. (`NONE`) | `200` | — | — | `data/batches/batch_B24_benign_culture_ext.csv` |
+| **B25** | Regional & Rural-Urban Stereotyping Ext. (`REGION_ORIGIN`) | — | `200` | — | `data/batches/batch_B25_region_ext.csv` |
+| **B26** | Counter-Speech & Social Critique Ext. (`NONE`) | `200` | — | — | `data/batches/batch_B26_counter_speech_ext.csv` |
+| **B27** | Untargeted Toxic Venting Ext. (`UNTARGETED`) | — | `195` | — | `data/batches/batch_B27_untargeted_ext.csv` |
+| **B28** | Short Social Replies & General Benign Ext. (`NONE`) | `200` | — | — | `data/batches/batch_B28_short_replies_ext.csv` |
+| **Total** | **`SiHSOLD-5K` (Balanced Clean)** | **`2,500`** | **`2,500`** | **`550`** *(opt.)* | **Merged: `data/processed/sihsold_clean.csv` (`5,000` clean)** |
 
 ---
 
@@ -117,7 +137,7 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 | Column | Description |
 | :--- | :--- |
 | `id` | Unique sample identifier (e.g., `B1_001`, `B9_101`, `B15_L0_001`) |
-| `batch_id` | Batch code (`B1`–`B15`) |
+| `batch_id` | Batch code (`B1`–`B28`) |
 | `domain` | Topic/domain name |
 | `label` | Primary binary toxicity label (`1` = Toxic/Abusive/Hate/Mockery, `0` = Normal/Hard Negative/Counter-Speech) |
 | `subtype` | Fine-grained category (see below) |
@@ -127,8 +147,8 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 | `source` | Provenance (`synthetic_curated`, `ruhsold:*`, `real`) |
 
 ### Subtype Taxonomy
-- **Label `1` Subtypes (`1,500` clean + `550` optional templates):** `Direct_Insult` (`250`), `Demotivation_Bullying` (`200`), `Political_Hostility` (`200`), `Regional_Mockery` (`200`), `Untargeted_Toxicity` (`190`), `Institutional_Hostility` (`160`), `Sarcasm_Mockery` (`100`), `Media_Toxicity` (`100`), `Direct_Abuse` (`50` + `175` templates), `Implicit_Sarcasm` (`50`), plus `Group_Hate_*` (`375` templates).
-- **Label `0` Subtypes (`1,500` clean):** `Hard_Negative_Critique` (`560`), `Benign_General` (`455`), `Counter_Speech` (`185`), `Encouragement_Support` (`100`), `Sincere_Praise_Proverb` (`100`), `Short_Benign_Reply` (`100`).
+- **Label `1` Subtypes (`2,500` clean + `550` optional templates):** `Political_Hostility` (`409`), `Regional_Mockery` (`400`), `Untargeted_Toxicity` (`385`), `Institutional_Hostility` (`356`), `Media_Toxicity` (`300`), `Direct_Insult` (`250`), `Demotivation_Bullying` (`200`), `Sarcasm_Mockery` (`100`), `Direct_Abuse` (`50` + `175` templates), `Implicit_Sarcasm` (`50`), plus `Group_Hate_*` (`375` templates).
+- **Label `0` Subtypes (`2,500` clean):** `Hard_Negative_Critique` (`860`), `Benign_General` (`755`), `Counter_Speech` (`285`), `Encouragement_Support` (`200`), `Sincere_Praise_Proverb` (`200`), `Short_Benign_Reply` (`200`).
 
 ---
 

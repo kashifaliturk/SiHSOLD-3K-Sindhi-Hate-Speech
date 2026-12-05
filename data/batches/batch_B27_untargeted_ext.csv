@@ -1,0 +1,196 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B27_001,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هيءَ ڪهڙي آفت واري گرمي پئي آهي، رڳو دروازو کولڻ سان منهن تي باهه جا شعلا پيا لڳن.,synthetic_curated
+B27_002,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڄ ته هوا به رسي وئي آهي، گهٽ ۽ پگهر ۾ ويهي دماغ چڪرائجڻ لڳو آهي.,synthetic_curated
+B27_003,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,موسم جي هيءَ بي رحم تپش هاڻي برداشت کان ٻاهر ٿي وئي آهي، سڄو جسم سڙي رهيو آهي.,synthetic_curated
+B27_004,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻاهر ڌوڙ جو طوفان ۽ اندر اٻڙڪ، اهڙي نحس موسم ۾ ڪم ڪار سڀ ٺپ ٿي ويا آهن.,synthetic_curated
+B27_005,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رات جو به ٿڌي هوا جو هڪ جهوٽو نٿو ملي، ڄڻ سڄو شهر تندور جي اندر بند هجي.,synthetic_curated
+B27_006,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,برسات جا چار ڦڙا ڇا پيا، گهٽيون گندگيءَ ۽ گپ جو تلاءُ بڻجي ويون، لعنت اهڙي گند تي.,synthetic_curated
+B27_007,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سج اهڙو تپيو آهي جو پيرن هيٺان زمين به ٽانڊن جيان ساڙي رهي آهي، عجب مصيبت آهي.,synthetic_curated
+B27_008,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اچانڪ مٽيءَ جي طوفان سڄو گهر خاڪ سان ڀري ڇڏيو، صبح کان صاف صفائي اجائي وئي.,synthetic_curated
+B27_009,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هيءَ چيپائيندڙ گهم ساهه کڻڻ به ڏکيو ڪري ڇڏيو آهي، ڪپڙا پگهر سان چنبڙي پيا آهن.,synthetic_curated
+B27_010,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چيلهه ٽوڙيندڙ لڪ ۽ مٿان آسمان تان وسندڙ باهه، هي ڏينهن ڪڏهن پورو ٿيندو خدا ڄاڻي.,synthetic_curated
+B27_011,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٿڌ به اهڙي گندي پئي آهي جو هٿ پير سُسي پيا آهن، ڪم ڪرڻ جي همت ئي مري وئي.,synthetic_curated
+B27_012,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڄ جي ڪوهيڙي ته حد ڪري ڇڏي، ٻه قدم اڳيان ڪجهه نظر نٿو اچي ۽ سفر عذاب بڻيل آهي.,synthetic_curated
+B27_013,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گپ ۽ چيڪڙ ۾ پير ترڪندي ترڪندي بچيو، برسات کان پوءِ هر پاسي رڳو گند پکڙيل آهي.,synthetic_curated
+B27_014,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄي دوپهر گرم هوا جي جهولن مت ماري ڇڏي، هاڻي مٿي ۾ شديد سور پئجي ويو آهي.,synthetic_curated
+B27_015,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هيءَ اٻڙڪ انسان کي چريو ڪري ڇڏيندي، پکو هلائي به رڳو گرم ٻاڦ منهن تي پئي اچي.,synthetic_curated
+B27_016,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪارا ڪڪر رڳو ڏيکاءَ لاءِ اچن ٿا ۽ پوءِ گهٽ وڌائي غائب ٿي وڃن ٿا، بيزار ڪندڙ موسم!,synthetic_curated
+B27_017,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پير رکو ته بوٽ چيڪڙ ۾ ڦاسي وڃن، هن برسات سڄو مزو خراب ڪري گندگي ڦهلائي ڇڏي.,synthetic_curated
+B27_018,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رات جو مڇرن جو لشڪر ۽ گهم جو عذاب، نه سمهڻ ڏين ٿا نه جاڳي ويهڻ جو سک آهي.,synthetic_curated
+B27_019,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سرد هوا هڏن تائين گهڙي وئي آهي، اهڙي موسم ۾ بستري مان نڪرڻ به سزا وانگر لڳي ٿو.,synthetic_curated
+B27_020,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,آسمان تان ڄڻ تپيل سيهو وسي رهيو هجي، هن گرمائش ته ساهه ئي سڪائي ڇڏيو آهي.,synthetic_curated
+B27_021,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر پاسي ڌوڙ اڏامي پئي، اکيون سڙي لال ٿي ويون آهن ۽ نڪ ۾ مٽي ڀرجي وئي آهي.,synthetic_curated
+B27_022,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,موسم جي اوچتي تبديليءَ سڄي طبيعت ناس ڪري ڇڏي، زکام ۽ بخار جان نٿا ڇڏين.,synthetic_curated
+B27_023,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بنا برسات جي رڳو چڪر ڏيندڙ گهم، هي موسم کليءَ طرح اعصابن جو امتحان وٺي پئي.,synthetic_curated
+B27_024,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻاهر نڪرجي ته اُس ساڙي ٿي، اندر ويهجي ته گهٽ ساهه ٻوساٽي ٿي، آخر وڃجي ڪيڏانهن!,synthetic_curated
+B27_025,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڄ جي تيز هوائن سڄي اڱڻ ۾ ڪچرو آڻي ڍير ڪري ڇڏيو، ڏسي ئي باهه پئي لڳي.,synthetic_curated
+B27_026,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,صبح کان شام تائين آسمان دونهين ۽ گرد سان ڀريل آهي، ساهه کڻڻ به مشڪل لڳي پيو.,synthetic_curated
+B27_027,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,تندور جهڙي هوا جسم کي ساڙي پئي ڇڏي، اهڙي تپش ۾ هڪ قدم هلڻ به جبل کڻڻ برابر آهي.,synthetic_curated
+B27_028,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ ته گندو گپ مٿان گٽرن جو اٿلڻ، هن پليت حالت ۾ هلڻ به محال ٿي پيو آهي.,synthetic_curated
+B27_029,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سياري جي هيءَ خشڪ ۽ بي رحم هوا چمڙي ڦاڙي رهي آهي، رڳو تڪليف ئي تڪليف آهي.,synthetic_curated
+B27_030,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گرميءَ کان پناه گهرجي ته ڪٿان ملي، هر ڪنڊ مان تپيل باهه جي لهر نڪري رهي آهي.,synthetic_curated
+B27_031,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چوراهي تي هر ڪو اڳتي نڪرڻ جي چڪر ۾ ڦاٿو پيو آهي، هارن وڄائي ڪن ڦاڙي ڇڏيائون.,synthetic_curated
+B27_032,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄو روڊ کڏن سان ڀريو پيو آهي، موٽرسائيڪل هلايون ته چيلهه جا جوڙ نڪري وڃن.,synthetic_curated
+B27_033,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ ته اڳيئي دير ٿي رهي آهي، مٿان هن نحس ٽريفڪ جام سڄو وقت کائي ڇڏيو.,synthetic_curated
+B27_034,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پيٽرول پمپ تي ميلن تائين قطار لڳل آهي، اڌ ڏينهن ته رڳو تيل وٺڻ ۾ برباد ٿي ويو.,synthetic_curated
+B27_035,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رستي جي وچ ۾ خراب گاڏي بيهاري سڄو ٽريفڪ بند ڪري ڇڏيو آهي، عجيب بيهودگي آهي.,synthetic_curated
+B27_036,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻن منٽن جو رستو اڄ ڏيڍ ڪلاڪ ۾ طئي ٿيو، اهڙي رولاڪ آمدرفت تي هزار لعنت هجي.,synthetic_curated
+B27_037,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,مٽي اڏاريندڙ ٽرڪون ۽ ڪن چيريندڙ پريشر هارن، روڊ تي نڪرڻ معني پنهنجو خون ساڙڻ.,synthetic_curated
+B27_038,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اچانڪ ٽائر پنچر ٿي ويو ۽ چوطرف ڪو دڪان به ناهي، اڄ جو ڏينهن ئي منحوس نڪتو آهي.,synthetic_curated
+B27_039,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,غلط پاسي کان ايندڙ گاڏين سڄي گلي بلاڪ ڪري وڌي آهي، نه ڪنهن کي تڪڙ نه ڪنهن کي احساس.,synthetic_curated
+B27_040,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رڪشن جي دونهين ۽ شور ساهه منجهائي ڇڏيو آهي، هي شهر گيس چيمبر بڻجي چڪو آهي.,synthetic_curated
+B27_041,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,روز صبح ساڳي رستا بندش ۽ ساڳيو عذاب، وقت تي پهچڻ هاڻي خواب بڻجي ويو آهي.,synthetic_curated
+B27_042,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,برسات کان پوءِ کڏا پاڻيءَ سان ڀرجي لڪل ڦاهو بڻجي ويا آهن، گاڏي جو سڄو هيٺيون حصو لڳي پيو.,synthetic_curated
+B27_043,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سگنل کلي وڃي به اڳتي وڌڻ جي جاءِ ناهي، هر پاسي ڦاٿل گاڏين جو جنگل لڳو پيو آهي.,synthetic_curated
+B27_044,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بس ۾ پير رکڻ جيتري به جاءِ ناهي ۽ مٿان گندو پگهر، سفر ناهي پر ڪا سزا پئي هلندي آهي.,synthetic_curated
+B27_045,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,شام جو پنجين کان نائين تائين مکيه شاهراهه مڪمل قبرستان بڻيل رهي ٿي، بيزار ٿي پياسين.,synthetic_curated
+B27_046,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ ناليءَ جو پاڻي روڊ تي بيٺل آهي ۽ مٿان تيز گاڏيون گندو پاڻي اڇلائينديون لنگهن پيون، حد آهي!,synthetic_curated
+B27_047,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,باڊيءَ جا پرزا کڙڪندي کڙڪندي لهڻ وارا آهن پر هيءَ ٹٽل سڙڪ ختم ئي نٿي ٿئي.,synthetic_curated
+B27_048,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بي وقتي کوٽائي ڪري سڄو رستو پٽي ڇڏيو آهي، هاڻي مٽيءَ جي دوزخ مان گذرڻو پوي ٿو.,synthetic_curated
+B27_049,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جيڏانهن منهن ڪر، اتي ٽريفڪ جي ڀير ۽ بيهودو گوڙ، سڪون سان هلڻ ته وسري ويو آهي.,synthetic_curated
+B27_050,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪرايو به آسمان تي چاڙهي ڇڏيو آهي ۽ گاڏين جي حالت ڪچري جي دٻي جهڙي آهي.,synthetic_curated
+B27_051,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڃا گهران نڪتو مس آهيان ته اڳيان طويل جام ملي ويو، سڄو موڊ غارت ٿي ويو.,synthetic_curated
+B27_052,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رات جي اونداهيءَ ۾ بنا بتين جي ڊوڙندڙ گاڏيون موت کي دعوت ڏئي رهيون آهن، توبهه توبهه!,synthetic_curated
+B27_053,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پارڪنگ جي نالي تي رڳو ڦرلٽ آهي ۽ گاڏي بيهارڻ لاءِ هڪ فٽ زمين به نٿي ملي.,synthetic_curated
+B27_054,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گندگيءَ جي ڍيرن اڌ روڊ والاري ورتو آهي، اتان لنگهندي نڪ بند ڪرڻو پوي ٿو.,synthetic_curated
+B27_055,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر گهٽيءَ ۾ بريڪر اهڙا اوچا ٺهيل آهن ڄڻ چڙهائي چڙهڻي هجي، سڄي بدن ۾ سور پئجي ويو.,synthetic_curated
+B27_056,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,واپس گهر اچڻ وقت سڄي توانائي رستي جي رلڻ ۾ ختم ٿي وڃي ٿي، نڪمي زندگي لڳي پئي.,synthetic_curated
+B27_057,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پيدل هلڻ وارن لاءِ فوٽ پاٿ ئي ناهي بچيو، موٽرسائيڪلون پٺيان چڙهي اچن ٿيون.,synthetic_curated
+B27_058,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اوچتو مين روڊ تي لوهه جو ڪلو لڳي ويو ۽ ٽائر سيٽي وڄائي ويهي رهيو، لعنت اهڙي نصيب تي.,synthetic_curated
+B27_059,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گهوڙن جيان ڊوڙندڙ لوڊر رڪشن روڊ تي دهشت مچائي ڇڏي آهي، هر وقت حادثن جو خطرو رهي ٿو.,synthetic_curated
+B27_060,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چار ڪلوميٽرن جي مفاصلي تي به پورو ڪلاڪ ضايع ٿئي ته ڪم جو ڪهڙو مزو رهندو.,synthetic_curated
+B27_061,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بتي وري گم ٿي وئي ۽ انورٽر به چيئون چيئون ڪري بند ٿي ويو، اونداهو عذاب شروع!,synthetic_curated
+B27_062,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڃا ڪم شروع مس ڪيو هو ته بجلي هلي وئي ۽ سڄي محنت بنا محفوظ ٿيڻ جي ضايع ٿي وئي.,synthetic_curated
+B27_063,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,موبائيل جي بيٽري پنج سيڪڙو تي بيٺل آهي ۽ چارجنگ جو نالو نشان ناهي، دماغ سڙي پيو.,synthetic_curated
+B27_064,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هن ڦٽل انٽرنيٽ تي هڪ سادي تصوير به ڏهن منٽن ۾ کلي ٿي، پئسا کائي رڳو دوکو ڏين پيا.,synthetic_curated
+B27_065,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,وائي فائي سگنل پورن ڏيکاري ٿو پر هڪ پيغام به اڳتي نٿو وڃي، ڇا بڪواس نظام آهي.,synthetic_curated
+B27_066,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ايپ اوچتو ڪريش ٿي وئي ۽ سڄي ڀريل فارم جي معلومات اڏامي وئي، ڀڃي ڇڏيان هن فون کي!,synthetic_curated
+B27_067,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ليپ ٽاپ عين وقت تي اپڊيٽ تي بيهي رهيو ۽ هاڻي گهنٽي تائين کلڻ جو نالو نٿو وٺي.,synthetic_curated
+B27_068,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اونداهي ڪمري ۾ رڳو فون جي روشنيءَ تي ويهي وقت ڪٽڻو پوي پيو، عجب بيوس زندگي آهي.,synthetic_curated
+B27_069,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سست رفتار نيٽ ورڪ جي ڪري آن لائين ڪلاس ۾ رڳو ٽٽل آواز ٻڌڻ ۾ اچي ٿو، مٿو ڦاٽي پيو.,synthetic_curated
+B27_070,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چارجر خراب ٿي پيو ۽ اضافي تار به ڪٿي گم آهي، اڄ سڀ شيون گڏجي ضد تي بيٺل آهن.,synthetic_curated
+B27_071,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ فائل موڪلڻي هئي، اڌ ڪلاڪ کان گول چڪر ڦرندو پيو رهي پر اڳتي نٿي وڌي.,synthetic_curated
+B27_072,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,وولٽيج ايتري گهٽ آهي جو بلب به ڏيئي جيان ٽمڪي رهيو آهي ۽ پکو سستيءَ سان ڦري ٿو.,synthetic_curated
+B27_073,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄو ڊيٽا پيڪيج خالي ٿي ويو پر رفتار اڃا تائين ڪڇئون جهڙي آهي، سراسر بيوقوفي آهي.,synthetic_curated
+B27_074,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,فون گرم ٿي ٽانڊو بڻجي ويو آهي ۽ اسڪرين هر ٻئي سيڪنڊ کان پوءِ جمي بيهي رهي ٿي.,synthetic_curated
+B27_075,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪمپيوٽر جو هارڊ ڊرائيو اوچتو آواز ڪرڻ بند ڪري ويو، سالن جو گڏ ڪيل ڪم خطري ۾ پئجي ويو.,synthetic_curated
+B27_076,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,روٽر کي پنج دفعا بند ڪري ٻيهر هلايو پر ڳاڙهي بتي ٻرندي رهي ٿي، لعنت هجي اهڙي ڪنيڪشن تي.,synthetic_curated
+B27_077,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جڏهن به ضروري فون ڪرڻو هوندو آهي ته سگنل غائب ٿي ويندا آهن، هي ڇا مذاق لڳو پيو آهي.,synthetic_curated
+B27_078,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ايپليڪيشن هر کلڻ تي نئون ايرر ڏيکاري بيهي رهي ٿي، ٺاهيندڙن کي ڇا عقل ناهي هوندو!,synthetic_curated
+B27_079,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ايس ايم ايس جو او ٽي پي اڌ ڪلاڪ پوءِ اچي ٿو جڏهن وقت ختم ٿي چڪو هوندو آهي، بيڪار سهولت!,synthetic_curated
+B27_080,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,يو پي ايس جي بيٽري هڪ ڪلاڪ به نٿي هلي، اڌ رات جو سڀ بند ٿي گهٽ مچائي ڇڏي ٿي.,synthetic_curated
+B27_081,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,نئون سافٽ ويئر انسٽال ڪندي سڄو سسٽم سست ٿي ويو، هاڻي هر ڪلڪ تي انتظار ڪرڻو پوي ٿو.,synthetic_curated
+B27_082,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بنا خبرداريءَ جي اڌ ڏينهن بتي غائب رهي ته گهر جو سمورو نظام درهم برهم ٿي وڃي ٿو.,synthetic_curated
+B27_083,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ائين ٿو لڳي ڄڻ ڊائون لوڊ نه پر قيامت جو انتظار ڪري رهيا هجون، ننانوي سيڪڙو تي اٽڪي پيو آهي.,synthetic_curated
+B27_084,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اسپيڪر مان رڳو گندو شور نڪري رهيو آهي، هڪ لفظ به صاف سمجهه ۾ نٿو اچي.,synthetic_curated
+B27_085,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ايئر بڊز جو هڪ پاسو اوچتو بند ٿي ويو، هاڻي ٻڌڻ جو سمورو لطف برباد ٿي ويو.,synthetic_curated
+B27_086,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بار بار پاسورڊ غلط ٻڌائي لاگ ان بلاڪ ڪري ڇڏيائون، جڏهن ته اکر هڪ هڪ ڪري صحيح لکيو هو.,synthetic_curated
+B27_087,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ويب سائيٽ هر ٽيهين سيڪنڊ تي ري فريش ٿي سڄو لکيل مواد غائب ڪري ڇڏي ٿي، وحشت پئي ٿئي.,synthetic_curated
+B27_088,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,آواز اڳتي ۽ تصوير پٺتي پئي هلي، هي وڊيو ڪال آهي يا ڪو اڻپورو ڊرامو!,synthetic_curated
+B27_089,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پاور بئنڪ به خالي پئي آهي ۽ ٻاهر بادل گجگوڙ ڪري رهيا آهن، اڄ ته پوري رات اونداهه ۾ گذرندي.,synthetic_curated
+B27_090,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٽچ اسڪرين پنهنجي مرضيءَ سان بٽڻ دٻائي رهي آهي، هي فون هاڻي منهنجو امتحان وٺي پيو.,synthetic_curated
+B27_091,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,صبح جا ست وڳا نه آهن ته ڀرسان جنريٽر جي گڙگڙاٽ ننڊ حرام ڪري ڇڏي، ڪن ٻوڙا ٿي پيا.,synthetic_curated
+B27_092,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,تڪڙ ۾ چانهه جو ڪپ سڌو کليل ڪاپين تي اونڌو ٿي ويو، اڄ پوري ڏينهن جو ستيا ناس ٿي ويو.,synthetic_curated
+B27_093,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گهڙيءَ جو الارم نه وڳو ۽ اک پوري هڪ ڪلاڪ دير سان کلي، سڄو شيڊول تباهه ٿي ويو.,synthetic_curated
+B27_094,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چاٻيون ڪٿي رکي وسري ويون آهن، اڌ ڪلاڪ کان سڄو گهر الٽ پلت ڪري ڇڏيو پر نٿيون ملن.,synthetic_curated
+B27_095,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٽهڪندي کير اٿلي سڄو چلهو گندو ڪري ڇڏيو، هاڻي هڪ ڪلاڪ رڳو صفائيءَ ۾ لڳندو.,synthetic_curated
+B27_096,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پير جي ننڍي آڱر اوچتو پلنگ جي پائي سان ٽڪرائي وئي، اهڙو تيز سور جو اکين مان پاڻي نڪري آيو.,synthetic_curated
+B27_097,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,آرڊر ڪيل ماني ٻن ڪلاڪن کان پوءِ به برف جهڙي ٿڌي ۽ بي سواد ملي، پئسا کڏ ۾ ويا.,synthetic_curated
+B27_098,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄو هفتو سنڀاليل شيشي جو گلاس هٿ مان ڇڏائجي ٽڪرا ٽڪرا ٿي ويو، عجب نحوست آهي.,synthetic_curated
+B27_099,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گهر جا ڪم ختم ٿيڻ جو نالو ئي نٿا وٺن، هڪ شيءِ ٺيڪ ڪريان ته ٻي ٽٽي پوي ٿي.,synthetic_curated
+B27_100,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻاهر ڪنهن مرمت جو ٺڪ ٺڪ سڄو ڏينهن دماغ چاٽي ويو آهي، هڪ پل لاءِ سڪون نصيب ناهي.,synthetic_curated
+B27_101,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,استري لڳائيندي نئون سوٽ سڙي ڪارو ٿي ويو، اکين آڏو پئسا رک ٿيندي ڏسي دل سڙي ويو.,synthetic_curated
+B27_102,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جنهن شيءِ تي هٿ رکان ٿو سا ئي خراب نڪري پئي، خبر ناهي اڄ ڪهڙو منحوس گهڙي هلي پئي.,synthetic_curated
+B27_103,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پاڻيءَ جي ٽينڪي خالي ٿي وئي ۽ موٽر هلڻ جو نالو نٿي وٺي، صبح جو سڄو ڪم رلجي ويو.,synthetic_curated
+B27_104,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,کائڻ ۾ ايترا مرچ وڌل آهن جو زبان سڙي وئي، پورو مزو برباد ڪري ڇڏيائون.,synthetic_curated
+B27_105,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,نئين خريد ڪيل جتيءَ پهرين ئي ڏينهن پيرن تي ڦڦوڙي وجهي ڇڏي، لعنت اهڙي خريداريءَ تي.,synthetic_curated
+B27_106,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,فريج جو دروازو کليل رهجي ويو ۽ اندر پيل سڀ شيون ڳري گند ٿي ويون، نئون عذاب!,synthetic_curated
+B27_107,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,کاڌي جي انتظار ۾ پيٽ ۾ چوئا ڊوڙڻ لڳا پر دڪان تان اڃا ڪو پتو ناهي.,synthetic_curated
+B27_108,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پکو صفائيءَ کان پوءِ به اڳي کان وڌيڪ شور ڪري رهيو آهي، سڄي محنت مٽيءَ ۾ ملي وئي.,synthetic_curated
+B27_109,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گندي ناليءَ جي ڌپ کليل دريءَ مان سڄي ڪمري ۾ ڀرجي وئي آهي، الٽي اچڻ واري آهي.,synthetic_curated
+B27_110,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رڌ پچاءُ ڪندي لوڻ گهڻو پئجي ويو ۽ سڄو ٻوڙ کارو زهر بڻجي ويو، هاڻي ڇا کائجي!,synthetic_curated
+B27_111,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,کاڌي مٿان مکين جو حملو بند ئي نٿو ٿئي، هڪ پل چين سان کائڻ به محال آهي.,synthetic_curated
+B27_112,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,نئين پين خريد ڪئي ۽ گهر اچي لکڻ ويٺس ته مس ئي خشڪ نڪتي، بيڪار مال!,synthetic_curated
+B27_113,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چمچو کڻندي ٺهيل سالن فرش تي پکڙجي ويو، هاڻي بکايل پيٽ سان فرش اگهڻو پوندو.,synthetic_curated
+B27_114,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,کيسو ڇانڊي ڏٺم ته رڳو ٽٽل سڪا بچيا آهن، خرچا ختم ئي نٿا ٿين.,synthetic_curated
+B27_115,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جنهن ڪپڙي کي هٿ لڳايان ٿو سو ميراڻو پيو آهي، ڌوٻي به غائب ۽ مشين به خراب.,synthetic_curated
+B27_116,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چانهه ۾ مٺاس بلڪل ناهي ۽ دودپتي سڙيل لڳي پئي، هيءَ به ڪا صبح آهي!,synthetic_curated
+B27_117,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رات جو پير ڦسلي ويو ۽ گوڏي ۾ اهڙو موچ آيو جو هاڻي اٿڻ ويهڻ به ڏکيو آهي.,synthetic_curated
+B27_118,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڊليوري وارو غلط پارسل ڏيئي ويو ۽ هاڻي واپسيءَ لاءِ رڳو بهانا ملي رهيا آهن، وڏو عذاب.,synthetic_curated
+B27_119,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪمري جي بتي ڦڙڦڙائي بند ٿي وئي ۽ گهر ۾ ڪو اضافي بلب به ناهي پيو.,synthetic_curated
+B27_120,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻاهر جي گندگيءَ مان ايندڙ ڌپ ۽ مڇرن جي فौج، گهر اندر رهڻ به جنجال بڻجي پيو آهي.,synthetic_curated
+B27_121,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڄ ته ٿڪاوٽ کان جسم ٽٽي رهيو آهي، ڄڻ ڪنهن سڄو ڏينهن پٿر ڍويايا هجن.,synthetic_curated
+B27_122,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رات جا ٽي وڳا آهن پر اکين مان ننڊ ائين غائب آهي ڄڻ ڪڏهن آئي ئي نه هجي.,synthetic_curated
+B27_123,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ تنگ ڪندڙ مٿي جو سور صبح کان پيڇو نٿو ڇڏي، آواز ٻڌي دل پيو گهٻرائي.,synthetic_curated
+B27_124,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پئسا هٿ ۾ اچن ئي نٿا ته ختم اڳيئي ٿي وڃن ٿا، مهانگائيءَ ساهه سڪائي ڇڏيو آهي.,synthetic_curated
+B27_125,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٻن ڪلاڪن کان بيٺو انتظار ڪري رهيو آهيان، ڄڻ منهنجي وقت جي ڪا قيمت ئي ناهي.,synthetic_curated
+B27_126,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄو هفتو بي مقصد ڊوڙ ڀڄ ۾ گذري ويو ۽ هٿ ۾ ڪجهه به نه آيو، عجيب خاليپڻو آهي.,synthetic_curated
+B27_127,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ذهن ايترو منجهيل آهي جو سادي ڳالهه به ٻه دفعا پڙهڻ کان پوءِ سمجهه ۾ نٿي اچي.,synthetic_curated
+B27_128,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بينا مطلب جا ڊگها اجلاس ۽ بيهودا بحث ٻڌي ڪن پٽجي ويا، ڪم جي ڳالهه هڪ به ناهي.,synthetic_curated
+B27_129,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,موڪل جو ڏينهن به رڳو پريشانين ۽ اڻپوري ڪمن جي فهرست پوري ڪرڻ ۾ سڙي ويو.,synthetic_curated
+B27_130,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اهڙو چڙچڙاپڻ چڙهيو پيو آهي جو پنهنجو پاڇو ڏسي به غصو پيو اچي.,synthetic_curated
+B27_131,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪلهن ۽ ڪمر ۾ ايترو سخت دٻاءُ آهي جو سڌو ويهڻ به سزا لڳي رهيو آهي.,synthetic_curated
+B27_132,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر مهيني بجيٽ اهڙو ڦاٽي پوي ٿو جو اڌ مهيني ۾ ئي قرض کڻڻ جو سوچڻو پوي ٿو.,synthetic_curated
+B27_133,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بس، هاڻي وڌيڪ برداشت نٿو ٿئي، هر پاسي کان دٻاءُ اچي مٿي تي چڙهي پيو آهي.,synthetic_curated
+B27_134,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٽه ڏينهن کان لڳاتار جاڳڻ سبب اکيون سڄي ويون آهن ۽ دماغ سن ٿي پيو آهي.,synthetic_curated
+B27_135,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ننڍي ننڍي ڳالهه تي دل گهٻرائڻ لڳو آهي، هيءَ مسلسل ڀڄ ڊڪ انسان کي کوکلو ڪري ڇڏي ٿي.,synthetic_curated
+B27_136,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,دڪان تي وڃو ته هر شيءِ جا اگهه آسمان سان ڳالهيون ڪن پيا، ماڻهو جيئي ته ڪيئن جيئي!,synthetic_curated
+B27_137,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڃا هڪ پريشاني لهي نٿي ته ٻي تيار بيٺي هوندي آهي، هي سلسلو ڪڏهن رڪجندو.,synthetic_curated
+B27_138,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄي رات پاسا ورائيندي گذري وئي، صبح جو اٿندي ئي ٿڪاوٽ جا جبل مٿي تي پيا آهن.,synthetic_curated
+B27_139,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بکايل پيٽ ۽ خالي کيسو گڏجي ماڻهوءَ جي سڄي خوشي نگلي وڃن ٿا، تلخ حقيقت آهي.,synthetic_curated
+B27_140,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڄ ڪنهن به ڪم ۾ دل نٿي لڳي، بس دل چوي ٿو هي سمورو گوڙ بند ٿي وڃي.,synthetic_curated
+B27_141,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ سادي ڪاغذ لاءِ چئن ڪلاڪن تائين قطار ۾ بيهي پير سُڄي ويا، واهه جو سسٽم!,synthetic_curated
+B27_142,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بيزاريءَ جي حد ٿي وئي آهي، روز ساڳيو چڪر ۽ ساڳيا بي رنگ ڏينهن کائي رهيا آهن.,synthetic_curated
+B27_143,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,آواز ايترو مٿو کائي ويا آهن جو ڪنهن سان ڳالهائڻ تي به دل نٿو چوي.,synthetic_curated
+B27_144,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,کائڻ پيئڻ جو وقت ناهي ۽ دٻاءُ مٿان ٽٽي پيو آهي، معدي ۾ سڙن شروع ٿي وئي آهي.,synthetic_curated
+B27_145,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,خرچ ڏينهون ڏينهن وڌندا وڃن پيا ۽ آمدني ساڳي جاءِ تي ڄميل بيٺي آهي، مت ماري وئي.,synthetic_curated
+B27_146,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڄڻ سڄي دنيا جو بار منهنجي ئي مٿي تي اچي پيو آهي، هڪ گهڙي سڪون ناهي.,synthetic_curated
+B27_147,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,شام ٿيندي ئي اکيون ٻڏي رهيون آهن پر ڪمن جو ڍير اڃا به جبل جيان اڳيان بيٺو آهي.,synthetic_curated
+B27_148,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بي آرام رات کان پوءِ صبح جو اهڙو خراب موڊ آهي جو ڪجهه چوڻ جهڙو ناهيان.,synthetic_curated
+B27_149,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پيرن ۾ سگهه ناهي رهي، بازارن جا چڪر ڪٽي به گهربل شيءِ نه ملي، سراسر وقت جو زيان.,synthetic_curated
+B27_150,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڪون رڳو لفظن تائين رهجي ويو آهي، عملي زندگيءَ ۾ رڳو رولاڪي ۽ کوٽ آهي.,synthetic_curated
+B27_151,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سوشل ميڊيا کولو ته رڳو گندو رولاڪپڻو ۽ بي شرمي نظر اچي ٿي، اکيون سڙي ويون.,synthetic_curated
+B27_152,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,روز هڪ نئون بيهودو ٽرينڊ آڻي سڄو فيڊ گند سان ڀري ڇڏين ٿا، ڪا حد هوندي آهي.,synthetic_curated
+B27_153,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جعلي خبرن ۽ سنسنيءَ جي هن گندي منڊيءَ سچ کي ڪچري ۾ اڇلائي ڇڏيو آهي.,synthetic_curated
+B27_154,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ ڳالهه کي سؤ دفعا وڌائي چڙهائي پيش ڪرڻ واري بڪواس ڏسي الٽي اچڻ لڳي آهي.,synthetic_curated
+B27_155,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر چوٿين پوسٽ رڳو فضول اشتهار ۽ دوکي جو ڄار آهي، اسڪرول ڪرڻ به عذاب ٿي پيو.,synthetic_curated
+B27_156,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,نوٽيفڪيشن جي لڳاتار ٽن ٽن دماغ کائي ڇڏيو آهي، سڀني کي بند ڪرڻو پوندو.,synthetic_curated
+B27_157,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪمينٽن ۾ بغير سوچي سمجهي گند بڪڻ هاڻي روز جو تماشو بڻجي پيو آهي، توبهه!,synthetic_curated
+B27_158,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڪلڪ بيٽ جي نالي تي کليءَ طرح ماڻهن جو وقت چوري ڪيو پيو وڃي، لعنت اهڙي گند تي.,synthetic_curated
+B27_159,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اهڙا چرچا ۽ بي تڪيون وڊيوز وائرل ٿين پيون جن جو نه سر آهي نه پير.,synthetic_curated
+B27_160,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڄاڻ ۽ فائدي واري ڳالهه ڪٿي غائب آهي، هر پاسي رڳو چغليون ۽ بي معني گوڙ آهي.,synthetic_curated
+B27_161,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هيءَ ڪهڙي ڀونڊي دنيا بڻجي وئي آهي جتي ڪوڙ کي وڏي شان سان وڌايو وڃي ٿو.,synthetic_curated
+B27_162,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ٽائيم لائين تي اڌ ڪلاڪ گذاريان ته مٿو ڦرڻ لڳي ٿو، رڳو زهر ۽ بڪواس پکڙيل آهي.,synthetic_curated
+B27_163,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر جڳهه افواهن جو بازار گرم آهي، بغير تصديق جي گند پکيڙڻ ۾ ڪسر نٿا ڇڏين.,synthetic_curated
+B27_164,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,وائرل ٿيڻ جي بيهودي دوڙ ۾ ماڻهوءَ جي سوچ به ڪچري جو ڍير بڻجي وئي آهي.,synthetic_curated
+B27_165,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چٽڪلي جي نالي تي اهڙيون پليت ڳالهيون لکجن پيون جو شرم کان نظرون جهڪي وڃن.,synthetic_curated
+B27_166,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اڃا هڪ فضول بحث ختم نٿو ٿئي ته ٻيو گند کڻي اڳيان اچي وڃن ٿا، ڇا تماشو آهي!,synthetic_curated
+B27_167,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,صحيح ڳالهه پٺتي رهجي وڃي ٿي ۽ رڳو اوچي آواز واري بڪواس هر پاسي ڇانيل رهي ٿي.,synthetic_curated
+B27_168,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪدم ئي ٽيليفون بند ڪري اڇلائي ڇڏڻ تي دل چوي ٿو، هيءَ گندگي وڌيڪ نٿي ڏٺي وڃي.,synthetic_curated
+B27_169,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,سڄو ماحول رڳو زهر اوڳاڇڻ لاءِ بڻيل لڳي ٿو، ڪٿي به سڪون جو هڪ لفظ ناهي.,synthetic_curated
+B27_170,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اهڙا رولا ۽ بيهودگيون ڏسي حيرت ٿئي ٿي ته هيءَ ڪهڙي طرف وڃي رهيو آهي سڀ ڪجهه.,synthetic_curated
+B27_171,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,پورو ڏينهن بکواس پڙهي مٿو ڀاري ٿي ويو، اکين کي آرام جي سخت ضرورت آهي.,synthetic_curated
+B27_172,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ هڪ لمحو عذاب بڻجي گذري رهيو آهي، اڄ ڪو به چڱو سگهڻو ڪم ناهي ٿيو.,synthetic_curated
+B27_173,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,لعنت هجي اهڙي بي ترتيب نظام تي جتي هڪ سادو ڪم به جنجال بڻجي پوي.,synthetic_curated
+B27_174,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,توبهه توبهه، هن شور ۽ بيهودگيءَ ته جياپو ئي مشڪل ڪري ڇڏيو آهي!,synthetic_curated
+B27_175,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ايتري بدانتظامي ۽ گندمچڙ ڪڏهن نه ڏٺي هئي، هر پاسي افراتفري ڦهليل آهي.,synthetic_curated
+B27_176,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,دل چوي ٿو هي سڀ ٽٽل ڦٽل شيون اڇلائي ڪنهن پهاڙ تي ڀڄي وڃجي.,synthetic_curated
+B27_177,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ڇا مصيبت آهي يار، جتي وڃو اتي رڳو رڪاوٽون، رش ۽ منهن مٿي جا درد!,synthetic_curated
+B27_178,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ طرف گندو گوڙ ۽ ٻئي طرف بي معني جنجال، دماغ جي نس نس ڦاٽڻ تي آئي آهي.,synthetic_curated
+B27_179,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هي زندگي آهي يا روزانو نئين آفت سان وڙهڻ جو ميدان، ساهه کڻڻ به عذاب ٿي پيو.,synthetic_curated
+B27_180,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بينا ڪنهن سبب جي سڄو ڏينهن خراب ٿي ويو، هاڻي بس اونداهيءَ ۾ سمهڻ جي سڌ آهي.,synthetic_curated
+B27_181,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هر شيءِ اڌوري، هر واعدو کوکلو ۽ هر پاسي رڳو ٿڪائيندڙ تماشو لڳو پيو آهي.,synthetic_curated
+B27_182,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چپ چاپ ويهڻ به ڏکيو ٿي پيو آهي، چوڌاري پکڙيل هن شور مت ماري ڇڏي آهي.,synthetic_curated
+B27_183,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,اففف، هيءَ ڪهڙي بي سروپا مصيبت گلي پئجي وئي آهي جنهن مان جند ئي نٿي ڇٽي!,synthetic_curated
+B27_184,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,جيڏانهن ڏسو اتي رڳو بدمزگي ۽ تلخي نظر اچي ٿي، سٺائين ته ڄڻ گم ٿي ويون.,synthetic_curated
+B27_185,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,وڏي مصيبت آهي، نه وقت تي ڪو ڪم ٿئي ٿو نه سڪون جي ڪا جاءِ بچي آهي.,synthetic_curated
+B27_186,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,بس ڪريو هاڻي، هن بيهودي رولاڪپڻي اسان جا ڪن ۽ دماغ ٻئي سڪائي ڇڏيا آهن.,synthetic_curated
+B27_187,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,منهنجي صبر جو پيمانو اڄ مڪمل لبريز ٿي چڪو آهي، وڌيڪ هيءَ گند برداشت ناهي.,synthetic_curated
+B27_188,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هڪ ئي ڏينهن ۾ ايترا دهڪا ۽ نقصان، ڄڻ سڀ مصيبتون گڏجي ڪري پيون هجن.,synthetic_curated
+B27_189,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,رڳو گلا گلا ۽ بڪواس، عملي طور ڪا هڪ شيءِ به ٺيڪ طرح هلندي نظر نٿي اچي.,synthetic_curated
+B27_190,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,خدا پناه ڏي هن جنجال کان، نه ڏينهن جو آرام ملي ٿو نه رات جي ننڊ سکي آهي.,synthetic_curated
+B27_191,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,چڪر کائي کائي دماغ خالي ٿي ويو آهي، هاڻي رڳو غصو ۽ بيزاري باقي بچي آهي.,synthetic_curated
+B27_192,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هي سڀ ڏسي دل سڙي ڪوئلو ٿي پيو آهي، ڪنهن به شيءِ ۾ رتي برابر به مزو ناهي رهيو.,synthetic_curated
+B27_193,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,ناڪام تجربا ۽ اجايو وقت جو زيان، هن کان وڌيڪ واهيات ڏينهن ٻيو ڪهڙو هوندو.,synthetic_curated
+B27_194,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,گهم، شور، ڌوڙ ۽ بکواس سڀ گڏجي آيا آهن، اڄ ته ساهه به ٻوساٽجي رهيو آهي.,synthetic_curated
+B27_195,B27,Untargeted Toxic Venting,1,Untargeted_Toxicity,UNTARGETED,هاڻي ته انهن لڳاتار عذابن کان دل به کٽو ٿي ويو آهي، بس نجات گهرجي!,synthetic_curated

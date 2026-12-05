@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B24_001,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڀٽ شاهه جي مزار تي روزانو شام جو ڌنڀوري تي شاهه جو راڳ ٻڌي روح کي عجب سڪون ملندو آهي.,synthetic_curated
+B24_002,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,الغوزي جي مٺي ۽ سريلي ڌن جڏهن سنڌ جي فضا ۾ گونجي ٿي ته هر دل محبت سان جهومي اٿي ٿي.,synthetic_curated
+B24_003,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,استاد منظور علي خان ۽ عابده پروين جي ڪلام سنڌي موسيقيءَ کي عالمي سطح تي هڪ الڳ سڃاڻپ ڏياري آهي.,synthetic_curated
+B24_004,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڳوٺاڻي ڪچهريءَ ۾ يڪتاري ۽ چپڙيءَ تي صوفياڻو ڪلام ٻڌڻ اسان جي ثقافت جو تمام سهڻو حصو آهي.,synthetic_curated
+B24_005,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,نوجوان فنڪار جڏهن قديم لوڪ گيتن کي جديد سازن سان پيش ڪن ٿا ته ٻنهي نسلن جو خوبصورت ميلاپ ٿئي ٿو.,synthetic_curated
+B24_006,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي ڪافي گائڪيءَ ۾ جيڪا گهرائي ۽ سوز آهي، سا صدين کان ماڻهن جي دلين کي پاڻ ڏانهن ڇڪي ٿي.,synthetic_curated
+B24_007,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,حيدرآباد جي ثقافتي شام ۾ مائي ڀاڳيءَ جي يادگار لوڪ گيتن سڄي هال ۾ موجود سامعين کي جهومائي ڇڏيو.,synthetic_curated
+B24_008,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,علن فقير جي سادگي ۽ سندس فقيري اندازِ گائڪي اڄ به سنڌ جي هر گهر ۾ شوق سان ٻڌي وڃي ٿي.,synthetic_curated
+B24_009,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي موسيقي رڳو تفريح جو ذريعو ناهي پر هيءَ اسان جي تاريخ، امن ۽ پيار جي پيغام جي امين آهي.,synthetic_curated
+B24_010,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,لاڙ جي لوڪ راڳن ۾ سامونڊي هوائن جي خوشبو ۽ ملاحن جي محنت جا رنگ صاف محسوس ٿين ٿا.,synthetic_curated
+B24_011,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪلاسڪي راڳ جي محفل ۾ طبلو ۽ هارمونيم وڄائيندڙ فنڪارن جي هم آهنگي ڏسي سڀئي داد ڏيڻ بنا نه رهي سگهيا.,synthetic_curated
+B24_012,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ٿر جي برساتن کان پوءِ گونجندڙ مورن جا آواز ۽ لوڪ گيت صحرا جي حسن کي چار چنڊ لڳائي ڇڏين ٿا.,synthetic_curated
+B24_013,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,مقامي ميوزڪ اڪيڊمين ۾ ٻارن کي سُر ۽ تال جي باقاعده سکيا ملڻ هڪ تمام خوش آئند قدم آهي.,synthetic_curated
+B24_014,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شيخ اياز جي شاعريءَ کي جڏهن ڪو سريلو راڳي ڳائي ٿو ته هر لفظ موتيءَ جيان چمڪڻ لڳي ٿو.,synthetic_curated
+B24_015,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سکر جي پل وٽ شام جو چنگ ۽ بانسريءَ جي هلڪي آوازن ماحول کي تمام پراسرار ۽ خوبصورت بڻائي ڇڏيو.,synthetic_curated
+B24_016,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,تاريخي وائين ۽ دوهن کي محفوظ ڪرڻ لاءِ نوجوان ڳائڻن جي محنت واقعي تعريف جي لائق آهي.,synthetic_curated
+B24_017,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌ جي سگهڙن ۽ راڳين هميشه پنهنجي فن ذريعي رواداري ۽ انسان دوستيءَ جو درس پکيڙيو آهي.,synthetic_curated
+B24_018,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,محفلِ موسيقيءَ ۾ سامعين جي خاموش توجهه ۽ فنڪارن لاءِ عزت ڏسي سنڌي تهذيب تي فخر محسوس ٿيو.,synthetic_curated
+B24_019,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شهنائيءَ جي مٺي تان جڏهن شاديءَ جي گهر ۾ گونجي ٿي ته خوشين جي لهر هر پاسي ڦهلجي وڃي ٿي.,synthetic_curated
+B24_020,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سرمنڊل ۽ سارنگيءَ جا سر اسان جي قديم موسيقيءَ جي ورثي جي زنده علامت طور اڄ به موجود آهن.,synthetic_curated
+B24_021,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,جديد اسٽوڊيو ۾ رڪارڊ ٿيل صوفياڻا گيت هاڻي دنيا جي هر ڪنڊ ۾ رهندڙ سنڌين تائين پهچن پيا.,synthetic_curated
+B24_022,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ٻهراڙيءَ جي ميلن ۾ لوڪ فنڪارن جو جوش ۽ عوام جي محبت ڏسڻ سان تعلق رکي ٿي.,synthetic_curated
+B24_023,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,فنون لطيفه جي واڌاري لاءِ ثقافتي مرڪزن ۾ هفتيوار راڳ جون نشستون منعقد ٿيڻ تمام سٺي روايت آهي.,synthetic_curated
+B24_024,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڳوٺ جي اوتاق ۾ بزرگن سان گڏ ويهي پراڻا گيت ٻڌڻ سان سڄي ڏينهن جي ٿڪاوٽ لهي وڃي ٿي.,synthetic_curated
+B24_025,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,هڪ سچو فنڪار پنهنجي آواز جي مٺاس سان ٽٽل دلين کي جوڙڻ ۽ امن پکيڙڻ جو ڪم ڪندو آهي.,synthetic_curated
+B24_026,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي ثقافت جي ڏهاڙي تي سڄي صوبي ۾ اجرڪ ۽ ٽوپي پائي نڪتل قافلن امن ۽ محبت جو پيغام ڏنو.,synthetic_curated
+B24_027,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڀٽ شاهه ۽ هالا جي ڪارخانن ۾ هٿ سان ٺهيل اجرڪ جي ڇپائي اسان جي قديم هنر جو شاندار شاهڪار آهي.,synthetic_curated
+B24_028,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي ٽوپيءَ جي رنگين ڀرت ۽ شيشن جو نفيس ڪم سڄي دنيا ۾ ساراهيو ۽ پسند ڪيو وڃي ٿو.,synthetic_curated
+B24_029,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,جڏهن ڪنهن مهمان کي عزت طور اجرڪ اوڍايو وڃي ٿو ته ان ۾ صوفين جي مهمان نوازي سمايل هوندي آهي.,synthetic_curated
+B24_030,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اسڪولن ۾ ثقافتي ڏينهن جي موقعي تي ٻارن پاران پيش ڪيل قومي گيتن ۽ ٽيبلوز سڀني جون دليون کٽي ورتيون.,synthetic_curated
+B24_031,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,هالا جي ڪاشيءَ جو ڪم ۽ مٽيءَ جا نقشين برتن اسان جي هزارين سال پراڻي موهن جي دڙي واري تهذيب سان جڙيل آهن.,synthetic_curated
+B24_032,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اجرڪ جا ڳاڙها ۽ نيري رنگ فطرت، سنڌو درياهه ۽ زمين سان اسان جي گهري محبت جي عڪاسي ڪن ٿا.,synthetic_curated
+B24_033,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڳوٺاڻين عورتن جي هٿن سان ٺهيل رليون پنهنجي رنگن جي خوبصورتيءَ سبب هر گهر جي زينت بڻجن ٿيون.,synthetic_curated
+B24_034,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,مهمان نوازيءَ جي سنڌي روايت موجب، گهر آيل مسافر کي عزت ۽ پيار ڏيڻ سڀني کان وڏو فرض سمجهيو وڃي ٿو.,synthetic_curated
+B24_035,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ثقافتي ميلي ۾ سنڌ جي قديم هٿ جي هنر جا اسٽال ڏسي ڪاريگرن جي محنت تي دل باغ باغ ٿي وئي.,synthetic_curated
+B24_036,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اجرڪ رڳو هڪ ڪپڙو ناهي پر اها سنڌ جي وقار، سادگي ۽ صوفياڻي فڪر جي سهڻي سڃاڻپ آهي.,synthetic_curated
+B24_037,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ننگرپارڪر جي جبلن کان وٺي ڪينجهر ڍنڍ تائين سنڌ جا ثقافتي رنگ هر مسافر جو من موهي وٺن ٿا.,synthetic_curated
+B24_038,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ثقافتي ريلين ۾ بزرگن، نوجوانن ۽ ٻارن جو گڏجي شرڪت ڪرڻ سماجي اتحاد جو تمام سهڻو منظر پيش ڪري ٿو.,synthetic_curated
+B24_039,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ٽنڊو محمد خان ۽ مٽياريءَ جي ڳوٺن ۾ اڄ به خالص سوٽي ڪپڙي تي قدرتي رنگن سان اجرڪ تيار ٿئي ٿي.,synthetic_curated
+B24_040,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شاديءَ جي رسمن ۾ لاڏا ڳائڻ ۽ روايتي لباس پائڻ سان خاندانن جي خوشين ۾ وڌيڪ رونق اچي وڃي ٿي.,synthetic_curated
+B24_041,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سوسيءَ جو ڪپڙو ۽ هٿ جي ڪڍيل کيس سنڌي دستڪاريءَ جي اها دولت آهن جنهن جو ڪو مٽ ناهي.,synthetic_curated
+B24_042,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ثقافتي ورثي کي محفوظ رکڻ لاءِ تاريخي عمارتن ۽ ميوزيم جي سنڀال تمام ضروري ۽ اهم ڪم آهي.,synthetic_curated
+B24_043,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي پڪوانن ۾ پلي، تريل مڇي ۽ سنڌي بريانيءَ جي خوشبو مهمانن جي دلين تي گهرو اثر ڇڏي ٿي.,synthetic_curated
+B24_044,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,عالمي سياح جڏهن سنڌ اچن ٿا ته هتان جي اجرڪ ۽ محبت ڀريي استقبال کي ڪڏهن نٿا وسارين.,synthetic_curated
+B24_045,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شڪارپور جا قديم اچار، سکر جا تاريخي مندر ۽ ٺٽي جا مقبرا سنڌ جي رنگا رنگ تاريخ جا زنده شاهد آهن.,synthetic_curated
+B24_046,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ثقافت کي زنده رکڻ لاءِ ضروري آهي ته اسين پنهنجي مادي ورثي سان گڏوگڏ مٺي ٻوليءَ کي به فروغ ڏيون.,synthetic_curated
+B24_047,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,هٿ جي هنر سان جڙيل هزارين ڪاريگر خاندانن جي همت افزائي ڪرڻ سان اسان جي مقامي معيشت مضبوط ٿئي ٿي.,synthetic_curated
+B24_048,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,کيرٿر جي جبلن ۾ رهائش پذير ماڻهن جي سادي زندگي ۽ مهمان نوازي اڄ به مثالي سمجهي وڃي ٿي.,synthetic_curated
+B24_049,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ثقافتي پروگرامن ذريعي نئين نسل کي پنهنجي جڙن، تاريخ ۽ بزرگن جي قربانين بابت ڄاڻ ملي ٿي.,synthetic_curated
+B24_050,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,هر ڳوٺ جي اوتاق اڄ به ڀائيچاري، صلاح مشوري ۽ محبت واري سماجي روايت جو مرڪز بڻيل آهي.,synthetic_curated
+B24_051,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪراچي ۽ حيدرآباد جي ڪتابي ميلن ۾ نوجوانن جو غير معمولي رش ڏسي پڙهڻ جي شوق تي يقين وڌي ويو.,synthetic_curated
+B24_052,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي ادبي بورڊ پاران ڇپيل قديم ڪتاب اڄ به تحقيقي شاگردن لاءِ علم جو هڪ قيمتي خزانو آهن.,synthetic_curated
+B24_053,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شاهه عبداللطيف ڀٽائيءَ جو رسالو انسانيت، صبر، جدوجهد ۽ عالمگير محبت جو املهه پيغام ڏئي ٿو.,synthetic_curated
+B24_054,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,امر جليل ۽ جمال ابڙي جون مختصر ڪهاڻيون سنڌي نثر ۾ حقيقت نگاريءَ جا اعليٰ ترين نمونا سمجهيون وڃن ٿيون.,synthetic_curated
+B24_055,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,توهان جي شهر ۾ لڳل سالياني ڪتابي ميلي مان هن ڀيري ٻارن لاءِ سنڌي ڪهاڻين جا ڪيترائي سهڻا ڪتاب مليا.,synthetic_curated
+B24_056,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سچل سرمست جي ستن زبانن واري شاعري اسان کي رنگ، نسل ۽ مذهب کان مٿانهون ٿي انسانن سان پيار سيکاري ٿي.,synthetic_curated
+B24_057,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شاعريءَ جي محفل ۾ جڏهن نون شاعرن پنهنجو تازو ڪلام پڙهيو ته سينيئر اديبن سندن دل کولي حوصلا افزائي ڪئي.,synthetic_curated
+B24_058,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,لاڙڪاڻي جي پبلڪ لائبريريءَ ۾ روزانو سوين شاگرد پنهنجي مستقبل جي تعمير لاءِ محنت سان مطالعو ڪن پيا.,synthetic_curated
+B24_059,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي ٻوليءَ جا جديد ۽ معياري ڊجيٽل فونٽ ٺاهڻ سان انٽرنيٽ تي سنڌي ادب جو پڙهائڻ تمام آسان ٿي پيو آهي.,synthetic_curated
+B24_060,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,رسول بخش پليجي ۽ ابراهيم جويي جهڙن دانشورن پنهنجي لکڻين ذريعي سنڌي سماج ۾ شعور جي روشني ڦهلائي.,synthetic_curated
+B24_061,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ٻارن لاءِ نوان سنڌي رسالا ۽ تصويري ڪتاب شايع ٿيڻ سان نئين نسل ۾ مادري زبان سان محبت وڌي رهي آهي.,synthetic_curated
+B24_062,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سکر جي ڪتاب گهرن ۾ شام جو اديبن ۽ پڙهندڙن جي وچ ۾ ٿيندڙ ادبي بحث تمام معلوماتي هوندا آهن.,synthetic_curated
+B24_063,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,شاعري رڳو لفظن جي جوڙجڪ ناهي پر اها هڪ حساس دل جي درد، اميد ۽ خوابن جي سچي ترجماني هوندي آهي.,synthetic_curated
+B24_064,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڀٽ شاهه ڪانفرنس ۾ عالمي محققن جي شرڪت مان ثابت ٿئي ٿو ته لطيف جو فڪر سڄي دنيا لاءِ مشعل راهه آهي.,synthetic_curated
+B24_065,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪاليجن ۾ اسٽڊي سرڪل قائم ڪرڻ سان شاگردن ۾ سوچڻ، سمجهڻ ۽ شائستگيءَ سان ڳالهائڻ جي صلاحيت پيدا ٿئي ٿي.,synthetic_curated
+B24_066,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ٻوليءَ جي ترقيءَ لاءِ سائنسي ۽ فني ڪتابن جو سنڌيءَ ۾ ترجمو ٿيڻ وقت جي هڪ اهم ضرورت آهي.,synthetic_curated
+B24_067,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سچ پڇو ته سٺو ڪتاب انسان جو سڀ کان وفادار دوست هوندو آهي جيڪو اونداهين راتين ۾ به راهه ڏيکاري ٿو.,synthetic_curated
+B24_068,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,تاريخي تحقيق ۽ آثار قديمه بابت نون مقالن پڙهڻ سان پنهنجي وطن جي ماضيءَ کي سمجهڻ ۾ وڏي مدد ملي ٿي.,synthetic_curated
+B24_069,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,مشاعري ۾ سامعين جو ادب ۽ شاعرن جي فصاحت ڏسي محسوس ٿيو ته سنڌي ادب جو مستقبل تمام روشن آهي.,synthetic_curated
+B24_070,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,موبائل فون جي دور ۾ به پني واري ڪتاب جي خوشبو ۽ پڙهڻ جو مزو بلڪل منفرد ۽ لازوال آهي.,synthetic_curated
+B24_071,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سٺي لکڻي اها هوندي آهي جيڪا پڙهندڙ جي ذهن ۾ سوال اڀاري ۽ کيس مثبت تبديليءَ ڏانهن راغب ڪري.,synthetic_curated
+B24_072,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڳوٺن ۾ کليل ننڍيون ڪميونٽي لائبريريون نوجوانن کي فضول سرگرمين کان بچائي علم ڏانهن آڻي رهيون آهن.,synthetic_curated
+B24_073,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اڌ صدي کان پوءِ به شيخ اياز جا گيت اسان جي مزدورن، هارين ۽ شاگردن جي حوصلن کي تازو رکن ٿا.,synthetic_curated
+B24_074,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,مقامي صحافين ۽ اديبن گڏجي پنهنجي شهر جي گمنام هيرن تي هڪ جامع تذڪرو شايع ڪري سٺو مثال قائم ڪيو.,synthetic_curated
+B24_075,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,علم ۽ ادب جا اهي ميلا سماج مان نفرتون مٽائي فڪري هم آهنگي پيدا ڪرڻ جو بهترين ذريعو آهن.,synthetic_curated
+B24_076,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,لاڙڪاڻي جي اسٽيڊيم ۾ ٻهراڙيءَ جي نوجوان ڪرڪيٽرن جي شاندار بالنگ ۽ فيلڊنگ ڏسي سڀ حيران رهجي ويا.,synthetic_curated
+B24_077,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌ جي روايتي راند ملاکڙي ۾ پهلوانن جي طاقت، چالاڪي ۽ راند کان پوءِ هڪٻئي سان ڀاڪر پائڻ تمام وڻندڙ هو.,synthetic_curated
+B24_078,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪراچيءَ جي ڪورنگي ۽ لياريءَ جي فوٽبال گرائونڊن مان اڀرندڙ نوجوان رانديگر قومي سطح تي پنهنجو نالو روشن ڪري رهيا آهن.,synthetic_curated
+B24_079,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,هار ۽ جيت راند جو حصو آهن، پر مخالف ٽيم جي سٺي راند تي تاڙيون وڄائڻ سچي اسپورٽس مين اسپرٽ آهي.,synthetic_curated
+B24_080,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,مٺي ۽ عمرڪوٽ ۾ والي بال جي رات واري ٽورنامينٽ سڄي علائقي جي نوجوانن کي صحتمند سرگرميءَ ۾ گڏ ڪري ڇڏيو.,synthetic_curated
+B24_081,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,تيز بالنگ ڪندڙ هن نوجوان اڄ وڏي تحمل سان لائين لينٿ برقرار رکي پنهنجي ٽيم کي شاندار فتح ڏياري.,synthetic_curated
+B24_082,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سنڌي هاڪي رانديگرن ماضيءَ ۾ ملڪ لاءِ اولمپڪ جا ميدان کٽيا آهن، سندن محنت اڄ به نوجوانن لاءِ مثال آهي.,synthetic_curated
+B24_083,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,گرائونڊ ۾ اسان جي اوپنر بيٽسمين جنهن صبر ۽ ٽيڪنڪ سان پنجاهه رنسون ٺاهيون، سا ساراهه جوڳي هئي.,synthetic_curated
+B24_084,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,تعليمي ادارن ۾ ساليانو اسپورٽس وِيڪ منعقد ٿيڻ سان شاگردن جي جسماني ۽ ذهني صحت تي تمام سٺو اثر پوي ٿو.,synthetic_curated
+B24_085,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,عورتن جي ڪرڪيٽ ٽورنامينٽ ۾ سنڌ جي نوجوان نياڻين پنهنجي بهترين صلاحيتن سان سڀني جا دل کٽي ورتا.,synthetic_curated
+B24_086,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪوچ صاحب جي مسلسل رهنمائيءَ سبب هي ڊسٽرڪٽ ٽيم هاڻي صوبائي چيمپئن شپ کٽڻ جي مضبوط دعويدار بڻجي چڪي آهي.,synthetic_curated
+B24_087,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,سکر جي درياهه تي تيرندڙ نوجوانن جي سالياني مقابلي ۾ حفاظت جا انتظام ۽ جوش و خروش ڏسڻ وٽان هو.,synthetic_curated
+B24_088,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,فيلڊنگ ۾ شاندار ڊائيو هڻي بائونڊري روڪڻ سان هن رانديگر نه رڳو رنسون بچايون پر ٽيم جو حوصلو به بلند ڪيو.,synthetic_curated
+B24_089,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,جيڪب آباد ۽ شڪارپور جا نوجوان ڪوڏي ڪوڏي راند ذريعي پنهنجي جسماني ڦرتي ۽ ڀائيچاري جو مظاهرو ڪن ٿا.,synthetic_curated
+B24_090,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ميچ ختم ٿيڻ کان پوءِ ڪپتانن جو هڪٻئي جي ڪارڪردگيءَ جي تعريف ڪرڻ نوجوان نسل لاءِ هڪ بهترين پيغام آهي.,synthetic_curated
+B24_091,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڳوٺاڻن ميدانن ۾ سهولتن جي کوٽ باوجود اتي جي رانديگرن جو جذبو ۽ محنت واقعي قابل تحسين آهي.,synthetic_curated
+B24_092,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,بيڊمنٽن ۽ ٽيبل ٽينس جي قومي مقابلن ۾ حيدرآباد جي ٻارن گولڊ ميڊل کٽي پوري صوبي جو مان وڌايو.,synthetic_curated
+B24_093,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ننڍي عمر جي اسپنر جنهن ذهانت سان تجربيڪار بيٽسمين کي آئوٽ ڪيو، ان مان سندس روشن مستقبل نظر اچي ٿو.,synthetic_curated
+B24_094,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,گلي محلي جي ٽيپ بال ڪرڪيٽ مان ئي پاڪستان کي دنيا جا بهترين فاسٽ بالر مليا آهن، ان ٽيلينٽ کي همت ڏيڻ گهرجي.,synthetic_curated
+B24_095,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اسپورٽس ڪمپليڪس ۾ صبح جو سوير ورزش ڪندڙ بزرگن ۽ نوجوانن کي ڏسي صحتمند سماج جي اميد جاڳي ٿي.,synthetic_curated
+B24_096,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ميدان تي خاموشيءَ سان پنهنجي بيٽ يا بال سان جواب ڏيڻ هڪ عظيم رانديگر جي سڀ کان وڏي خوبي هوندي آهي.,synthetic_curated
+B24_097,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,ڪپتان جي عقلمند فيلڊ سيٽنگ ۽ بالرن جي هم آهنگيءَ اڄ اسان کي هڪ يادگار فتح کان همڪنار ڪيو.,synthetic_curated
+B24_098,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,اڻ ٿڪ رياضت ۽ وقت جي پابندي ڪنهن به عام رانديگر کي عالمي چيمپئن بڻائي سگهي ٿي.,synthetic_curated
+B24_099,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,تعلقي سطح جي هاڪي ميچن ۾ بزرگ تماشائين جي موجودگي نوجوانن لاءِ وڏي همت افزائيءَ جو سبب بڻجي ٿي.,synthetic_curated
+B24_100,B24,"Sarcasm, Irony & Proverbial Mockery",0,Benign_General,NONE,راند جا ميدان آباد رهڻ سان اسپتالون ويران ۽ نوجوان نسل منفي روين کان محفوظ رهي سگهي ٿي.,synthetic_curated
+B24_101,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,آفرين آهي انهن مزدور والدين تي جيڪي پاڻ تڪليف سهي به پنهنجي ٻارن کي اعليٰ تعليم ڏيارڻ لاءِ پگهر وهائين ٿا.,synthetic_curated
+B24_102,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ماشاءَالله، هن سرڪاري اسڪول جي هيڊ ماستر پنهنجي محنت سان ٻهراڙيءَ جي اسڪول کي ماڊل ادارو بڻائي ڇڏيو آهي.,synthetic_curated
+B24_103,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,شاباش ڌيءَ، تو پنهنجي پوري علائقي مان پهرين پوزيشن کڻي ثابت ڪيو ته عزم اڳيان ڪا به رڪاوٽ نٿي بيهي سگهي.,synthetic_curated
+B24_104,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,واهه سائين، توهان جي هٿ جو ٺهيل پيپلز پينٽنگ وارو آرٽ ڏسي سنڌ جي هر رنگ جي سونهن اکين اڳيان تري آئي.,synthetic_curated
+B24_105,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سچ پڇو ته اهي طبي عملو ۽ نرسون عظيم آهن جيڪي ڏينهن رات بنا آرام جي مريضن جي خدمت ۾ رڌل رهن ٿيون.,synthetic_curated
+B24_106,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي نرم مزاجي ۽ عزت ڀريي لهجي هر آيل ماڻهوءَ جي دل ۾ گهري جڳهه ٺاهي ڇڏي آهي، سلامت رهو.,synthetic_curated
+B24_107,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڏاڍي خوشي ٿي ڏسي ته ڳوٺ جي نوجوانن گڏجي مسجد ۽ اسڪول جو رستو پاڻ مرمت ڪري مثال قائم ڪيو آهي.,synthetic_curated
+B24_108,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,استاد صاحب جو پنهنجن شاگردن سان اهو پيار ۽ شفقت وارو رويو اڄ به اسان لاءِ زندگيءَ جو بهترين درس آهي.,synthetic_curated
+B24_109,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,آفرين آهي انهن هارين جي صبر تي جيڪي اس ۽ برسات ۾ به محنت ڪري سڄي ملڪ جو پيٽ پالين ٿا.,synthetic_curated
+B24_110,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جو هي نئون تعليمي وڊيو سلسلو ڳوٺن جي ٻارن لاءِ تمام گهڻو فائديمند ثابت ٿي رهيو آهي، جاري رکو.,synthetic_curated
+B24_111,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,الله پاڪ انهن مخير حضرات کي وڌيڪ برڪت ڏئي جيڪي خاموشيءَ سان مستحق شاگردن جون فيون ادا ڪن ٿا.,synthetic_curated
+B24_112,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڪمال جي ڳالهه آهي ته اڄ جي مصروف دور ۾ به اوهان پنهنجي بزرگن جي خدمت کي پهرين ترجيح ڏيو ٿا.,synthetic_curated
+B24_113,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,شاباش آهي ان صفائي عملي کي جيڪي صبح سوير اٿي اسان جي گهٽين ۽ بازارن کي صاف سٿرو رکن ٿا.,synthetic_curated
+B24_114,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي ايمانداريءَ سان ڪيل فيصلن سڄي اداري ۾ اعتماد ۽ محنت جو هڪ نئون ماحول پيدا ڪري ڇڏيو آهي.,synthetic_curated
+B24_115,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڏاڍو سهڻو لکيو اٿو، توهان جي هر جملي مان سنڌي ٻوليءَ سان سچي محبت ۽ ادبي گهرائي جهلڪي ٿي.,synthetic_curated
+B24_116,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اهڙن سٺن ۽ مددگار پاڙيسرين جو هجڻ به زندگيءَ جي هڪ وڏي نعمت آهي جيڪي ڏک سک ۾ ڪلهو ڪلهي سان ملائين.,synthetic_curated
+B24_117,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ننڍي ڪاروبار کان شروعات ڪري پنهنجي محنت سان اڄ سئو ماڻهن کي روزگار ڏيڻ توهان جي وڏي ڪاميابي آهي.,synthetic_curated
+B24_118,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي موڪليل امداد بروقت متاثر ڳوٺن تائين پهچي وئي، جنهن لاءِ پوري علائقي جا ماڻهو شڪرگذار آهن.,synthetic_curated
+B24_119,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,واهه ڙي ڪاريگر، تو ڪاٺ تي اها نقاشي ڪئي آهي جو ڏسندڙن جون اکيون واهه واهه چوڻ تي مجبور ٿي وڃن.,synthetic_curated
+B24_120,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪا عزت ۽ وقار توهان پنهنجي فن سان گڏ پنهنجي اخلاق مان ڪمايو آهي، تنهن جي ڪا به قيمت ناهي.,synthetic_curated
+B24_121,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اهڙا نوجوان ڊاڪٽر سلام جا حقدار آهن جيڪي وڏن شهرن بجاءِ پنهنجي پٺتي پيل ڳوٺن ۾ علاج ڪرڻ پسند ڪن ٿا.,synthetic_curated
+B24_122,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جو صبر ۽ بردباري ڏسي اسان سڀني کي سکڻ گهرجي ته مشڪل وقت ۾ به حوصلو ڪيئن بلند رکجي.,synthetic_curated
+B24_123,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ماشاءَالله، ننڍڙي ٻار ايتري صاف ۽ فصيح سنڌي ڳالهائي جو محفل ۾ ويٺل سڀئي بزرگ خوش ٿي ويا.,synthetic_curated
+B24_124,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,خلوصِ نيت سان ڪيل هر ننڍڙو ڪم به اڳتي هلي سماج ۾ هڪ وڏي مثبت تبديليءَ جو بنياد بڻجي سگهي ٿو.,synthetic_curated
+B24_125,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پوري ٽيم جي گڏيل محنت رنگ لاتو آهي، توهان سڀئي دوست هن شاندار پروگرام جي ڪاميابيءَ تي مبارڪباد جا مستحق آهيو.,synthetic_curated
+B24_126,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي تعميري مشوري اسان جي منصوبي کي وڌيڪ بهتر ۽ ڪارائتو بڻائي ڇڏيو، مهرباني اوهان جي سونهاريءَ جي.,synthetic_curated
+B24_127,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,بنا ڪنهن لالچ جي مسافرن لاءِ ٿڌي پاڻيءَ جي سبيل هلائيندڙ اهي سادا ماڻهو اسان جي سماج جو سونهن آهن.,synthetic_curated
+B24_128,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,شاباش ڀاءُ، ناڪام ٿيڻ کان پوءِ به هار نه مڃي وري محنت ڪرڻ توهان جي مضبوط ڪردار جي نشاني آهي.,synthetic_curated
+B24_129,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,والدين جي دعا ۽ استادن جي تربيت جتي گڏجي وڃن، اتي ڪاميابي پاڻ هلي قدم چمندي آهي.,synthetic_curated
+B24_130,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي ڳوٺ ۾ شجرڪاري مهم ڏسي دل خوش ٿي وئي، اهڙا ساوا وڻ ئي ايندڙ نسلن لاءِ تحفو آهن.,synthetic_curated
+B24_131,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جڏهن ماڻهو پنهنجن ذاتي اختلافن کي وساري علائقي جي بهتريءَ لاءِ گڏ ٿين ته هر مشڪل آسان ٿي وڃي ٿي.,synthetic_curated
+B24_132,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,مهمان نوازيءَ ۾ جيڪا گرمجوشي ۽ پيار اوهان ڏيکاريو، اهو اسان کي هميشه ياد رهندو.,synthetic_curated
+B24_133,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ايماندار دڪاندار جيڪو صحيح وزن ۽ مناسب قيمت تي مال وڪڻي ٿو، اهو پوري برادريءَ جي اعتماد جو امين آهي.,synthetic_curated
+B24_134,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي آواز ۾ جيڪا سچائي ۽ نرمائي آهي، سا ٻڌندڙ جي من کي فوري سڪون پهچائي ٿي.,synthetic_curated
+B24_135,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اميد آهي ته هيءَ نئين ڪميونٽي سينٽر واري سهولت عورتن ۽ ٻارن جي هنر سکڻ لاءِ تمام ڪارائتي ثابت ٿيندي.,synthetic_curated
+B24_136,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سٺي دوستي اها آهي جيڪا اوهان جي غير حاضريءَ ۾ به اوهان جي عزت جي حفاظت ڪري ۽ صحيح راهه ڏيکاري.,synthetic_curated
+B24_137,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي راند ۾ اڳ کان وڌيڪ نکار آيو آهي، لڳاتار مشق يقيناً توهان کي وڏي منزل تي پهچائيندي.,synthetic_curated
+B24_138,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڏکئي وقت ۾ ٻين جو سهارو بڻجندڙ ماڻهو ئي حقيقي معنيٰ ۾ معاشري جا عظيم انسان هوندا آهن.,synthetic_curated
+B24_139,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اسان جي نئين نسل ۾ ملڪ ۽ قوم جي خدمت جو اهو سچو جذبو ڏسي روشن مستقبل جي پڪ ٿي وڃي ٿي.,synthetic_curated
+B24_140,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي سادگي ۽ اعليٰ ظرفي ئي توهان جي شخصيت جو سڀ کان وڏو حسن آهي، خدا توهان کي خوش رکي.,synthetic_curated
+B24_141,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,انجنيئرن ۽ مزورن گڏجي وقت کان اڳ هي پل مڪمل ڪري لکين مسافرن جي تڪليف ختم ڪري ڇڏي، لک شاباش.,synthetic_curated
+B24_142,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي هن معلوماتي آرٽيڪل تمام پيچيده موضوع کي به عام پڙهندڙ لاءِ بلڪل سولو بڻائي پيش ڪيو آهي.,synthetic_curated
+B24_143,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ٻارن جي تربيت ۾ امڙ جي پيار ۽ صبر جو ڪو به متبادل دنيا جي ڪنهن به ڪنڊ ۾ نٿو ملي سگهي.,synthetic_curated
+B24_144,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪڏهن هر شهري پنهنجي حصي جو فرض سچائيءَ سان نڀائي ته اسان جا شهر جنت بڻجي سگهن ٿا.,synthetic_curated
+B24_145,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پوري خلوص سان ڏنل توهان جي هيءَ صلاح مون لاءِ تمام قيمتي ثابت ٿي، دل جي گهراين سان شڪريو.,synthetic_curated
+B24_146,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,معذور هئڻ باوجود هن باهمت نوجوان پنهنجي هٿن جي هنر سان پاڻ کي ڪامياب ڪري سڀني لاءِ مشعل راهه بڻايو.,synthetic_curated
+B24_147,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جي سٺي رويي ۽ خوش اخلاقيءَ ڪري گراهڪ هميشه توهان جي دڪان تان مطمئن ٿي موٽن ٿا.,synthetic_curated
+B24_148,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,وڏڙن جون نصيحتون ۽ تجربا اسان جي زندگيءَ جي سفر ۾ تيز روشنيءَ وانگر رهنمائي ڪندا آهن.,synthetic_curated
+B24_149,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪو شخص ٻين جي خوشين ۾ شامل ٿئي ۽ سندن ڪاميابين تي سچي دل سان خوش ٿئي، سو عظيم آهي.,synthetic_curated
+B24_150,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اهڙن رضاڪارن جي پوري ٽيم کي سلام جيڪي بنا ڪنهن تصوير يا شهرت جي غريبن تائين راشن پهچائين ٿا.,synthetic_curated
+B24_151,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,بزرگن سچ چيو آهي ته قطري قطري سان درياهه ٺهي ٿو، تنهنڪري ننڍڙي ڪوشش کي به ڪڏهن گهٽ نه سمجهو.,synthetic_curated
+B24_152,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سنڌيءَ جو مشهور پهاڪو آهي ته هٿ هٿ کي ڌوئي ٿو، يعني انسان گڏجي ڪم ڪن ته هر مشڪل آسان ٿئي ٿي.,synthetic_curated
+B24_153,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,محنت جو ڦل هميشه مٺو هوندو آهي، بس صبر ۽ استقامت سان پنهنجي مقصد ڏانهن وڌندا رهو.,synthetic_curated
+B24_154,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پراڻا سيانا چوندا هئا ته سچ کي آنچ ناهي، دير سان ئي سهي پر آخر فتح سچائيءَ جي ٿيندي آهي.,synthetic_curated
+B24_155,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,تڪڙ جو ڪم شيطان جو هوندو آهي، تنهنڪري اهم فيصلا هميشه غور ۽ فڪر سان ڪرڻ گهرجن.,synthetic_curated
+B24_156,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيئن لکيو اٿن ته کير ۾ کنڊ وانگر ملي هلڻ سان ئي خاندانن ۽ دوستن ۾ محبت برقرار رهي ٿي.,synthetic_curated
+B24_157,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,مٺي زبان سان ڏکيا ۽ اڻ ٿيڻا ڪم به آسانيءَ سان ٿي ويندا آهن، ان ڪري هميشه پيار سان ڳالهايو.,synthetic_curated
+B24_158,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪو انسان محنت ڪري پنهنجي ماني ڪمائي ٿو، تنهن جي چهري تي هميشه عزت ۽ سڪون جو نور هوندو آهي.,synthetic_curated
+B24_159,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,درياهه جو وهڪرو به جڏهن چٽانن سان ٽڪرائجي ٿو ته پنهنجو رستو پاڻ ٺاهي وٺي ٿو، همت نه هاريو.,synthetic_curated
+B24_160,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,گهڻو ٻڌڻ ۽ گهٽ ڳالهائڻ عقلمند ماڻهن جي نشاني هوندي آهي، جيڪا غلطين کان بچائي ٿي.,synthetic_curated
+B24_161,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڀلارن ٻولن ۾ چيو ويو آهي ته جتي پيار ۽ اتفاق هوندو، اتي خدا جي رحمت ۽ برڪت ضرور نازل ٿيندي.,synthetic_curated
+B24_162,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,صبح جو سوير اٿڻ سان نه رڳو صحت سٺي رهي ٿي پر پوري ڏينهن جي ڪمن ۾ به برڪت پوي ٿي.,synthetic_curated
+B24_163,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پنهنجي گهٽتائين کي سڃاڻي سڌارڻ وڏي بهادري آهي، ڇو ته ڪو به انسان مڪمل ناهي هوندو.,synthetic_curated
+B24_164,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,وڻ جيترو گهڻو ڦلن سان ڀريل هوندو آهي، اوترو ئي عاجزيءَ سان جهڪيل رهندو آهي.,synthetic_curated
+B24_165,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪڏهن نيت صاف هجي ته اڻڄاڻ رستا به پنهنجو پاڻ منزل ڏانهن کلندا ويندا آهن.,synthetic_curated
+B24_166,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,علم اهڙي دولت آهي جنهن کي ورهائڻ سان ان ۾ ڪمي نه پر اڃا وڌيڪ اضافو ٿيندو آهي.,synthetic_curated
+B24_167,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,مشڪل وقت سچن دوستن ۽ کوٽن سکڻن جي سڃاڻپ ڪرائي ويندو آهي، جيڪو زندگيءَ جو وڏو سبق آهي.,synthetic_curated
+B24_168,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سدا بهار چوڻي آهي ته جيڪو ٻين لاءِ ڀلو سوچي ٿو، قدرت سندس لاءِ پاڻ بهترين وسيلا پيدا ڪري ٿي.,synthetic_curated
+B24_169,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,گهر جي سادگي ۽ دل جي فراخي ڪنهن به محلات کان وڌيڪ سڪون ڏيندڙ هوندي آهي.,synthetic_curated
+B24_170,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,وڏي عمر سان گڏ جيڪا بردباري ۽ دانائي اچي ٿي، اها ڪنهن به ڪتاب مان خريد نٿي ڪري سگهجي.,synthetic_curated
+B24_171,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پکي جڏهن گڏجي اڏامن ٿا ته وڏا فاصلا به آسانيءَ سان طئي ڪري وٺن ٿا، اتحاد ۾ وڏي طاقت آهي.,synthetic_curated
+B24_172,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڪنهن به ڪم جي شروعات ننڍي قدم سان ٿئي ٿي، پر لڳاتار هلڻ وارا ئي منزل ماڻيندا آهن.,synthetic_curated
+B24_173,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اميد جو هڪ ننڍڙو ڏيئو گهري اونداهيءَ کي به ختم ڪرڻ لاءِ ڪافي هوندو آهي، بس روشني بچائي رکو.,synthetic_curated
+B24_174,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اسان جي ڏاهن چيو آهي ته جيڪو پنهنجي غلطيءَ مان سکي ٿو، سو ڪڏهن به حقيقي معنيٰ ۾ ناڪام ناهي ٿيندو.,synthetic_curated
+B24_175,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,مهمانن جي آمد کي اسان جا بزرگ رحمت سمجهندا هئا، ڇو ته هر مهمان پنهنجي حصي جو رزق کڻي اچي ٿو.,synthetic_curated
+B24_176,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,صبر جو ميوو هميشه مٺو هوندو آهي، جيتوڻيڪ ان جي حاصلات لاءِ ٿورو انتظار ڪرڻو پوي ٿو.,synthetic_curated
+B24_177,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سخي هٿ کليل هوندو آهي ۽ ڏيڻ واري کي خدا پاڻ وڌيڪ عطا ڪندو رهندو آهي.,synthetic_curated
+B24_178,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,وقت جي قدر ڪرڻ وارا ماڻهو ئي پنهنجي حياتيءَ ۾ يادگار ڪارناما سرانجام ڏئي سگهندا آهن.,synthetic_curated
+B24_179,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,سچو پيار ۽ عزت پئسي سان ناهن ملندا، اهي رڳو پنهنجي سٺي اخلاق ۽ ڪردار سان ڪمايا ويندا آهن.,synthetic_curated
+B24_180,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جتي احترام هجي اتي ننڍي ڳالهه به وڏي محبت جو سبب بڻجي ويندي آهي.,synthetic_curated
+B24_181,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڏک کان پوءِ سک ۽ رات کان پوءِ پرهه ڦٽي ضرور اچي ٿي، هي قدرت جو اٽل قانون آهي.,synthetic_curated
+B24_182,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پاڻي جڏهن وهندو رهي ته صاف رهي ٿو، اهڙيءَ طرح انسان کي به هميشه متحرڪ رهڻ گهرجي.,synthetic_curated
+B24_183,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ٻين جي عيبن تي پردو وجهڻ ۽ پنهنجن عيبن تي نظر رکڻ هڪ سٺي انسان جي سڃاڻپ آهي.,synthetic_curated
+B24_184,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,چڱائيءَ جو ٻج جتي به پوکيو وڃي، هڪ نه هڪ ڏينهن ضرور گل ۽ ميوو ڏيندو آهي.,synthetic_curated
+B24_185,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,اکين جي شرم ۽ زبان جي مٺاس انسان کي سڀني محفلن ۾ مانوارو بڻائي ڇڏي ٿي.,synthetic_curated
+B24_186,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيڪو پنهنجي مٽيءَ ۽ ٻوليءَ سان سچو آهي، تنهن جي سڃاڻپ کيس هر هنڌ عزت ڏياريندي آهي.,synthetic_curated
+B24_187,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,قناعت اهڙو خزانو آهي جنهن سان فقير به بادشاهه جهڙو سڪون محسوس ڪندو آهي.,synthetic_curated
+B24_188,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,هڪ سٺي صلاح هزارين رپين جي نقصان کان بچائي سگهي ٿي، تنهنڪري تجربيڪارن کان پڇڻ عيب ناهي.,synthetic_curated
+B24_189,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,محبت ونڊڻ سان گهٽبي ناهي پر هر دل ۾ هڪ نئون گل کلي پوندو آهي.,synthetic_curated
+B24_190,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,پيرن هيٺان زمين تڏهن مضبوط رهندي آهي جڏهن انسان حقيقت پسند ۽ عاجز رهي.,synthetic_curated
+B24_191,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جيئن سون باهه مان تپي وڌيڪ خالص ٿئي ٿو، تيئن انسان به آزمائشن مان نڪري وڌيڪ مضبوط بڻجي ٿو.,synthetic_curated
+B24_192,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,آسمان کي ڇهڻ جا خواب ڏسو، پر پنهنجي زمين ۽ ماڻهن کي ڪڏهن به نه وساريو.,synthetic_curated
+B24_193,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ٻارن جي معصوم کل گهر جي سڀني ڳڻتين ۽ پريشانين کي لمحن ۾ ختم ڪري ڇڏي ٿي.,synthetic_curated
+B24_194,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,جنهن دل ۾ حسد نه هجي، ان دل ۾ هميشه خوشي ۽ اطمينان جو واسو هوندو آهي.,synthetic_curated
+B24_195,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,هر ڏينهن هڪ نئين شروعات جو موقعو کڻي اچي ٿو، گذريل ڳالهين کي معاف ڪري اڳتي وڌڻ سکجي.,synthetic_curated
+B24_196,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ساده کاڌو ۽ پنهنجي گهر جو سڪون دنيا جي سڀني عيشن کان وڌيڪ آرامده هوندو آهي.,synthetic_curated
+B24_197,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڏاهپ اها آهي ته انسان پنهنجي ڪاوڙ تي قابو رکي ۽ ڏکئي وقت ۾ به صحيح ڳالهه ڪري.,synthetic_curated
+B24_198,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,شڪرگذاري دل کي وسيع ڪري ٿي ۽ موجود نعمتن ۾ به وڌيڪ خوشي محسوس ڪرائي ٿي.,synthetic_curated
+B24_199,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,توهان جو اڄ جو سٺو رويو سڀاڻي اوهان جي ٻارن لاءِ عزت جو رستو هموار ڪندو.,synthetic_curated
+B24_200,B24,"Sarcasm, Irony & Proverbial Mockery",0,Sincere_Praise_Proverb,NONE,ڌرتي ماءُ جيان آهي، جيڪا اسان جي هر محنت جو بدلو فصلن ۽ گلن جي صورت ۾ موٽائي ڏئي ٿي.,synthetic_curated

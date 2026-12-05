@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B28_001,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڀاءُ بلڪل صحيح ڳالهه ڪئي اٿئي، مان تنهنجي راءِ سان متفق آهيان.,synthetic_curated
+B28_002,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مهرباني سائين، توهان جي هن سٺي مشوري مان گهڻو فائدو ٿيو.,synthetic_curated
+B28_003,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مان هن ڳالهه سان سهمت ناهيان، پر توهان جو نقطو سمجهان ٿو.,synthetic_curated
+B28_004,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,واهه يار، اها تصوير ته تمام گهڻي سهڻي نڪتي آهي!,synthetic_curated
+B28_005,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان وٽ هن ڪتاب جي پي ڊي ايف لنڪ آهي ڇا؟,synthetic_curated
+B28_006,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,جي ها، صبح جو وقت هن ڪم لاءِ سڀني کان بهتر رهي ٿو.,synthetic_curated
+B28_007,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,معاف ڪجو، مونکي ان بابت پوري پڪي خبر ڪانه آهي.,synthetic_curated
+B28_008,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,شاباس دوست، اهڙي سٺي محنت جاري رکو، ڪاميابي ضرور ملندي.,synthetic_curated
+B28_009,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها ڳالهه ته ٺيڪ آهي پر خرچ به ذرا سوچي سمجهي ڪجي.,synthetic_curated
+B28_010,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,موسم اڄ واقعي تمام خوشگوار آهي، شام جو گهمڻ جو مزو ايندو.,synthetic_curated
+B28_011,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,بلڪل، هر ماڻهوءَ کي پنهنجي خيال جو اظهار آرام سان ڪرڻ گهرجي.,synthetic_curated
+B28_012,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڀائو، هي دڪان حيدرآباد جي ڪهڙي علائقي ۾ واقع آهي؟,synthetic_curated
+B28_013,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,دل کولي لکيو اٿئي، پڙهي تمام گهڻو لطف آيو آهي.,synthetic_curated
+B28_014,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه سائين، اها تاريخ ائين نه پر ٻئي مهيني ۾ هئي.,synthetic_curated
+B28_015,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سٺو سوال پڇيو اٿئي، ان جو جواب ڳولڻ گهرجي.,synthetic_curated
+B28_016,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي آواز ۾ تمام مٺاس آهي، اڃا وڌيڪ نظم شيئر ڪجو.,synthetic_curated
+B28_017,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,جي بلڪل، صبر ۽ محنت سان هر ڏکيو ڪم سولو ٿي پوي ٿو.,synthetic_curated
+B28_018,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مبارڪ هجي ڀاءُ، رب سائين اڃا وڌيڪ ترقيون عطا فرمائي.,synthetic_curated
+B28_019,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هينئر ته وقت گهٽ آهي، انشاءَالله سڀاڻي تفصيل سان ڳالهائينداسين.,synthetic_curated
+B28_020,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جو تمام گهڻو شڪريو، اها ڄاڻ واقعي تمام ڪارآمد هئي.,synthetic_curated
+B28_021,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,منهنجي خيال ۾ هن فيصلي تي وري سوچڻ مناسب رهندو.,synthetic_curated
+B28_022,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها ريسپي ته ڏاڍي سولي لڳي پئي، اڄ گهر ۾ ضرور ٺاهينداسين.,synthetic_curated
+B28_023,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڇا هي پروگرام هن هفتي جي آخر ۾ به کليل هوندو؟,synthetic_curated
+B28_024,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان سچ پچ سٺو نقطو اٿاريو آهي، سڀني کي غور ڪرڻ گهرجي.,synthetic_curated
+B28_025,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ها يار، ڳوٺ جي تازي هوا جي ته ڳالهه ئي ٻي آهي.,synthetic_curated
+B28_026,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,جي، مون پڻ ساڳي جاءِ تان هي سامان ورتو هو.,synthetic_curated
+B28_027,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ثابت قدم رهو دوست، ننڍين رڪاوٽن کان گهٻرائڻ نه گهرجي.,synthetic_curated
+B28_028,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اڙي واهه، هي پراڻو گيت ٻڌي ٻالڪپڻ ياد اچي ويو.,synthetic_curated
+B28_029,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سائين، مهرباني ڪري موبائيل نمبر پرائيويٽ ميسيج ۾ موڪلي ڇڏيو.,synthetic_curated
+B28_030,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ننڍو وڊيو آهي پر پيغام تمام گهرو ۽ سهڻو ڏنو اٿو.,synthetic_curated
+B28_031,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مان به ساڳيو ئي سوچي رهيو هوس، توهان دل جي ڳالهه چئي ڏني.,synthetic_curated
+B28_032,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه يار، ان رستي تي شام جو رش تمام گهڻو هوندو آهي.,synthetic_curated
+B28_033,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي لکڻ جو انداز ڏاڍو سادو ۽ پيارو آهي.,synthetic_curated
+B28_034,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,چڱو ٿيو جو توهان وقت سر صحيح ڄاڻ پهچائي ڇڏي.,synthetic_curated
+B28_035,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هن معاملي ۾ ٻنهي طرفن جون ڳالهيون ٻڌڻ ضروري آهن.,synthetic_curated
+B28_036,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,حوصلي سان ڪم وٺو، سڀ معاملو جلد بهتر ٿي ويندو.,synthetic_curated
+B28_037,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ها بلڪل، سياري جي شروعات ۾ ٿر جو سير تمام سهڻو هوندو آهي.,synthetic_curated
+B28_038,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ادا، هن تصوير جو اصل هنڌ ڪهڙي ضلعي ۾ آهي؟,synthetic_curated
+B28_039,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,واهه، ڪيمرا جي ڪوالٽي ۽ رنگن جو چونڊ تمام عمدو آهي.,synthetic_curated
+B28_040,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,منهنجي تجربي موجب پهرين بنيادي ڳالهين کي سکڻ وڌيڪ بهتر آهي.,synthetic_curated
+B28_041,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مهرباني، هاڻي مون کي هي طريقو چڱي طرح سمجهه ۾ اچي ويو.,synthetic_curated
+B28_042,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سٺي شروعات آهي، بس روزانو ٿورو وقت مشق لاءِ ڪڍندا ڪريو.,synthetic_curated
+B28_043,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه ڀائو، اها خبر اڃا تائين تصديق ٿيل ناهي.,synthetic_curated
+B28_044,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي محبت ۽ عزت لاءِ دل جي گهراين سان شڪريو.,synthetic_curated
+B28_045,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هي شعر شاهه لطيف جي ڪهڙي سر مان کنيل آهي؟,synthetic_curated
+B28_046,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,جي ها، گرما گرم چانهه سان برسات جو مزو ئي اور آهي.,synthetic_curated
+B28_047,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي راءِ جو احترام آهي، هر ڪنهن جو تجربو الڳ هوندو آهي.,synthetic_curated
+B28_048,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مبارڪون قبول فرمايو، نئين شروعات لاءِ نيڪ تمنائون!,synthetic_curated
+B28_049,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها ڳالهه مون کي به اڄ ئي پڙهي معلوم ٿي آهي.,synthetic_curated
+B28_050,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڀيڻ، هي هٿ جو هنر تمام نفيس ۽ ساراهه جوڳو آهي.,synthetic_curated
+B28_051,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,خير هجي، ٿوري دير انتظار ڪرڻ ۾ ڪو حرج ناهي.,synthetic_curated
+B28_052,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سکر جي پلي مڇيءَ جو ذائقو ڪڏهن وسرڻ جو ناهي.,synthetic_curated
+B28_053,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڏاڍو خوبصورت نظارو آهي، قدرت جا رنگ سچ پچ نرالا آهن.,synthetic_curated
+B28_054,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,منهنجي ڄاڻ موجب داخلا جا فارم ايندڙ مهيني جاري ٿيندا.,synthetic_curated
+B28_055,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سچو پچو دوست اهو آهي جيڪو اوکي وقت ۾ ساٿ ڏي.,synthetic_curated
+B28_056,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,بلڪل صحيح، وقت جي پابندي ڪرڻ سان ڪيترائي مسئلا حل ٿين ٿا.,synthetic_curated
+B28_057,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها وڊيو مڪمل ڏسڻ کان پوءِ ئي راءِ ڏيڻ مناسب آهي.,synthetic_curated
+B28_058,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڪراچي کان ٺٽي تائين رستو هاڻي تمام بهتر ٿي ويو آهي.,synthetic_curated
+B28_059,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,واهه ڀائو، تنهنجي سنڌي ٽائيپنگ جي رفتار تمام تيز آهي.,synthetic_curated
+B28_060,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مهرباني ڪري پوسٽ ۾ تاريخ به لکي ڇڏيو ته سولائي ٿئي.,synthetic_curated
+B28_061,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ها، اهو طريقو پراڻو ضرور آهي پر اڃا به ڪارآمد آهي.,synthetic_curated
+B28_062,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي محنت نظر اچي رهي آهي، شاباس هجي توهان کي.,synthetic_curated
+B28_063,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه سائين، مون اڃا تائين اهو نئون ڪتاب ناهي پڙهيو.,synthetic_curated
+B28_064,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هيلو دوست، اميد آهي ته اوهان سڀ خيريت سان هوندا.,synthetic_curated
+B28_065,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڳالهه تمام سادي آهي، بس ٿورو ڌيان ڏيڻ جي ضرورت آهي.,synthetic_curated
+B28_066,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها جڳهه پکنڪ لاءِ تمام پرامن ۽ صاف سٿري آهي.,synthetic_curated
+B28_067,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مون کي ته نيرو رنگ وڌيڪ پسند آيو، تمام سهڻو لڳي پيو.,synthetic_curated
+B28_068,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ادا، ڇا هيءَ سهولت آچر واري ڏينهن به کليل رهندي آهي؟,synthetic_curated
+B28_069,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,بلڪل بجا فرمايو، سٺي عادت سان زندگي تمام سولي ٿئي ٿي.,synthetic_curated
+B28_070,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اڙي ها، مون به اهو ميچ آخري بال تائين ڏٺو هو.,synthetic_curated
+B28_071,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي والد صاحب جي صحت هاڻي ڪيئن آهي؟ دعا آهي جلد ٺيڪ ٿين.,synthetic_curated
+B28_072,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,شڪريو ڀائو، توهان جي ڏنل لنڪ تان فارم ملي ويو.,synthetic_curated
+B28_073,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ان باري ۾ ڪنهن ماهر کان صلاح وٺڻ وڌيڪ محفوظ رهندو.,synthetic_curated
+B28_074,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سنڌي ٻوليءَ جو مٺاس ۽ ادب سڄي دنيا ۾ مشهور آهي.,synthetic_curated
+B28_075,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,صحيح چيو، نيت صاف هجي ته رستا پاڻمرادو کلي پوندا آهن.,synthetic_curated
+B28_076,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هي سڄو پروگرام شام جو پنجين وڳي شروع ٿيندو.,synthetic_curated
+B28_077,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جا لفظ دل کي سڪون ڏيندڙ آهن، سدائين خوش رهو.,synthetic_curated
+B28_078,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه يار، ان ڪيمپ لاءِ الڳ رجسٽريشن ڪرائڻي پوندي آهي.,synthetic_curated
+B28_079,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڇا هيءَ تصوير لاڙڪاڻي جي موهن جي دڙي ڀرسان ورتل آهي؟,synthetic_curated
+B28_080,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,هڪدم بهترين! اها ئي ڳالهه اسان سڀني کي سمجهڻ گهرجي.,synthetic_curated
+B28_081,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,صبح جو سلام، اڄ جو ڏينهن اوهان سڀني لاءِ ڀلارو هجي.,synthetic_curated
+B28_082,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,معذرت، مون کان اها فائل غلطيءَ سان ڊليٽ ٿي وئي.,synthetic_curated
+B28_083,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,تمام عمدو تجزيو ڪيو اٿو، پڙهي ذهن کلي ويو.,synthetic_curated
+B28_084,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,پريشان نه ٿيو، ايندڙ دفعي ان کان به بهتر نتيجو ايندو.,synthetic_curated
+B28_085,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ها سائين، هتي جي کجيءَ جي فصل واقعي مشهور آهي.,synthetic_curated
+B28_086,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مون کي لڳي ٿو ته هي رنگ ڳوٺ جي ثقافت سان جڙيل آهي.,synthetic_curated
+B28_087,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان وٽ ڪو سٺو سنڌي ناول هجي ته نالو ٻڌايو.,synthetic_curated
+B28_088,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,بلڪل، پنهنجي ٻولي ۽ ثقافت سان محبت فخر جي ڳالهه آهي.,synthetic_curated
+B28_089,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ٺيڪ آهي دوست، شام جو چانهه جي هوٽل تي ملنداسين.,synthetic_curated
+B28_090,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,واهه، هي ننڍڙي ڪلپ ڏسي من خوش ٿي ويو.,synthetic_curated
+B28_091,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,مهرباني، اها غلط فهمي وقت سر دور ٿي وئي.,synthetic_curated
+B28_092,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,جي ها، مان به جلد ئي حيدرآباد اچڻ جو پروگرام ٺاهيان پيو.,synthetic_curated
+B28_093,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,اها ڳالهه مڃڻ جوڳي آهي ته مٺي ڳالهائڻ سان دل کٽبا آهن.,synthetic_curated
+B28_094,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,توهان جي همت افزائي لاءِ دل کان شڪر گذار آهيان.,synthetic_curated
+B28_095,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,ڇا هي ريل گاڏي سکر اسٽيشن تي به بيهندي آهي؟,synthetic_curated
+B28_096,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,تمام سٺو ڪم ڪيو اٿو، الله پاڪ برڪت وجهندو.,synthetic_curated
+B28_097,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,منهنجي خيال موجب، پاڻي بچائڻ اسان سڀني جو فرض آهي.,synthetic_curated
+B28_098,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,نه ڀيڻ، اها روايتي رلي مون واري نانيءَ جي ٺهيل آهي.,synthetic_curated
+B28_099,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سڀني دوستن کي جمعي مبارڪ، دعائن ۾ ياد رکجو.,synthetic_curated
+B28_100,B28,Direct Insult & Short Social Comments,0,Short_Benign_Reply,NONE,سچ چيو، ڪتاب پڙهڻ کان وڌيڪ بهتر دوست ٻيو ڪو ناهي.,synthetic_curated
+B28_101,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڀٽ شاهه جي ميلي ۾ صوفي راڳ ٻڌي دل کي جيڪو سڪون ملي ٿو، ان جو مثال نٿو ملي.,synthetic_curated
+B28_102,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,صبح سوير گهر جي اڱڻ ۾ ويهي گرم چانهه پيئڻ ۽ پکين جا آواز ٻڌڻ جو پنهنجو هڪ الڳ مزو آهي.,synthetic_curated
+B28_103,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,نوجوانن کي گهرجي ته تعليم سان گڏ جديد هنرن ۽ ڪمپيوٽر جي سکيا تي به خاص ڌيان ڏين.,synthetic_curated
+B28_104,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ٿر جي وارياسي دڙن تي جڏهن برسات پوي ٿي ته سڄي ڌرتي سائو ويس اوڍي سونهن پکڙي ڇڏي ٿي.,synthetic_curated
+B28_105,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪينجهر ڍنڍ جو پرامن پاڻي ۽ سج لهڻ جو منظر ڏسي انسان سڀ ٿڪاوٽ وساري ويهي ٿو.,synthetic_curated
+B28_106,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌي اجرڪ ۽ ٽوپي نه رڳو اسان جو ثقافتي لباس آهن پر مهمان نوازي ۽ محبت جي سڃاڻپ به آهن.,synthetic_curated
+B28_107,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,مڪليءَ جا تاريخي مقبرا ۽ قديم چٽسالي ڏسي اسان جي پراڻي تهذيب جي عظمت جو اندازو ٿئي ٿو.,synthetic_curated
+B28_108,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,رمضان المبارڪ جي مهيني ۾ سڀني کي گهرجي ته پنهنجي پاڙيسرين ۽ ضرورت مندن جو خاص خيال رکن.,synthetic_curated
+B28_109,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,وڻ پوکڻ سان نه رڳو ماحول خوبصورت ٿئي ٿو پر گرميءَ جي شدت گهٽائڻ ۾ پڻ وڏي مدد ملي ٿي.,synthetic_curated
+B28_110,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪرڪيٽ جي ميدان تي جڏهن نوجوان رانديگر محنت سان کيڏن ٿا ته سڄي ملڪ جو نالو روشن ٿئي ٿو.,synthetic_curated
+B28_111,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,مون اڄ شيخ اياز جي شاعري جو هڪ نئون مجموعو ورتو آهي، جنهن جا سڀ نظم دل کي ڇهندڙ آهن.,synthetic_curated
+B28_112,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سکر بئراج جي مٿان شام جي وقت وهندڙ سنڌو درياهه جو نظارو ڏسڻ سان من کي عجيب راحت ملي ٿي.,synthetic_curated
+B28_113,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڳوٺاڻي زندگيءَ جي سادگي، تازو کير ۽ کليل آسمان هيٺ سمهڻ جي خوشي وڏن شهرن ۾ ڪٿان ملي.,synthetic_curated
+B28_114,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,انٽرنيٽ جي مثبت استعمال ذريعي شاگرد گهر ويٺي دنيا جي بهترين يونيورسٽين جا ڪورس پڙهي سگهن ٿا.,synthetic_curated
+B28_115,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,امتحان جي تياري لاءِ رات جو جاڳڻ بدران روزانو باقاعدگي سان ٻه ڪلاڪ پڙهڻ وڌيڪ فائديمند رهي ٿو.,synthetic_curated
+B28_116,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اڄ گهر ۾ سادي دال چانور ۽ تازي اچار سان کاڌو کائي وڏو سواد آيو، سادي غذا صحت لاءِ بهتر آهي.,synthetic_curated
+B28_117,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,گورک هل اسٽيشن جو ٿڌو موسم ۽ بادلن جو نظارو گرمين ۾ سياري جو احساس ڏياري ڇڏيندو آهي.,synthetic_curated
+B28_118,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,هڪ ٻئي سان اختلاف هوندي به احترام جو دامن هٿان نه ڇڏڻ ئي مهذب معاشري جي نشاني هوندي آهي.,synthetic_curated
+B28_119,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌي ٻوليءَ جا نوان ڊجيٽل فونٽ ۽ لکڻ جا اوزار ٺاهڻ وارن محققن جو ڪم ساراهه جوڳو آهي.,synthetic_curated
+B28_120,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,مون کي باغبانيءَ جو تمام گهڻو شوق آهي، اڄ بالڪونيءَ ۾ گلاب ۽ موتيي جا نوان ٻوٽا لڳايا اٿم.,synthetic_curated
+B28_121,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,حيدرآباد جي ريشم گهٽيءَ جي رونق ۽ مٺائيءَ جي خوشبو شام جو ماڻهن کي پاڻ ڏانهن ڇڪي وٺي ٿي.,synthetic_curated
+B28_122,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,والدين جي دعا ۽ استادن جي رهنمائي کانسواءِ زندگيءَ جي ڪنهن به ميدان ۾ پڪي ڪاميابي مشڪل آهي.,synthetic_curated
+B28_123,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,جيڪڏهن هر فرد پنهنجي گهر آڏو صفائي رکي ته پورو محلو پاڻمرادو سهڻو ۽ صحتمند بڻجي ويندو.,synthetic_curated
+B28_124,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,رات جو چنڊ جي روشنيءَ ۾ صحن ۾ گڏ ويهي وڏڙن کان پراڻيون لوڪ ڪهاڻيون ٻڌڻ تمام گهڻو وڻندو آهي.,synthetic_curated
+B28_125,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,تازن ميون ۽ سبزين جو استعمال نه رڳو جسماني طاقت وڌائي ٿو پر بيمارين کان پڻ بچائي ٿو.,synthetic_curated
+B28_126,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اڄ ڪتابن جي ميلي مان تاريخ ۽ ادب جا ڪيترائي نادر ڪتاب مناسب اگهه تي ملي ويا آهن.,synthetic_curated
+B28_127,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ننڍڙن ٻارن کي پهرين ڏينهن کان مادري ٻوليءَ ۾ پڙهڻ لکڻ سيکارڻ سان سندن ذهني واڌ وڌيڪ سٺي ٿئي ٿي.,synthetic_curated
+B28_128,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,لاڙڪاڻي جي امرودن ۽ ميرپورخاص جي انبن جي مٺاس جا سڄي خطي ۾ چرچا هوندا آهن.,synthetic_curated
+B28_129,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,روزانو صبح جو اڌ ڪلاڪ پيدل هلڻ سان دل ۽ دماغ ٻئي چست رهن ٿا ۽ سڄو ڏينهن سٺو گذري ٿو.,synthetic_curated
+B28_130,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,هڪ ڪاروبار شروع ڪرڻ لاءِ وڏي سرمايي کان وڌيڪ ايمانداري، مستقل مزاجي ۽ صبر جي ضرورت هوندي آهي.,synthetic_curated
+B28_131,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شاعري، موسيقي ۽ مصوري انسان جي جذبن کي سهڻي طريقي سان بيان ڪرڻ جا پراڻا ۽ خوبصورت ذريعا آهن.,synthetic_curated
+B28_132,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ٽيڪنالاجي اسان جي زندگي آسان ضرور بڻائي آهي، پر گهر وارن سان گڏ ويهي ڳالهائڻ لاءِ فون پاسي تي رکڻ گهرجي.,synthetic_curated
+B28_133,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سمنڊ ڪناري وهندڙ ٿڌي هوا ۽ لهرن جو آواز ٻڌي سڄي هفتي جي ٿڪاوٽ هڪدم لهي ويندي آهي.,synthetic_curated
+B28_134,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شاگردن کي گهرجي ته رڳو نوٽس رٽڻ بدران موضوع جي اصل مفهوم کي سمجهڻ جي ڪوشش ڪن.,synthetic_curated
+B28_135,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌ جي قديم هٿ جي هنرن جهڙوڪ رلي، جنڊي ۽ ڪاشيءَ جي ڪم کي عالمي منڊيءَ تائين پهچائڻ گهرجي.,synthetic_curated
+B28_136,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,دوستيءَ جو رشتو اعتماد ۽ سچائيءَ تي بيٺل هوندو آهي، جتي هڪ ٻئي جي خوشيءَ ۾ شامل ٿيڻ سڀ کان وڏي ڳالهه آهي.,synthetic_curated
+B28_137,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سردين جي ڊگهين راتين ۾ گهر جي ڀاتين سان گڏجي ٻهڪندڙ چلهي وٽ مڱڦليون کائڻ جو پنهنجو لطف آهي.,synthetic_curated
+B28_138,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,نئون سکلڻ جي ڪا عمر ناهي هوندي، انسان سڄي زندگي نون تجربن ۽ ڪتابن مان علم حاصل ڪندو رهي ٿو.,synthetic_curated
+B28_139,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,راڻي ڪوٽ جو عظيم قلعو ڏسڻ سان اندازو ٿئي ٿو ته تاريخ اسان جي سرزمين تي ڪهڙا شاهڪار ڇڏيا آهن.,synthetic_curated
+B28_140,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪنهن به ڳالهه کي اڳتي شيئر ڪرڻ کان پهريان ان جي سچائيءَ جي تصديق ڪرڻ اسان جي اخلاقي ذميواري آهي.,synthetic_curated
+B28_141,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,صبح جي نماز کان پوءِ قرآن پاڪ جي تلاوت ڪرڻ سان پوري ڏينهن جي ڪمن ۾ برڪت پئجي ويندي آهي.,synthetic_curated
+B28_142,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,خيرپور جي کجور جون سڪل ڇوهارا ۽ تازي مٺاس ملڪ کان ٻاهر به تمام گهڻي پسند ڪئي وڃي ٿي.,synthetic_curated
+B28_143,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,جيڪڏهن پاڻ ۾ ڀائيچارو ۽ سهپ پيدا ڪيون ته اسان جا ڪيترائي سماجي مسئلا پاڻ ئي حل ٿي سگهن ٿا.,synthetic_curated
+B28_144,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,توهان سڀني کي نئين تعليمي سال جون واڌايون، اميد آهي ته هي سال اوهان لاءِ ڪاميابين وارو هوندو.,synthetic_curated
+B28_145,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,فوٽوگرافي رڳو مهانگي ڪيمرا جو نالو ناهي، پر صحيح وقت تي سهڻي زاويي کي سمجهڻ جو فن آهي.,synthetic_curated
+B28_146,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌي ٿيٽر ۽ ڊرامن ۾ هميشه سماجي مسئلن کي سنجيدگي ۽ مزاح جي سهڻي انداز ۾ پيش ڪيو ويو آهي.,synthetic_curated
+B28_147,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,گرم موسم ۾ پنهنجي گهرن جي ڇتين تي پکين لاءِ پاڻيءَ جا پيالا رکڻ هڪ تمام نيڪ عمل آهي.,synthetic_curated
+B28_148,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,پراڻن گهٽين جا اهي مٽيءَ جا گهر اڃا به گرمين ۾ ايئرڪنڊيشنڊ ڪمرن کان وڌيڪ ٿڌا رهندا آهن.,synthetic_curated
+B28_149,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,انسان جي اصل سڃاڻپ ان جي اخلاق ۽ ٻين سان پيش اچڻ جي سليقي مان ظاهر ٿيندي آهي.,synthetic_curated
+B28_150,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ساحل سمندر تي صفائيءَ جو خيال رکڻ گهرجي ته جيئن آبي حيات محفوظ رهي ۽ تفريح گاهه سهڻا لڳن.,synthetic_curated
+B28_151,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اسان جي ٻاراڻن لوڪ گيتن ۾ جيڪا سادگي ۽ موسيقي آهي، سا اڄ به دلين کي جهومائي ڇڏي ٿي.,synthetic_curated
+B28_152,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اڄ پنهنجي پراڻي اسڪول جي دوست سان سالن کان پوءِ ملاقات ٿي، پراڻيون يادون تازيون ٿي ويون.,synthetic_curated
+B28_153,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ٻوٽن جي سار سنڀال ڪرڻ سان ذهن پرسڪون رهي ٿو ۽ قدرت سان تعلق وڌيڪ مضبوط ٿئي ٿو.,synthetic_curated
+B28_154,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڳوٺ جي اوطاق تي ويهي بزرگن کان تاريخي واقعا ٻڌڻ ڄڻ هڪ زندهه يونيورسٽيءَ مان پڙهڻ برابر آهي.,synthetic_curated
+B28_155,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪنهن مسافر کي رستو ٻڌائڻ يا ٻڏل جي مدد ڪرڻ سان دل کي جيڪا خوشي ملي ٿي سا انمول آهي.,synthetic_curated
+B28_156,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,موهن جي دڙي جي قديم رٿابندي اڄ جي جديد شهري منصوبه بنديءَ جي ماهرن کي به حيران ڪري ڇڏي ٿي.,synthetic_curated
+B28_157,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,صحت جي لاءِ ضروري آهي ته رات جو وقت سر سمهجي ۽ صبح جو سوير اٿڻ جي عادت بڻائجي.,synthetic_curated
+B28_158,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ننڍي شهر جي لائبريريءَ ۾ اڄ نوجوانن جو وڏو انگ پڙهندي ڏسي دل تمام گهڻو خوش ٿيو.,synthetic_curated
+B28_159,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,تازي مکاڻي ۽ باجهري جي ماني سياري جي موسم ۾ ڳوٺاڻي دسترخوان جي شان سمجهي ويندي آهي.,synthetic_curated
+B28_160,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,هر زبان پنهنجي جاءِ تي پياري آهي، پر ماءُ جي ٻوليءَ ۾ جيڪا مٺاس آهي ان جو ڪو نعم البدل ناهي.,synthetic_curated
+B28_161,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شام جي هلڪي برسات کان پوءِ مٽيءَ مان ايندڙ سونڌي خوشبوءِ سڄي ماحول کي معطر ڪري ڇڏيندي آهي.,synthetic_curated
+B28_162,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,انسان جيترو عاجز هوندو آهي، اوترو ئي ماڻهن جي دلين ۾ عزت ۽ احترام جوڳو مقام حاصل ڪندو آهي.,synthetic_curated
+B28_163,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,کائڻ کان اڳ ۽ پوءِ هٿ ڌوئڻ جهڙيون ننڍيون عادتون ڪيترين ئي بيمارين کان اسان کي بچائي سگهن ٿيون.,synthetic_curated
+B28_164,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,آئون هر هفتي جي آخر ۾ پنهنجي خاندان سان گڏ ڪنهن پرسڪون باغ ۾ وقت گذارڻ پسند ڪندو آهيان.,synthetic_curated
+B28_165,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪو به هُنر ننڍو يا وڏو ناهي هوندو، ايمانداريءَ سان ڪيل هر محنت عزت ۽ برڪت جو سبب آهي.,synthetic_curated
+B28_166,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شام جي چانهه سان گرما گرم پڪوڙا هجن ۽ ٻاهر هلڪي بوندابادي پئي هجي ته مزو ٻيڻو ٿي وڃي ٿو.,synthetic_curated
+B28_167,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌو درياهه جي ڪناري تي لهندڙ سج جا عڪس پاڻيءَ تي سون جهڙو رنگ وکيري ڇڏيندا آهن.,synthetic_curated
+B28_168,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سوشل ميڊيا تي رڳو تنقيد بدران تعميري تجويزون ۽ هاڪاري ڳالهيون شيئر ڪرڻ سان ماحول بهتر ٿيندو.,synthetic_curated
+B28_169,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اڄ هڪ غريب ريهڙي واري کان ميوا ورتا، هن جي محنت ۽ خوش اخلاقي ڏسي دل خوش ٿي ويو.,synthetic_curated
+B28_170,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪنهن به نئين زبان سکڻ لاءِ روزانو ڏهه نوان لفظ ياد ڪرڻ هڪ تمام سادو ۽ اثرائتو طريقو آهي.,synthetic_curated
+B28_171,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شاديءَ جي خوشيءَ واري تقريب ۾ سادگي اختيار ڪرڻ سان ڪيترن ئي خاندانن تي معاشي بار گهٽجي سگهي ٿو.,synthetic_curated
+B28_172,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,پنجاب، سنڌ، بلوچستان ۽ پختونخواهه جا مختلف رنگ گڏجي اسان جي گڏيل ثقافت جو سهڻو گلدستو بڻائن ٿا.,synthetic_curated
+B28_173,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,جيڪڏهن پاڻ پنهنجي ٻارن کي راندين ۽ کليل ميدان ڏانهن راغب ڪنداسين ته هو جسماني طور مضبوط ٿيندا.,synthetic_curated
+B28_174,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,رات جو آهستي آواز ۾ لوڪ موسيقي ٻڌندي ڪتاب پڙهڻ منهنجو سڀني کان پسنديده مشغلو آهي.,synthetic_curated
+B28_175,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,تاريخ پڙهڻ سان اسان کي خبر پوي ٿي ته ماضيءَ جي غلطين مان سبق سکي مستقبل ڪيئن سنوارجي.,synthetic_curated
+B28_176,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اسڪولن ۾ سائنس جي عملي تجربن لاءِ ليبارٽريون بهتر هجن ته شاگردن جي دلچسپي اڃا وڌي سگهي ٿي.,synthetic_curated
+B28_177,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,فجر مهل جڏهن مسجدن مان اذان جو آواز گونجي ٿو ته پوري فضاءَ ۾ عجيب نورانيت ڇانئجي ويندي آهي.,synthetic_curated
+B28_178,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ٿڌي پاڻيءَ جو شربت يا لسي گرمين جي دوپهر ۾ ٿڪاوٽ لهڻ جو سڀني کان سٺو ديسي طريقو آهي.,synthetic_curated
+B28_179,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,عمرڪوٽ جو قلعو ۽ اتان جي تاريخي روايتون سنڌ جي بهادري ۽ ثقافت جون زندهه شاهديون آهن.,synthetic_curated
+B28_180,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڳالهه ڪرڻ کان پهريان ٻئي جي حالت ۽ جذبن جو احساس رکڻ سٺي انسان جي اهم صفت آهي.,synthetic_curated
+B28_181,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,اڄ باغيچي ۾ زرد گلن جي بهار ڏسي اکين کي ڏاڍي ٺارڪ ملي، بهار جي آمد واقعي سهڻي آهي.,synthetic_curated
+B28_182,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڊجيٽل دؤر ۾ آن لائين محفوظ ادائگين لاءِ مضبوط پاسورڊ رکڻ ۽ اڻڄاتل لنڪن کان بچڻ تمام ضروري آهي.,synthetic_curated
+B28_183,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ٻوڏ متاثر علائقن ۾ مقامي نوجوانن پاران رضاڪاراڻي امدادي ڪم سچ پچ انسانيت جو روشن مثال آهي.,synthetic_curated
+B28_184,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ننڍي ڪاروبار کي وڌائڻ لاءِ گراهڪن سان سٺو رويو ۽ معيار برقرار رکڻ سڀني کان اهم چاٻي آهي.,synthetic_curated
+B28_185,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,منڇر ڍنڍ جي ملاحن جون ٻيڙيون ۽ سندن محنتي زندگي سنڌي ثقافت جو هڪ اڻمٽ باب آهي.,synthetic_curated
+B28_186,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سفر دوران مقامي ماڻهن سان ملڻ ۽ سندن روايتن کي سمجهڻ سان انسان جو تجربو تمام وسيع ٿئي ٿو.,synthetic_curated
+B28_187,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,هر ڏينهن هڪ نئون موقعو آهي ته اسان پاڻ کي ڪالهه کان بهتر بڻايون ۽ ڪنهن جي مدد ڪريون.,synthetic_curated
+B28_188,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,چڱي صحبت انسان جي سوچ کي نکاريندي آهي جڏهن ته مثبت ماحول اڳتي وڌڻ جو حوصلو ڏيندو آهي.,synthetic_curated
+B28_189,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سردين جي صبح جو کليل ميدان ۾ کڏي تي بيٺل اُس سيڪڻ سان جسم ۾ نئين جان پئجي ويندي آهي.,synthetic_curated
+B28_190,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سائين، ڪاشف عليءَ جو لکيل مضمون اڄ جي اخبار ۾ پڙهيو، تمام معلومات افزا ۽ معلوماتي هو.,synthetic_curated
+B28_191,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سنڌي ڊجيٽل آرڪائيو ٺاهڻ سان پراڻا رسالا ۽ ناياب ادبي خزانا ايندڙ نسلن لاءِ محفوظ ٿي سگهن ٿا.,synthetic_curated
+B28_192,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,کيتن ۾ ڦٽل سرنهن جا پيلا گل ڏسندي ئي بهار جي آمد جو اعلان ٿي ويندو آهي.,synthetic_curated
+B28_193,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,مون پنهنجي ننڍڙي ڀائٽي کي سنڌي ٻاراڻا داستان پڙهي ٻڌايا ته هو ڏاڍو خوش ٿيو ۽ وڌيڪ پڇڻ لڳو.,synthetic_curated
+B28_194,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,شام جي چاهه پيئڻ لاءِ دوستن سان گڏ ويهي ڏک سک ونڊڻ سان دلي بوجهه هلڪو ٿي ويندو آهي.,synthetic_curated
+B28_195,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,ڪاميابي رڳو دولت گڏ ڪرڻ ناهي، پر مطمئن دل ۽ عزت واري زندگي گذارڻ اصل دولت آهي.,synthetic_curated
+B28_196,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,پهاڙن جي ڀرسان وهندڙ جهرنن جو شفاف پاڻي ڏسي فطرت جي ڪاريگريءَ تي بي اختيار واهه نڪري وڃي ٿو.,synthetic_curated
+B28_197,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,توهان جي شهر ۾ اڄ موسم ڪيئن آهي؟ اسان وٽ ته صبح کان مٺي مٺي ٿڌي هوا هلي رهي آهي.,synthetic_curated
+B28_198,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,نئين پروجيڪٽ تي ڪم شروع ڪرڻ کان اڳ سٺي منصوبه بندي ڪرڻ سان وقت ۽ وسيلا ٻئي بچي پون ٿا.,synthetic_curated
+B28_199,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سفر ۾ صبر رکڻ ۽ ٽريفڪ اصولن تي عمل ڪرڻ سان هر ڪنهن جي جان محفوظ رهي سگهي ٿي.,synthetic_curated
+B28_200,B28,Direct Insult & Short Social Comments,0,Benign_General,NONE,سٺي پوسٽ شيئر ڪرڻ جو تمام گهڻو شڪريو، اهڙيون هاڪاري ڳالهيون معاشري ۾ اميد جي کرڻ جڳائين ٿيون.,synthetic_curated

@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B25_001,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جا اهي شهري نوجوان جيڪي گلشن کان ٻاهر ناهن نڪتا، پاڻ کي پوري دنيا جو استاد سمجهن ٿا.,synthetic_curated
+B25_002,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ملير جي ڪنڊ تائين محدود رهندڙ هي ماڻهو ٻهراڙيءَ جي زندگيءَ تي اهڙا تبصرا ڪندا آهن ڄڻ سڀ ڪجهه ڏٺو هجين.,synthetic_curated
+B25_003,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جي فليٽن ۾ بند رهندڙن کي سج اڀرڻ جو به پتو ناهي، پوءِ به ڳوٺن جي ماڻهن تي کلندا وتن ٿا.,synthetic_curated
+B25_004,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,اوهان ڪراچيءَ وارن جو بس هلي ته هوائي جهاز کان هيٺ لهي مٽيءَ تي پير رکڻ به گناهه سمجهو.,synthetic_curated
+B25_005,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,چمڪندڙ شاپنگ سينٽرن ۾ گهمڻ سان عقل ناهي ايندو، ڪراچيءَ جا ڪجهه ماڻهو رڳو لباس مان امير لڳن ٿا.,synthetic_curated
+B25_006,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪلفٽن جي هوا کائيندڙ بابو جڏهن اسان جي علائقي ۾ اچن ٿا ته منرل واٽر کان سواءِ ساهه به نٿا کڻن.,synthetic_curated
+B25_007,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ وارن جي تيز مزاجي ۽ خودغرضي ڏسي حيرت ٿيندي آهي، پاڙيسريءَ جي مرڻ جي به کين خبر ناهي هوندي.,synthetic_curated
+B25_008,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,انگلش اسڪولن مان پڙهيل هي ڪراچيءَ جا شهزادا سنڌيءَ جو هڪ اکر صحيح پڙهڻ کان به قاصر آهن.,synthetic_curated
+B25_009,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ ۾ چار پئسا ڪمائڻ کان پوءِ ماڻهو پنهنجي ڳوٺاڻي ڀائرن سان هٿ ملائڻ ۾ به هٻڪ محسوس ڪن ٿا.,synthetic_curated
+B25_010,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,گازي گهٽين ۽ ٽريفڪ جي شور ۾ پلجندڙ شهري اسان کي تهذيب جا سبق پڙهائڻ جي ڪوشش نه ڪن.,synthetic_curated
+B25_011,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جي هوٽلن تي ويهي وڏيون ڳالهيون ڪرڻ سولو آهي، پر ٻهراڙيءَ جي گرميءَ ۾ هڪ ڏينهن گذاري ڏيکاريو.,synthetic_curated
+B25_012,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,وڏي شهر جي چالاڪين ۾ رچيل ماڻهو ڳوٺن مان آيل سادي مسافر کي ڦرڻ پنهنجو حق سمجهندا آهن.,synthetic_curated
+B25_013,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ وارن وٽ مهمان کي چانهه پيارڻ لاءِ به وقت ناهي هوندو، هر ڳالهه پئسن ۽ فائدي سان توريندا آهن.,synthetic_curated
+B25_014,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪي ماڻهو سڄي عمر بس اسٽاپن تي ڌڪا کائيندا رهيا، سي به ٻين ضلعن جي رهواسين کي پوئتي پيل سڏين ٿا.,synthetic_curated
+B25_015,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد جا شهري شام جو هوٽل تي ويهي سڄو وقت گپ شپ ۾ ضايع ڪن ٿا، ڪم ڪار سان کين واسطو ناهي.,synthetic_curated
+B25_016,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لطيف آباد جي گهٽين ۾ رهندڙ ڪجهه ماڻهو پاڻ کي اهڙو نفيس سمجهن ٿا ڄڻ شاهي خاندان مان هجن.,synthetic_curated
+B25_017,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,قاسم آباد جي چوڪن تي بيٺل نوجوانن وٽ فيشن ۽ موٽرسائيڪل هلائڻ کان سواءِ ٻيو ڪو هنر نظر نٿو اچي.,synthetic_curated
+B25_018,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد وارا پاڻ ته ٻارهين وڳي اٿندا آهن پر ٻين شهرن جي محنتي ماڻهن کي سست سڏڻ کان ناهن مڙندا.,synthetic_curated
+B25_019,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سڄو ڏينهن پان چٻاڙي گهٽين ۾ ٿڪون اڇلائيندڙ حيدرآبادي ٻين علائقن جي صفائيءَ تي طعنا هڻن ٿا.,synthetic_curated
+B25_020,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد جي پراڻي بازار ۾ وڃو ته دڪاندارن جي بدتميزي ۽ سست روي ڏسي ماڻهوءَ جو دماغ ڦري وڃي ٿو.,synthetic_curated
+B25_021,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهري هجڻ جو اجايو غرور رڳو حيدرآباد جي ڪجهه طبقن ۾ ڏٺو آهي، حالانڪه سندن گهٽيون به ڪچري سان ڀريل آهن.,synthetic_curated
+B25_022,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد جا ماڻهو ٻين ضلعن کان آيل مهمانن سان ائين ڳالهائيندا آهن ڄڻ کين ڳالهائڻ جو طريقو ئي سيکاريو هجين.,synthetic_curated
+B25_023,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پکوڙا ۽ ربڙي کائي پاڻ کي وڏو دانشور سمجهندڙ هي شهري پنهنجي شهر جي گندي پاڻيءَ جو حل ناهن ڪڍي سگهيا.,synthetic_curated
+B25_024,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد جي ڪاليجن ۾ وڏا نعرا هڻندڙ ڇوڪرا عملي ميدان ۾ ايندي ئي بلڪل بي وس ثابت ٿيندا آهن.,synthetic_curated
+B25_025,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪڏهن ڪو لاڙ يا اتر سنڌ جو لهجو ڳالهائي ته حيدرآباد جا ڪجهه ماڻهو کلڻ پنهنجو فرض سمجهن ٿا.,synthetic_curated
+B25_026,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد وارن جو هر مسئلي تي رڳو تنقيد ڪرڻ پر پاڻ هٿ نه چورڻ وارو رويو هاڻي پراڻو ٿي چڪو آهي.,synthetic_curated
+B25_027,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,اسٽيشن روڊ کان وٺي هيرآباد تائين رڳو ڏيکاءُ ئي ڏيکاءُ آهي، اندرونِ خانو ته سڀ هڪ جهڙا ئي آهن.,synthetic_curated
+B25_028,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,حيدرآباد ۾ رهندڙ هي خودپسند ٽولو سمجهي ٿو ته سڄي سنڌ جو علم ۽ ادب رڳو سندن محلن ۾ قيد آهي.,synthetic_curated
+B25_029,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر جا واپاري رڳو منافعي جو حساب رکڻ ڄاڻن ٿا، کين ماڻهن جي احساسن يا اخلاق سان ڪا دلچسپي ناهي.,synthetic_curated
+B25_030,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,روهڙي ۽ سکر جي پل تان لنگهندي ئي اتان جا ماڻهو پاڻ کي سڄي اتر سنڌ جو مالڪ سمجهڻ لڳن ٿا.,synthetic_curated
+B25_031,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر جي گرم بازارين ۾ گوڙ ڪرڻ وارن کي جڏهن خاموشيءَ سان ڳالهائڻ جو چئجي ته حيران ٿي ويندا آهن.,synthetic_curated
+B25_032,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر وارا هر شيءِ ۾ پئسي جو فائدو ڳوليندا آهن، سندن لاءِ رشتا ناتا به ڪاروبار جو هڪ حصو آهن.,synthetic_curated
+B25_033,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پنهنجي شهر جي ٽٽل روڊن کي ڇڏي سکر جا ماڻهو ٻين ضلعن جي پسماندگيءَ تي بيهودو مذاق ڪندا وتن ٿا.,synthetic_curated
+B25_034,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر جي هوٽلن تي ويهي وڏا سودا طئي ڪندڙن کي پنهنجو رويو ۽ لهجو به ٿورو نرم رکڻ گهرجي.,synthetic_curated
+B25_035,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,اتر جي هن وڏي شهر جا رهواسي ننڍن ڳوٺن جي ماڻهن کي اڃا تائين سادو ۽ بي وقوف سمجهي دوکو ڏين ٿا.,synthetic_curated
+B25_036,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر مان آيل ڪجهه دوست هر محفل ۾ ايترو اونچو ڳالهائيندا آهن جو ٻين جو ساهه منجهي پوي ٿو.,synthetic_curated
+B25_037,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٻاهران آيل شاگردن کي سکر جا مقامي ڇوڪرا اهڙين نظرن سان ڏسندا آهن ڄڻ ڪنهن ٻئي گرهه تان آيا هجن.,synthetic_curated
+B25_038,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر جي گهٽين ۾ مٽي ۽ گندگي ته عام آهي، پر اتان جا ماڻهو ڳوٺاڻن کي صفائيءَ جا ليڪچر ڏيندا آهن.,synthetic_curated
+B25_039,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لئنسڊائون پل جون تصويرون ڪڍي سوشل ميڊيا تي وجهڻ کان سواءِ سکر جي نوجوانن وٽ ڪو نئون ڪم ناهي.,synthetic_curated
+B25_040,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر وارن جي زبان ۾ جيڪا سختي آهي، تنهن جي ڪري نئون ماڻهو سندن محفل ۾ ويهڻ کان گهٻرائيندو آهي.,synthetic_curated
+B25_041,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪچي جي ڳوٺن مان سکر خريداريءَ لاءِ ايندڙ غريبن سان مقامي دڪاندارن جو رويو سدائين تکو هوندو آهي.,synthetic_curated
+B25_042,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سکر جا شهري جڏهن ڪراچي وڃن ٿا ته پنهنجي شهر جا قصا اهڙي نموني ٻڌائن ٿا ڄڻ پيرس مان آيا هجن.,synthetic_curated
+B25_043,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جا ڪجهه نوجوان پنهنجي ضلعي جو نالو وٺي هر آفيس ۾ بنا قطار جي ڪم ڪرائڻ چاهين ٿا.,synthetic_curated
+B25_044,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,توهان لاڙڪاڻي وارن کي جيترو به سمجهايو، پر سياسي تڪبر ۽ وڏيريپڻي جو خمار سندن مٿي تان ناهي لهندو.,synthetic_curated
+B25_045,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جي هوٽلن تي ويهي پوري صوبي جي تقدير جا فيصلا ڪندڙ پاڻ پنهنجي گهٽيءَ جو نالو نٿا ٺاهي سگهن.,synthetic_curated
+B25_046,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شاليمار چوڪ کان وٺي يونيورسٽي هاسٽل تائين لاڙڪاڻي وارا رڳو پنهنجي ٽولي کي ئي اصل سنڌي سمجهن ٿا.,synthetic_curated
+B25_047,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي مان آيل هم ڪلاسيءَ کي جڏهن ڪمپيوٽر هلائڻ لاءِ چئجي ته اڳيان بهانا گهڙي وقت ٽاري ڇڏيندو آهي.,synthetic_curated
+B25_048,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,چانورن جي منڊين مان پئسو ڪمائي شهر پهتل لاڙڪاڻي وارا هاڻي غريب مزدورن کي حقارت سان ڏسندا آهن.,synthetic_curated
+B25_049,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جا ماڻهو ٻين علائقن جي لهجي تي کلن ٿا، حالانڪه سندن پنهنجو تکو تلفظ سڄي محفل کي چڀندو آهي.,synthetic_curated
+B25_050,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,هر ڳالهه ۾ پنهنجي ضلعي جي برتري ثابت ڪرڻ وارا لاڙڪاڻي جا دوست حقيقت ۾ سڀ کان وڌيڪ احساسِ ڪمتريءَ جو شڪار آهن.,synthetic_curated
+B25_051,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جي ماحول ۾ پليل ماڻهو اصولن جي ڳالهه تڏهن ڪندا آهن جڏهن سندن پنهنجو واسطو نه هجي.,synthetic_curated
+B25_052,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پڙهائيءَ بدران سڄو سال جلسن ۽ نعريبازيءَ ۾ گذاريندڙ لاڙڪاڻي جا شاگرد امتحان ۾ پرچيون ڳوليندا وتن ٿا.,synthetic_curated
+B25_053,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جي وڏين اوطاقن ۾ ويهڻ وارا سمجهن ٿا ته عام ڳوٺاڻو ماڻهو سندن خدمت لاءِ ئي پيدا ٿيو آهي.,synthetic_curated
+B25_054,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,مئنيجمينٽ ۽ وقت جي پابنديءَ جو لاڙڪاڻي جي ڪجهه سرڪاري بابن سان پري پري تائين ڪو واسطو ناهي.,synthetic_curated
+B25_055,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙڪاڻي جا شهري پنهنجي ڌوڙ مٽيءَ واري شهر کي جنت سڏيندا آهن پر ٻين ضلعن جا عيب ڪڍڻ ۾ اڳتي هوندا آهن.,synthetic_curated
+B25_056,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جنهن کي لاڙڪاڻي جي بازار مان هڪ سادو سودو وٺڻ نٿو اچي، اهو به ڪراچيءَ ۾ وڃي وڏو سياسي تجزيه نگار بڻجي وڃي ٿو.,synthetic_curated
+B25_057,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٿر جي ريگستان مان آيل ماڻهن کي جڏهن شهر جي تيز رفتار ٽريفڪ ڏسڻ ۾ ايندي آهي ته هٻڪي بيهي رهندا آهن.,synthetic_curated
+B25_058,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,مٺيءَ جي دڙن تان لهي ڪراچيءَ پهتل ڪجهه ماڻهن کي اڃا تائين لفٽ جو بٽڻ دٻائڻ ۾ به ڊپ لڳندو آهي.,synthetic_curated
+B25_059,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٿر وارن جو سادو لباس ۽ پيرين اگهاڙو هلڻ ڏسي شهرين کي لڳندو آهي ڄڻ وقت سو سال پٺتي هليو ويو هجي.,synthetic_curated
+B25_060,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,چاڇري ۽ ڏيپلي جي ڳوٺن مان آيل شاگردن کي انگريزيءَ جي ڪلاس ۾ اڃا تائين اچار سڌارڻ لاءِ ڏکيو پوندو آهي.,synthetic_curated
+B25_061,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,برسات پئي ته ٿر جا ماڻهو گيت ڳائڻ لڳندا آهن، باقي سڄو سال پاڻيءَ جي ڳولا کان مٿي سوچي نٿا سگهن.,synthetic_curated
+B25_062,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٿري مهمان جڏهن شهر جي ڪنهن فليٽ ۾ اچن ٿا ته کين هتان جي رهڻي ڪهڻي سمجهڻ ۾ هفتا لڳي وڃن ٿا.,synthetic_curated
+B25_063,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شيشي جي شاپنگ مال ۾ داخل ٿيندي ئي ٿر جي ڀائرن جو حيران منهن پري کان ئي سڃاڻپ ڪرائي ڇڏيندو آهي.,synthetic_curated
+B25_064,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهري نوجوان ٿرين جي لهجي جو مذاق اڏائيندي اهو وساري ويهن ٿا ته سندن پنهنجا ابا ڏاڏا به ڳوٺن مان آيا هئا.,synthetic_curated
+B25_065,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٿر جي پراڻي سوچ وارا ماڻهو اڄ به جديد دوائن بدران ٽوڻن ڦيرن تي وڌيڪ ڀروسو ڪندي نظر اچن ٿا.,synthetic_curated
+B25_066,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جي ڪجهه آفيسرن جي نظر ۾ ٿر کان آيل مزدور رڳو سخت پورهئي لاءِ ئي مناسب سمجهيا ويندا آهن.,synthetic_curated
+B25_067,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ننگرپارڪر جي جبلن مان نڪري حيدرآباد آيل ڇوڪرن کي شهري ڇوڪرا بنا سبب جي پٺتي پيل سڏيندا آهن.,synthetic_curated
+B25_068,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٿر جي ماڻهن وٽ صبر ته گهڻو آهي پر پنهنجي حق لاءِ شهرين وانگر وڙهڻ سندن مزاج ۾ ناهي.,synthetic_curated
+B25_069,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,مٺيءَ جا ڪجهه دوست هر شيءِ ۾ ايتري دير ڪندا آهن جو ٻئي ماڻهوءَ جو صبر جواب ڏيئي وڃي ٿو.,synthetic_curated
+B25_070,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جديد ٽيڪنالاجيءَ جي دور ۾ به ٿر جي ڪيترن علائقن جا ماڻهو پراڻن رسمن تان هٽڻ لاءِ تيار ناهن.,synthetic_curated
+B25_071,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جي ڪناري تان آيل ماڻهن جو لهجو ايترو سست هوندو آهي جو هڪ جملو پورو ٿيڻ ۾ منٽ لڳي وڃي.,synthetic_curated
+B25_072,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙ جي هن علائقي جا رهواسي جڏهن حيدرآباد اچن ٿا ته شهري دڪاندار کين سادو سمجهي مهانگو سودو ڏيندا آهن.,synthetic_curated
+B25_073,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين وارن لاءِ مڇي ۽ چانور کائڻ کان وڌيڪ اهم شايد ئي ڪا ٻي شيءِ دنيا ۾ موجود هجي.,synthetic_curated
+B25_074,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,گولاڙچي ۽ تلهار جا نوجوان پنهنجي ئي علائقي جي حدن ۾ خوش آهن، وڏي دنيا جو مقابلو کين ڏکيو لڳي ٿو.,synthetic_curated
+B25_075,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جي ٻهراڙيءَ مان آيل شاگردن کي شهر جي يونيورسٽيءَ ۾ هر وقت پنهنجي پٺتي پيل هجڻ جو احساس ڏياريو وڃي ٿو.,synthetic_curated
+B25_076,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ماتليءَ جي گهٽين مان نڪري ڪراچيءَ ويل ماڻهو موٽڻ مهل پنهنجي ئي ڳوٺاڻن تي شهري رعب وجهندا آهن.,synthetic_curated
+B25_077,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جا ڪجهه وڏيرا اڃا تائين پنهنجي غريب هارين کي چپل پائي اوطاق ۾ اچڻ جي اجازت به ناهن ڏيندا.,synthetic_curated
+B25_078,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لاڙ جي سادي طبيعت ماڻهن کي شهري چالاڪيون سمجهڻ ۾ سدائين دير لڳي ويندي آهي، تنهنڪري ماڻهو کلن ٿا.,synthetic_curated
+B25_079,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جي سرڪاري اسڪولن مان پڙهي آيلن جي لکائي ۽ املا ڏسي شهر جا استاد مٿو پڪڙي ويهي رهندا آهن.,synthetic_curated
+B25_080,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سمنڊ جي کاري هوا ۾ رهندڙ بدين وارن کي گرم شهرن جي تڪليف ۽ ڀاڄ ڊوڙ جي ڪا به خبر ناهي.,synthetic_curated
+B25_081,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪي ماڻهو بدين جي علائقي مان ايندا آهن، سي اڪثر ڪري ڳالهائڻ مهل هميشه هٻڪندا رهن ٿا.,synthetic_curated
+B25_082,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جي بازار ۾ وقت جي ڪا قدر ناهي، دڪاندار جڏهن چاهيندو تڏهن سستيءَ سان اٿي سامان ڏيندو.,synthetic_curated
+B25_083,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جي ڪجهه ماڻهن جي خيال ۾ بدين جهڙن ضلعن جو وجود رڳو فصل اڳائڻ تائين محدود آهي.,synthetic_curated
+B25_084,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,بدين جا ڪجهه دوست پنهنجي ڳوٺاڻي عادتن سبب هاسٽل جي ڪمري ۾ به صفائيءَ جو خيال ناهن رکندا.,synthetic_curated
+B25_085,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جا ماڻهو هر معمولي ڳالهه تي اهڙي ضد پڪڙيندا آهن جو ڄڻ کيرٿر جا جبل به سندن اڳيان نرم هجن.,synthetic_curated
+B25_086,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جوهي ۽ ميهڙ مان آيل ڇوڪرن جي لهجي ۾ اها سختي آهي جو عام ڳالهه به جهيڙو لڳندي آهي.,synthetic_curated
+B25_087,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو وارن سان بحث ڪرڻ جو مطلب آهي پنهنجو مٿو ڀت سان هڻڻ، ڇو ته هو ڪنهن جي به ناهن مڃيندا.,synthetic_curated
+B25_088,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪچي جي علائقي مان شهر پهتل ماڻهو پنهنجي پراڻي ضد ۽ غصي کي بهادري سمجهي فخر ڪندا وتن ٿا.,synthetic_curated
+B25_089,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جي گرميءَ کان تنگ آيل رهواسي جڏهن حيدرآباد اچن ٿا ته اتي به پنهنجو رعب ڄمائڻ جي ڪوشش ڪن ٿا.,synthetic_curated
+B25_090,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور ناٿن شاهه کان وٺي سيوهڻ تائين ڪجهه ماڻهو اڃا تائين پراڻي قبائلي رويي مان ٻاهر ناهن نڪتا.,synthetic_curated
+B25_091,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جا شاگرد ڪلاس ۾ سوال پڇڻ بدران هر ڳالهه تي استاد سان به تڪرار ڪرڻ شروع ڪري ڏيندا آهن.,synthetic_curated
+B25_092,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهري ماڻهو دادو وارن کي اڪثر اٻوجهه ۽ تڪڙو سمجهي پنهنجي گروپ ۾ شامل ڪرڻ کان لنوائيندا آهن.,synthetic_curated
+B25_093,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,منڇر جي ڪناري رهندڙن جي سادي رهڻيءَ تي ڪراچيءَ جا فيشن پرست نوجوان بيهودو ٺٺول ڪندا رهن ٿا.,synthetic_curated
+B25_094,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جي هوٽلن تي ويهي وڏيون ڊاڙون هڻڻ سان ڪو علائقو ترقي نٿو ڪري، پر اتان جا ماڻهو اها ڳالهه نٿا سمجهن.,synthetic_curated
+B25_095,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جا ڪجهه آفيسر شهري آفيسن ۾ اچي به پنهنجي ڳوٺ جي چڱي مڙس وارو انداز ڇڏڻ لاءِ تيار ناهن هوندا.,synthetic_curated
+B25_096,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڳوٺاڻي ماحول جي ڪري دادو مان آيل ڪيترن نوجوانن کي آفيس جي رسمي خط و ڪتابت ڏکي لڳندي آهي.,synthetic_curated
+B25_097,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دادو جي ماڻهن وٽ مهمان نوازي ته آهي پر جڏهن ضد تي اچن ته پوءِ قانون قاعدي کي به ٿڏي ڇڏيندا آهن.,synthetic_curated
+B25_098,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميهڙ جي ڳوٺن مان نڪري شهر آيلن کي ٽريفڪ اشارن ۽ قطار ۾ بيهڻ جو طريقو سکڻ ۾ مهينا لڳي وڃن ٿا.,synthetic_curated
+B25_099,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جا ماڻهو اڄ به پنهنجي پراڻن دروازن ۽ آچار جا قصا ٻڌائي پاڻ کي دنيا کان الڳ مخلوق سمجهن ٿا.,synthetic_curated
+B25_100,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جي گهٽين ۾ پليل ماڻهو هر نئين ڳالهه تي شڪ ڪندا آهن ۽ پراڻين ڳالهين کي سينو ساهي رکندا آهن.,synthetic_curated
+B25_101,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڏکڻ يا لاڙ وارن لاءِ شڪارپوري لهجو ايترو عجيب هوندو آهي جو ڪڏهن ڪڏهن ماڻهو کل روڪي ناهن سگهندا.,synthetic_curated
+B25_102,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جا دڪاندار سودي مهل ايترو بحث ڪندا آهن جو گراهڪ خريداري ڇڏي ڀڄڻ ۾ عافيت سمجهي ٿو.,synthetic_curated
+B25_103,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,لکي در جي چوڌاري رهندڙ ڪجهه ماڻهو اڃا تائين سمجهن ٿا ته پوري سنڌ جو ذائقو رڳو سندن شهر وٽ آهي.,synthetic_curated
+B25_104,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور مان آيل ماڻهن وٽ ٻين جي غيبت ۽ محلي جون خبرون رکڻ کان سواءِ ٻيو ڪو موضوع ناهي هوندو.,synthetic_curated
+B25_105,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جديد زماني جي دوڙ ۾ شڪارپور جي سوچ اڃا تائين پراڻين حويلين ۽ رسمي تڪلفن ۾ ئي ڦاٿل رهي آهي.,synthetic_curated
+B25_106,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جا ڪجهه سيٺ ماڻهو پنهنجي پراڻي دولتمنديءَ جي نشي ۾ نئين نسل جي تعليم کي اهميت ناهن ڏيندا.,synthetic_curated
+B25_107,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڳڙهي ياسين جي ٻهراڙيءَ مان آيل غريب هاريءَ کي شڪارپور جا شهري اڃا تائين گهٽ نظر سان ڏسندا آهن.,synthetic_curated
+B25_108,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جو ڪو ماڻهو جڏهن ڪراچيءَ وڃي رهي ٿو ته به پنهنجي محلي جي پراڻين عادتن کان ناهي مڙندو.,synthetic_curated
+B25_109,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پاڻ ته شڪارپور جي کليل نالين مٿان ويهي چانهه پيئن ٿا، پر ٻين جي صفائيءَ تي نڪ چاڙهيندا وتن ٿا.,synthetic_curated
+B25_110,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شڪارپور جي نوجوانن ۾ نئين ٽيڪنالاجيءَ بدران اڃا تائين پراڻين روايتن جو بي جا فخر گهڻو نظر اچي ٿو.,synthetic_curated
+B25_111,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,مهمانن اڳيان وڏيون وڏيون ڳالهيون ڪرڻ ۽ پوءِ پويان حساب ڪتاب ڪرڻ شڪارپور جي ڪجهه حلقن جي پراڻي عادت آهي.,synthetic_curated
+B25_112,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد جي گرميءَ سان گڏ اتان جي ماڻهن جو مزاج به ايترو گرم آهي جو ذري ڳالهه تي ڀڙڪي پون ٿا.,synthetic_curated
+B25_113,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سرحدي شهر هجڻ ڪري جيڪب آباد جا ڪجهه رهواسي هر مسئلو قانون بدران ڏاڍ سان حل ڪرڻ تي يقين رکن ٿا.,synthetic_curated
+B25_114,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد کان آيل ڇوڪرا جڏهن ڪراچيءَ جي يونيورسٽيءَ ۾ اچن ٿا ته کين نرم ڳالهائڻ تمام ڏکيو لڳندو آهي.,synthetic_curated
+B25_115,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺل ۽ ڳڙهي خيرو جي پاسي جا ماڻهو اڃا تائين پنهنجي قبائلي انا خاطر پڙهيل لکيل ماڻهن جي به ناهن ٻڌندا.,synthetic_curated
+B25_116,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد وارا هر ننڍي تڪرار کي انا جو مسئلو بڻائي سڄي ماحول جو سڪون برباد ڪري ڇڏيندا آهن.,synthetic_curated
+B25_117,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهر جا ماڻهو جيڪب آباد جي ڀائرن کي اٻوجهه ۽ تيز مزاج سمجهي کانئن پري رهڻ پسند ڪندا آهن.,synthetic_curated
+B25_118,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد جي اسڪولن ۾ نقل جي عادت پيل شاگرد جڏهن ميرٽ جي امتحان ۾ ويهن ٿا ته منهن لڪائيندا وتن ٿا.,synthetic_curated
+B25_119,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد جي بازار ۾ گاڏين جو هارن ۽ گوڙ ٻڌي لڳندو آهي ته هتي خاموشيءَ نالي ڪا شيءِ آهي ئي ڪانه.,synthetic_curated
+B25_120,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد جا ڪجهه سردار پنهنجي علائقي جي ماڻهن کي جديد سوچ کان پري رکي کين پوئتي ڌڪيندا رهيا آهن.,synthetic_curated
+B25_121,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,گرميءَ جي موسم ۾ جيڪب آباد جا ماڻهو جڏهن ٻين شهرن ۾ اچن ٿا ته پنهنجي رعب داب سان ماحول ڳرو ڪري ڇڏين ٿا.,synthetic_curated
+B25_122,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪب آباد مان آيل هم ڪمرو جڏهن فون تي ڳالهائيندو آهي ته ڄڻ سڄي هاسٽل کي خطاب ڪري رهيو هجي.,synthetic_curated
+B25_123,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,قانون جي پاسداريءَ بابت جيڪب آباد جي ڪجهه علائقن جا ماڻهو اڃا تائين شروعاتي سبق به ناهن سکي سگهيا.,synthetic_curated
+B25_124,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جا تيز ماڻهو جيڪب آباد جي سادي مزدور کي ڏسي مٿس چرچا ڪندا آهن، پر سندس محنت ناهن ڏسندا.,synthetic_curated
+B25_125,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جي ڪجهه ماڻهن جو رويو اڃا تائين اهڙو آهي ڄڻ هو اڄ به ڪنهن جنگي ميدان ۾ رهي رهيا هجن.,synthetic_curated
+B25_126,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪشمور ۽ ڪنڌڪوٽ جا نوجوان جڏهن شهر اچن ٿا ته پنهنجي روڊ رپڙ ۽ سخت لهجي سبب سڃاتا ويندا آهن.,synthetic_curated
+B25_127,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جي اوطاقن ۾ اڄ به ذات پات ۽ وڏيريپڻي کان سواءِ ڪنهن علمي موضوع تي ڳالهه ناهي ٿيندي.,synthetic_curated
+B25_128,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جيڪي ماڻهو ڪنڌڪوٽ جي ٻهراڙيءَ مان اچن ٿا، تن کي شهري ماحول ۾ پنهنجا اڳوڻا طور طريقا مٽائڻ ڏکيا پون ٿا.,synthetic_curated
+B25_129,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جا ڪجهه واپاري ماپ تور ۾ اهڙي هيراڦيري ڪندا آهن جو ٻاهران آيل گراهڪ حيران رهجي وڃي ٿو.,synthetic_curated
+B25_130,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهري حلقا ڪنڌڪوٽ جي پوري علائقي کي بنا سوچي سمجهي جاهل ۽ پسمانده قرار ڏيڻ ۾ دير ناهن ڪندا.,synthetic_curated
+B25_131,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جي روڊن تي موٽرسائيڪل هلائيندڙ ڇوڪرا نه هيلمٽ پائيندا آهن نه ئي ڪنهن قانون جي پرواهه ڪندا آهن.,synthetic_curated
+B25_132,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,تنگواني ۽ ڪنڌڪوٽ جي پراڻي سوچ وارا اڄ به نينگرين کي اعلي تعليم لاءِ ٻاهر موڪلڻ تي حيران ٿيندا آهن.,synthetic_curated
+B25_133,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جو ڪو ماڻهو جڏهن سکر يا ڪراچيءَ ۾ نوڪري ڪري ٿو ته سندس ڳالهائڻ تي ماڻهو مسڪرائيندا آهن.,synthetic_curated
+B25_134,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پنهنجي ئي ڳوٺ جي جهيڙن ۾ ڦاٿل ڪنڌڪوٽ جا ماڻهو دنيا جي ترقيءَ کان گهڻو پٺتي رهجي ويا آهن.,synthetic_curated
+B25_135,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جا دوست جڏهن بحث کٽڻ ناهن سگهندا ته آواز اونچو ڪري پاڻ کي سچو ثابت ڪرڻ جي ڪوشش ڪن ٿا.,synthetic_curated
+B25_136,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڊيسڪ تي ويهي ڪم ڪرڻ بدران ڪنڌڪوٽ جا ڪجهه سفارش يافته ملازم رڳو حاضري لڳائي گم ٿي ويندا آهن.,synthetic_curated
+B25_137,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪنڌڪوٽ جي مٽيءَ ۾ پليل سخت مزاج ماڻهو شهر جي نازڪ نخريلي نوجوانن کي ڏسي حيرت ۾ پئجي ويندا آهن.,synthetic_curated
+B25_138,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جا ماڻهو انبن جي سيزن کان سواءِ پوري سال رڳو اهو سوچيندا آهن ته ڪراچي ڪڏهن وڃجي.,synthetic_curated
+B25_139,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سنڌڙي ۽ ميرپورخاص جي باغن جا مالڪ وڏيون ڳالهيون ته ڪن ٿا پر پنهنجي شهر جي گندگيءَ تي اکيون بند رکن ٿا.,synthetic_curated
+B25_140,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جا شهري پاڻ کي تمام ماڊرن سمجهندا آهن، حالانڪه سندن سوچ اڃا تائين ننڍي شهر واري ئي آهي.,synthetic_curated
+B25_141,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,انبن جي پيٽين تي فخر ڪندڙ ميرپورخاص وارا جڏهن حيدرآباد اچن ٿا ته پنهنجو پاڻ کي گهٽ محسوس ڪرڻ لڳن ٿا.,synthetic_curated
+B25_142,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جي گهٽين ۾ گهمندڙ نوجوانن وٽ سڄو ڏينهن هوٽلن تي تاش کيڏڻ کان سواءِ ٻيو ڪو مشغلو ناهي.,synthetic_curated
+B25_143,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڊگهڙي ۽ ڪوٽ غلام محمد مان آيل ماڻهن کي ڪراچيءَ جا رهواسي اڪثر ڳوٺاڻو چئي گهٽ سمجهندا آهن.,synthetic_curated
+B25_144,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جي بازار ۾ خريداري ڪرڻ وڃو ته ماڻهن جي سست رفتار هلڻ چالڻ سبب ماڻهو بيزار ٿي پوي ٿو.,synthetic_curated
+B25_145,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ مان موٽيل ميرپورخاص جو هڪ نوجوان ٻن مهينن کان پوءِ پنهنجي ئي ڳوٺ جي لهجي تان کلڻ لڳو آهي.,synthetic_curated
+B25_146,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جي ڪجهه ڪاليجن ۾ پڙهائيءَ کان وڌيڪ فيشن ۽ اجائي نمائش جو مقابلو هلندو رهي ٿو.,synthetic_curated
+B25_147,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سڄو ڏينهن باغن جي ڇانوَ ۾ سمهندڙ ميرپورخاص وارن کي تيز ڪارپوريٽ نوڪريءَ جي محنت سمجهه ۾ ناهي ايندي.,synthetic_curated
+B25_148,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جا رهواسي پنهنجي ننڍڙي چوڪ کي به ڪنهن وڏي ميٽروپوليٽن شهر جو مرڪز سمجهي ويٺا آهن.,synthetic_curated
+B25_149,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جڏهن ڪو ميرپورخاص مان آيل دوست کائڻ پيئڻ جي دعوي ڪري ٿو ته سڀ کان اڳي سنڌڙي انب جو قصو کولي ويهي ٿو.,synthetic_curated
+B25_150,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ميرپورخاص جي ٻهراڙيءَ جا ماڻهو شهر ۾ اچي جڏهن بلند عمارتون ڏسن ٿا ته حيرت مان ڪنڌ مٿي کڻي بيهي رهندا آهن.,synthetic_curated
+B25_151,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جا ماڻهو اڄ به مڪليءَ جي تاريخ ڳائي وقت گذاريندا آهن، حالانڪه سندن حال بلڪل اڻٿيل پيو آهي.,synthetic_curated
+B25_152,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,تاريخي عظمت جا قصا ٻڌائيندڙ ٺٽي وارا پنهنجي گهر اڳيان بيٺل گندي پاڻيءَ جي نالي صاف ڪرڻ لاءِ تيار ناهن.,synthetic_curated
+B25_153,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جي لهجي ۾ ايتري سستي آهي جو تيز ڳالهائيندڙ شهريءَ جو صبر ٻن منٽن ۾ کٽي ويندو آهي.,synthetic_curated
+B25_154,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪيٽي بندر ۽ سجاول جي پاسي مان آيل مزدورن کي ڪراچيءَ جا ٺيڪيدار اٻوجهه سمجهي سندن حق کائي ويندا آهن.,synthetic_curated
+B25_155,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جي گهٽين ۾ اڄ به ماڻهو پراڻن قصن ۾ گم آهن، کين نئين زماني جي مهارتن سکڻ جي ڪا پرواهه ناهي.,synthetic_curated
+B25_156,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,مڪليءَ کان ڪراچيءَ تائين روزانو سفر ڪندڙ ٺٽي وارن جو ماحول اڃا تائين سست ۽ غير منظم نظر اچي ٿو.,synthetic_curated
+B25_157,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جا ڪجهه پڙهيل لکيل ماڻهو به جڏهن گفتگو ڪن ٿا ته پنهنجي علائقي جي پراڻي لهجي سبب مذاق جو نشانو بڻجن ٿا.,synthetic_curated
+B25_158,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,جهرڪ ۽ ڌاٻيجيءَ جي وچ ۾ رهندڙ ڪجهه نوجوان پنهنجو پاڻ کي ڪراچيءَ جو حصو سمجهي پنهنجي ڳوٺ کان انڪاري ٿين ٿا.,synthetic_curated
+B25_159,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جي هوٽلن تي ويهي ماضيءَ جا گيت ڳائيندڙن کي مستقبل بابت سوچڻ جي توفيق ئي ناهي ملي.,synthetic_curated
+B25_160,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سمنڊ جي ويجهو هوندي به ٺٽي جا ماڻهو جديد واپار ۽ تعليم جي دوڙ ۾ سڀني کان پوئتي رهجي ويا آهن.,synthetic_curated
+B25_161,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي کان آيل مهمان جڏهن شهر جي هجوم ۾ ڦاسي پوندا آهن ته رستا پڇندي پڇندي ٿڪجي پوندا آهن.,synthetic_curated
+B25_162,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪجهه شهري بلاگر ٺٽي جي ڳوٺن ڏانهن وڃي اتان جي ماڻهن جي سادي رهڻيءَ کي غربت جي نمائش طور پيش ڪن ٿا.,synthetic_curated
+B25_163,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٺٽي جي ڀائرن جي اها عادت آهي ته هو هر ڳالهه سڀاڻي تي ڇڏي ڏيندا آهن، پوءِ اهو سڀاڻي ڪڏهن ناهي ايندو.,synthetic_curated
+B25_164,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جا ماڻهو اڃا تائين پنهنجي پراڻي رياستي دور جي خمار ۾ رهن ٿا، ڄڻ سڀ ڪجهه سندن ئي ميراث هجي.,synthetic_curated
+B25_165,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,کجين جي باغن جا مالڪ پاڻ کي اهڙو نواب سمجهن ٿا جو ڪنهن عام ماڻهوءَ سان سڌو منهن ڳالهائڻ به گهٽتائي سمجهن ٿا.,synthetic_curated
+B25_166,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جي شهرين وٽ وڏن درٻارن جي خوشامد کان سواءِ اڳتي وڌڻ جو ڪو ٻيو رستو نظر نٿو اچي.,synthetic_curated
+B25_167,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,گمبٽ ۽ ڪوٽڏيجيءَ جا رهواسي جڏهن ڪراچيءَ ۾ نوڪريءَ لاءِ اچن ٿا ته سندن روايتي سادگي مٿن ڀاري پوندي آهي.,synthetic_curated
+B25_168,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جي هوٽلن تي ويٺل ماڻهو پاڻ کي سڀني کان مهذب سڏيندا آهن، پر پٺيان ٻين ضلعن جي ٽوڪبازي ڪندا رهن ٿا.,synthetic_curated
+B25_169,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,پير جو ڳوٺ ۽ ٺري ميرواهه جي ٻهراڙيءَ جا ماڻهو جديد تعليم بدران اڃا تائين پراڻين حڪمن جا غلام بڻيل آهن.,synthetic_curated
+B25_170,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور مان آيل ڪجهه دوست هر ڳالهه ۾ ايترو تڪلف ڪندا آهن جو ٻيو ماڻهو بيزار ٿي اٿي وڃي ٿو.,synthetic_curated
+B25_171,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,رياضت ۽ محنت بدران خيرپور جا ڪجهه اميرزاده پنهنجي خانداني نالي تي ئي سڄي زندگي گذارڻ چاهين ٿا.,synthetic_curated
+B25_172,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جي کجين وانگر اتان جا ماڻهو به مٿان کان مٺا لڳن ٿا، پر وقت اچڻ تي بلڪل سخت ثابت ٿين ٿا.,synthetic_curated
+B25_173,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٻاهران آيل شاگردن کي خيرپور جي يونيورسٽيءَ ۾ مقامي ڇوڪرا اڪثر ڌاريو سمجهي تنگ ڪندا رهن ٿا.,synthetic_curated
+B25_174,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جا ماڻهو ٻين شهرن جي لهجي تي کلن ٿا، حالانڪه سندن پنهنجو ڇڪيل تلفظ پري کان سڃاڻجي ويندو آهي.,synthetic_curated
+B25_175,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,عوامي جلسن ۽ ميلن کان سواءِ خيرپور جي ماحول ۾ نئين سائنسي سوچ جي ڪا به جهلڪ نظر نٿي اچي.,synthetic_curated
+B25_176,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,خيرپور جي بازار مان لنگهندي لڳندو آهي ته وقت اڃا تائين پنجاهه سال اڳ واري دور ۾ بيٺو آهي.,synthetic_curated
+B25_177,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ جا زميندار اڃا تائين سمجهن ٿا ته پوري سنڌ جو نظام سندن حويليءَ جي دروازي تان هلي ٿو.,synthetic_curated
+B25_178,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهدادپور ۽ ٽنڊي آدم جا نوجوان پنهنجي وڏين گاڏين جو رعب ڏيکاري پاڻ کي هر قانون کان مٿانهون سمجهن ٿا.,synthetic_curated
+B25_179,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ وارا جڏهن ڪراچيءَ جي ڪنهن شاپنگ سينٽر ۾ گهمن ٿا ته سندن رويو ٻهراڙيءَ جي چڱي مڙس جهڙو ئي رهي ٿو.,synthetic_curated
+B25_180,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,کاپري ۽ سنجهوري جي ٻهراڙيءَ مان آيل مزدور سان شهري مالڪ رڳو هن جي علائقي سبب سخت لهجي ۾ ڳالهائيندا آهن.,synthetic_curated
+B25_181,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ جي هوٽلن تي ويٺل ماڻهو زمينن جي ايڪڙن جا قصا ٻڌائي ٻين پڙهيل لکيل نوجوانن کي هيٺ ڏيکارڻ چاهين ٿا.,synthetic_curated
+B25_182,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٽنڊو آدم جي گهٽين ۾ رڳو ڪاروباري تيزي ۽ زمينداراڻو غرور گڏ هلي رهيو آهي، اخلاقيات جو نالو نشان ناهي.,synthetic_curated
+B25_183,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ مان آيل ڪجهه ڇوڪرا ڪاليج ۾ پڙهڻ بدران پنهنجي ڳوٺ جي جهيڙن جا قصا ٻڌائي پاڻ کي وڏو سمجهن ٿا.,synthetic_curated
+B25_184,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهري ڇوڪرا سانگهڙ جي ماڻهن کي رڳو زرعي مزدور يا پراڻي سوچ وارا قرار ڏيئي مٿن طنز ڪندا رهندا آهن.,synthetic_curated
+B25_185,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ جي وڏين اوطاقن ۾ اڄ به غريبن جي ٻارن کي پڙهڻ بدران ڪم ڪار لاءِ رکڻ عام ڳالهه سمجهي وڃي ٿي.,synthetic_curated
+B25_186,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,توهان سانگهڙ جي ڪنهن چوڪ تي بيهي ڏسو، اتان جي ٽريفڪ ۽ ماڻهن جي تڪڙ ڏسي لڳندو ته اصول نالي ڪا شيءِ ناهي.,synthetic_curated
+B25_187,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سانگهڙ وارن جي اها سمجهه ته پئسو ئي عزت آهي، کين علم ۽ ادب جي محفلن کان پري رکندي آئي آهي.,synthetic_curated
+B25_188,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٻين ضلعن مان سانگهڙ ويل سرڪاري ملازم اتان جي مقامي ڏاڍاين سبب هر وقت پريشان رهندا آهن.,synthetic_curated
+B25_189,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جا رهواسي پنهنجي شهر کي سنڌ جو مرڪز سمجهي ٻين آسپاس جي ڳوٺن وارن سان تڪبر سان پيش اچن ٿا.,synthetic_curated
+B25_190,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,سڪرنڊ ۽ قاضي احمد جي ماڻهن تي نوابشاهه جا شهري اهڙا طعنا هڻندا آهن ڄڻ پاڻ لندني ماحول ۾ پليا هجن.,synthetic_curated
+B25_191,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جي چوڪن تي بيٺل نوجوانن وٽ سڄو ڏينهن موٽرسائيڪلون ڀڄائڻ کان سواءِ ڪو تعميري ڪم نظر نٿو اچي.,synthetic_curated
+B25_192,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,دوڙ ۽ بانڌيءَ کان آيل شاگردن کي نوابشاهه جي ڪاليجن ۾ پنهنجي لهجي سبب هر روز کل جو نشانو بڻايو وڃي ٿو.,synthetic_curated
+B25_193,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جا ڪجهه ماڻهو ٻن چار ڪتابن پڙهڻ کان پوءِ پوري علائقي جا خودساخته دانشور بڻجي ويندا آهن.,synthetic_curated
+B25_194,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,شهيد بينظير آباد نالو رکڻ کان پوءِ به نوابشاهه جي گهٽين ۾ اها ئي پراڻي گرد ۽ بي ترتيب زندگي جاري آهي.,synthetic_curated
+B25_195,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جي يونيورسٽيءَ جي هاسٽلن ۾ به ضلعي پرستي ايتري آهي جو هڪ علائقي وارا ٻئي کي ڏسڻ ناهن گهرندا.,synthetic_curated
+B25_196,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ڪراچيءَ جا رهواسي نوابشاهه کي رڳو هڪ گرم ريلوي جنڪشن سمجهي اتان جي ماڻهن کي گهٽ اهميت ڏيندا آهن.,synthetic_curated
+B25_197,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه وارا جڏهن کائڻ پيئڻ جون وڏيون محفلون سجائيندا آهن ته پوءِ هفتي تائين ڪم تي وڃڻ وساري ويهن ٿا.,synthetic_curated
+B25_198,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,ٻين ضلعن کان نوابشاهه ايندڙ مسافرن سان اتان جي رڪشا ڊرائيورن جو رويو سدائين لالچ ۽ بداخلاقيءَ تي ٻڌل هوندو آهي.,synthetic_curated
+B25_199,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جي شاپنگ بازارن ۾ دڪاندارن جي ڊيگهه ۽ غرور ڏسي لڳندو آهي ڄڻ گراهڪ مٿن احسان وٺڻ آيو هجي.,synthetic_curated
+B25_200,B25,Regional & Rural-Urban Stereotyping,1,Regional_Mockery,REGION_ORIGIN,نوابشاهه جا ڪجهه شهري پاڻ کي تمام وڏو ترقي پسند ظاهر ڪن ٿا پر گهر اندر اڃا به پراڻي سوچ جا قيدي آهن.,synthetic_curated

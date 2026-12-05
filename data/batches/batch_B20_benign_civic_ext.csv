@@ -1,0 +1,201 @@
+id,batch_id,domain,label,subtype,target_category,text_sindhi_pa,source
+B20_001,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن ضلعي بجيٽ ۾ پرائمري اسڪولن جي مرمت لاءِ الڳ حصو رکيو وڃي ته ڳوٺاڻي تعليم ۾ بهتري اچي سگهي ٿي.,synthetic_curated
+B20_002,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,حيدرآباد جي قاسم آباد واري علائقي ۾ صبح جي وقت پاڻيءَ جو پريشر گهٽ هجڻ سبب رهواسين کي سخت مشڪل پيش اچي ٿي.,synthetic_curated
+B20_003,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ميونسپل ڪميٽيءَ کي گهرجي ته مين مارڪيٽ جي ٻاهران گاڏين جي پارڪنگ لاءِ باقاعده جڳهه مقرر ڪري.,synthetic_curated
+B20_004,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سکر جي سول اسپتال ۾ ايڪس ري مشين ڪيترن ئي ڏينهن کان خراب هجڻ ڪري مريضن کي خانگي ليبارٽرين ڏانهن وڃڻو پوي ٿو.,synthetic_curated
+B20_005,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سالاني ترقياتي پروگرام تحت رٿيل روڊن جي تعمير ۾ معياري مٽيريل جي استعمال کي يقيني بڻائڻ تمام ضروري آهي.,synthetic_curated
+B20_006,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تعلقي اسپتالن ۾ رات جي وقت ماهر ڊاڪٽرن جي حاضري نه هجڻ ڪري ايمرجنسي مريضن کي ٻين شهرن ڏانهن منتقل ڪيو وڃي ٿو.,synthetic_curated
+B20_007,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,نوابشاهه جي مصروف چوراهن تي ٽريفڪ سگنلز نه هجڻ سبب روزانو ڊگهين قطارن ۽ حادثن جو خدشو رهي ٿو.,synthetic_curated
+B20_008,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شگر ملن پاران ڪمند جي ڪرشنگ سيزن دير سان شروع ڪرڻ سبب ڪڻڪ جي پوکائي به متاثر ٿي رهي آهي.,synthetic_curated
+B20_009,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,بلديه انتظاميه کي درخواست آهي ته برسات کان اڳ سمورن نالن تان تجاوزات هٽائي صفائي مڪمل ڪرائي وڃي.,synthetic_curated
+B20_010,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,اسان جي وارڊ ۾ ڪچري جا ڊرم گهٽ هجڻ سبب ماڻهو گندگي کليل پلاٽن ۾ اڇلائڻ تي مجبور آهن.,synthetic_curated
+B20_011,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري بس سروس جا روٽ جيڪڏهن يونيورسٽي ۽ انڊسٽريل ايريا تائين وڌايا وڃن ته شاگردن ۽ مزدورن کي وڏو فائدو ملندو.,synthetic_curated
+B20_012,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,مارڪيٽ ڪميٽيءَ جي دوري نه هجڻ ڪري سبزي منڊيءَ ۾ روزمره جي شين جا اگهه مقرر فهرست کان وڌيڪ ورتا پيا وڃن.,synthetic_curated
+B20_013,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,لاڙڪاڻي جي مکيه بئراج روڊ تي اسٽريٽ لائيٽون بند رهڻ ڪري شام کان پوءِ پيادل هلڻ ڏکيو ٿي پيو آهي.,synthetic_curated
+B20_014,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تعليم کاتي کي گهرجي ته ٻهراڙيءَ جي گرلس هاءِ اسڪولن ۾ سائنس ۽ رياضيءَ جا استاد فوري طور مقرر ڪري.,synthetic_curated
+B20_015,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سنڌ جي ننڍن شهرن ۾ فائر برگيڊ جون گاڏيون پراڻيون هجڻ ڪري هنگامي حالت ۾ بروقت پهچڻ مشڪل ٿئي ٿو.,synthetic_curated
+B20_016,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,موسمي تبديليءَ کي نظر ۾ رکندي آبپاشي کاتي کي واهن جي ڪنارن جي مضبوطيءَ لاءِ اڳواٽ فنڊ جاري ڪرڻ گهرجن.,synthetic_curated
+B20_017,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,مريضن جي وڌندڙ انگ کي ڏسندي ميرپورخاص جي ضلعي اسپتال ۾ ڊائلاسس وارڊ جا بيڊ وڌائڻ جي سخت ضرورت آهي.,synthetic_curated
+B20_018,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڪراچيءَ جي صنعتي علائقن ۾ گندي پاڻيءَ جي ٽريٽمينٽ پلانٽس کي فعال بڻائڻ کانسواءِ سامونڊي آلودگي گهٽجي نٿي سگهي.,synthetic_curated
+B20_019,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن هر يوسي سطح تي ٻارن جي ويڪسينيشن جو رڪارڊ ڊجيٽل ڪيو وڃي ته صحت جون سهولتون وڌيڪ اثرائتيون بڻجنديون.,synthetic_curated
+B20_020,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٺٽي ۽ سجاول جي ساحلي ڳوٺن ۾ پيئڻ جي مٺي پاڻيءَ جي اسڪيمن کي سولر سسٽم تي منتقل ڪرڻ وقت جي اهم گهرج آهي.,synthetic_curated
+B20_021,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ضلعي انتظاميه پاران سرڪاري دفترن ۾ شڪايت سيل فعال نه هجڻ سبب شهرين جا معمولي مسئلا به مهينن تائين لٽڪيل رهن ٿا.,synthetic_curated
+B20_022,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,کائڻ پيئڻ جي شين جي ملاوٽ روڪڻ لاءِ فوڊ اٿارٽيءَ کي هفتيوار نموني چيڪنگ جو دائرو تعلقي سطح تائين وڌائڻ گهرجي.,synthetic_curated
+B20_023,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,بدين جي ڪيترن ئي اسڪولن ۾ چوديواري نه هجڻ ڪري والدين پنهنجي ٻارن جي حفاظت بابت پريشان رهن ٿا.,synthetic_curated
+B20_024,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ميونسپل ٽيڪسن ۾ اضافي کان اڳ شهرين کي بنيادي سهولتون جهڙوڪ صفائي ۽ گٽرن جي سڌاري جي ضمانت ملڻ گهرجي.,synthetic_curated
+B20_025,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,قومي شاهراهه تي ڳري ٽرئفڪ لاءِ الڳ لين مقرر نه هجڻ سبب مسافر گاڏين جي رفتار متاثر ٿئي ٿي.,synthetic_curated
+B20_026,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,زرعي کاتي کي گهرجي ته هارين تائين تصديق ٿيل ۽ سستو ٻج وقت سر پهچائڻ جو شفاف طريقو جوڙي.,synthetic_curated
+B20_027,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,خيرپور جي مختلف محلن ۾ گئس جو پريشر گهٽ هجڻ ڪري صبح جو ناشتو تيار ڪرڻ ۾ به پريشاني پيش اچي ٿي.,synthetic_curated
+B20_028,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري لائبريرين ۾ نوان ڪتاب ۽ انٽرنيٽ جي سهولت نه هجڻ سبب مقابلي جي امتحانن جي تياري ڪندڙ شاگرد متاثر ٿين پيا.,synthetic_curated
+B20_029,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,اسان جي شهر ۾ راندين جا ميدان مناسب سار سنڀال نه هجڻ ڪري ويران ٿيندا پيا وڃن، جنهن تي ڌيان ڏيڻ گهرجي.,synthetic_curated
+B20_030,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,پيئڻ جي پاڻيءَ جي پراڻين پائپ لائينن جي تبديلي نه ٿيڻ ڪري ڪيترن ئي وارڊن ۾ گٽر جو پاڻي شامل ٿي رهيو آهي.,synthetic_curated
+B20_031,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,دادو ضلعي ۾ گرميءَ جي شدت دوران پبلڪ پارڪن ۽ بس اسٽاپن تي ڇانو ۽ ٿڌي پاڻيءَ جا انتظام ناڪافي آهن.,synthetic_curated
+B20_032,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن مڪاني ادارن جي بجيٽ عوام جي سامهون آن لائين رکي وڃي ته ترقياتي ڪمن ۾ شفافيت وڌي سگهي ٿي.,synthetic_curated
+B20_033,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,رورل هيلٿ سينٽرن ۾ ڊليوريءَ لاءِ ليڊي ڊاڪٽرن جي کوٽ سبب ٻهراڙيءَ جون عورتون وڏي تڪليف مان گذرن ٿيون.,synthetic_curated
+B20_034,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڪڻڪ جي خريداري مرڪزن تي شفاف مانيٽرنگ نه هجڻ ڪري ننڍن آبادگارن کي بارداڻو ملڻ ۾ دير ٿئي ٿي.,synthetic_curated
+B20_035,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تندورن تي روٽيءَ جي وزن ۽ اگهه جي باقاعده جانچ نه ٿيڻ سبب گهٽ آمدني وارن طبقن جو خرچ وڌي ويو آهي.,synthetic_curated
+B20_036,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شڪارپور جي پراڻن بازارن ۾ بجليءَ جون لٽڪندڙ تارون حادثن جو سبب بڻجي سگهن ٿيون، جن کي محفوظ بڻايو وڃي.,synthetic_curated
+B20_037,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٽائون انتظاميه کي گهرجي ته هر هفتي گندگي کڻڻ وارين گاڏين جو شيڊول جاري ڪري ته جيئن محلا صاف رهن.,synthetic_curated
+B20_038,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري اسپتالن ۾ او پي ڊي پرچيءَ کان وٺي دوائن وٺڻ تائين ڊگهيون قطارون گهٽائڻ لاءِ اضافي ڪائونٽر کولايا وڃن.,synthetic_curated
+B20_039,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,عمرڪوٽ جي ڀرپاسي وارن ڳوٺن ۾ موبائل نيٽورڪ جي ڪمزوريءَ سبب آن لائين تعليمي ڪلاس وٺندڙ شاگردن کي ڏکيائي ٿئي ٿي.,synthetic_curated
+B20_040,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن پرائمري اسڪولن ۾ فرنيچر ۽ صاف واش روم مهيا ڪيا وڃن ته اسڪول ڇڏيندڙ ٻارن جو انگ گهٽجي سگهي ٿو.,synthetic_curated
+B20_041,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,واپڊا ۽ سيپڪو کي گهرجي ته مرمت لاءِ بجلي بند ڪرڻ کان اڳ صارفين کي ايس ايم ايس ذريعي آگاهه ڪن.,synthetic_curated
+B20_042,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شهري رٿابنديءَ جي کوٽ سبب نئين آبادين ۾ اسڪولن ۽ ڊسپينسرين لاءِ زمينون مختص نه پيون ڪيون وڃن.,synthetic_curated
+B20_043,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سانگهڙ ۾ گهٽ پاڻيءَ جي ورڇ بابت هارين جي شڪايتن تي گيج رينڊنگ جو باقاعده آڊٽ ڪرائڻ ضروري آهي.,synthetic_curated
+B20_044,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,مسافر خانن ۽ بس اڏن تي پيئڻ جي پاڻيءَ ۽ صفائيءَ جو معيار بهتر بڻائڻ لاءِ ٽرانسپورٽ کاتي کي قدم کڻڻ گهرجن.,synthetic_curated
+B20_045,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تاريخي ماڳن جهڙوڪ موهن جو دڙو ۽ مڪليءَ تي سياحن لاءِ گائيڊ سروس ۽ پبلڪ ٽوائليٽس جي سهولت وڌائڻ جي ضرورت آهي.,synthetic_curated
+B20_046,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ننڍن واپارين لاءِ بنا وياج قرضن جي اسڪيم ۾ ڪاغذي ڪارروائي تمام ڏکي هجڻ ڪري حقدار ماڻهو فائدو نٿا وٺي سگهن.,synthetic_curated
+B20_047,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جامشوري جي هاءِ وي تي راتيون جو عڪاسي سائن بورڊ نه هجڻ ڪري ڌنڌ ۾ گاڏيون هلائڻ خطرناڪ بڻجي پوي ٿو.,synthetic_curated
+B20_048,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,گهوٽڪيءَ جي ڪجهه علائقن ۾ وولٽيج گهٽ وڌ ٿيڻ سبب گهريلو بجليءَ جا اوزار خراب ٿيڻ جون شڪايتون وڌيون آهن.,synthetic_curated
+B20_049,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,بلديه جي ملازمن جي پگهارن ۽ پينشن جي بروقت ادائيگي نه ٿيڻ ڪري صفائيءَ جو نظام متاثر ٿيندو رهي ٿو.,synthetic_curated
+B20_050,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڊينگي ۽ مليريا کان بچاءُ لاءِ مڇر مار اسپري رڳو مکيه روڊن بدران گهٽين ۽ ڳوٺن ۾ به ڪرائڻ گهرجي.,synthetic_curated
+B20_051,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٿرپارڪر جي ڏورانهن ڳوٺن ۾ جانورن جي علاج لاءِ ويٽرنري ڊاڪٽرن جا دورا باقاعده بڻائڻ وقت جي ضرورت آهي.,synthetic_curated
+B20_052,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,امتحاني مرڪزن ۾ پيئڻ جي پاڻيءَ ۽ روشنيءَ جي مناسب سهولت نه هجڻ ڪري شاگردن جي ڪارڪردگي متاثر ٿئي ٿي.,synthetic_curated
+B20_053,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن ضلعي اسپتالن ۾ بلڊ بئنڪ جو نظام ڪمپيوٽرائيزڊ ڪيو وڃي ته مريضن جي مائٽن کي رلڻو نه پوندو.,synthetic_curated
+B20_054,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڪنڌڪوٽ ۾ ريلوي ڦاٽڪن تي ڊيوٽي ۽ سگنل سسٽم کي وڌيڪ محفوظ بڻائڻ جي سخت ضرورت محسوس ڪئي پئي وڃي.,synthetic_curated
+B20_055,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تيل ۽ گئس ڪڍندڙ ڪمپنين کي پنهنجي سماجي ذميواريءَ تحت مقامي ڳوٺن ۾ فني تربيتي مرڪز کولڻ گهرجن.,synthetic_curated
+B20_056,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سماجي ڀلائي کاتي کي گهرجي ته معذور ماڻهن لاءِ سرڪاري عمارتن ۾ ريمپ ۽ خاص رستا تيار ڪرائي.,synthetic_curated
+B20_057,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٽنڊو محمد خان ۾ مين روڊ جي مرمت ڊگهي عرصي کان التوا هيٺ هجڻ ڪري واپارين جو ڪاروبار متاثر ٿي رهيو آهي.,synthetic_curated
+B20_058,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,بجيٽ تيار ڪرڻ کان اڳ مقامي شهرين ۽ واپاري تنظيمن کان تجويزون ورتيون وڃن ته بهتر نتيجا نڪري سگهن ٿا.,synthetic_curated
+B20_059,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,گلابي سونڊي ۽ ٻين زرعي جيتن جي حملي کان فصلن کي بچائڻ لاءِ ماهرن جون ٽيمون فيلڊ ۾ موڪلڻ گهرجن.,synthetic_curated
+B20_060,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شهر جي مکيه اسپتالن ٻاهران ٽريفڪ جام هجڻ سبب ايمبولينس گاڏين کي رستو ملڻ ۾ دير ٿيندي آهي.,synthetic_curated
+B20_061,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ماتلي ۽ ٽنڊو باگو جي لنڪ روڊن جي مرمت نه ٿيڻ ڪري زرعي جنسون منڊيءَ تائين پهچائڻ مهانگو پئجي رهيو آهي.,synthetic_curated
+B20_062,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري نوڪرين جي تحريري ٽيسٽن جا نتيجا وقت سر جاري نه ٿيڻ سبب اميدوار ذهني دٻاءُ جو شڪار ٿين ٿا.,synthetic_curated
+B20_063,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڪراچيءَ جي پبلڪ ٽرانسپورٽ ۾ عورتن لاءِ مخصوص حصي جي حدبندي ۽ نگراني وڌائڻ جي تمام گهڻي ضرورت آهي.,synthetic_curated
+B20_064,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شهادت ڪوٽ ۽ وارهه جي علائقن ۾ سولر اسٽريٽ لائيٽن جي مرمت لاءِ مقامي ٽيڪنيشن مقرر ڪرڻ گهرجن.,synthetic_curated
+B20_065,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,صنعتي مزدورن جي حفاظتي کٽ ۽ انشورنس ڪارڊ جي رجسٽريشن جو عمل آسان بڻايو وڃي ته سڀ مزدور شامل ٿي سگهن.,synthetic_curated
+B20_066,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,پيئڻ جي پاڻيءَ جي ٽئنڪين جي وقت به وقت صفائي نه ٿيڻ ڪري بيمارين جا جراثيم پيدا ٿي سگهن ٿا.,synthetic_curated
+B20_067,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٻوڏ متاثر علائقن ۾ گهرن جي بحاليءَ واري سروي ۾ رهجي ويل مستحق خاندانن جي فهرستن جو ٻيهر جائزو ورتو وڃي.,synthetic_curated
+B20_068,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,هالا جي دستڪارن لاءِ قرضن ۽ آن لائين مارڪيٽنگ جي سکيا جو انتظام ڪيو وڃي ته مقامي هنر کي هٿي ملي سگهي.,synthetic_curated
+B20_069,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,اسڪولن ۾ پيئڻ جي پاڻيءَ جا فلٽر لڳائڻ سان گڏوگڏ انهن جي فلٽر ڪارٽريج تبديل ڪرڻ جو بجيٽ به رکڻ گهرجي.,synthetic_curated
+B20_070,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن ضلعي عدالتن ۾ تڪرارن جي تڪڙي نبيري لاءِ مصالحتي مرڪز مضبوط ڪيا وڃن ته التوا گهٽجي سگهي ٿو.,synthetic_curated
+B20_071,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سنڌ جي دريائي پٽيءَ ۾ غيرقانوني وڻن جي ڪٽائي روڪڻ لاءِ ٻيلن جي کاتي کي وڌيڪ چوڪس رهڻو پوندو.,synthetic_curated
+B20_072,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سستي اٽي جا اسٽال رڳو مکيه چوڪن بدران پٺتي پيل آبادين ۾ به لڳايا وڃن ته حقدار آسانيءَ سان خريداري ڪري سگهن.,synthetic_curated
+B20_073,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,رتوديري ۽ نئون ديرو جي سرڪاري دواسازي اسٽورن تي ضروري انسولين ۽ دل جون دوائون مسلسل موجود هجڻ گهرجن.,synthetic_curated
+B20_074,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شهرين کي پيئڻ جي پاڻيءَ جي ضايع ٿيڻ کان بچائڻ لاءِ لڪيج پائپن جي فوري مرمت جو ٽول فري نمبر جاري ڪيو وڃي.,synthetic_curated
+B20_075,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٻهراڙيءَ جي شاگردياڻين لاءِ ٽرانسپورٽ نه هجڻ سبب ميٽرڪ کان پوءِ پڙهائي ڇڏڻ جو رجحان وڌي رهيو آهي.,synthetic_curated
+B20_076,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,تيل گئس ۽ ڪوئلي جي منصوبن لاءِ زمين ڏيندڙ مقامي ماڻهن جي معاوضي جي ادائيگي وقت سر مڪمل ڪئي وڃي.,synthetic_curated
+B20_077,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,پرائيويٽ اسڪولن جي فيسن ۾ هر سال ٿيندڙ اضافي کي ريگيولر کاتي جي قاعدن هيٺ باضابطا چيڪ ڪيو وڃي.,synthetic_curated
+B20_078,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪب آباد ۾ شديد گرميءَ دوران هيٽ اسٽروڪ سينٽر مئي مهيني جي شروعات کان ئي فعال ڪيا وڃن ته بهتر ٿيندو.,synthetic_curated
+B20_079,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ميونسپل وارڊن ۾ پاڻيءَ جي فراهميءَ جو وقت مقرر ڪري ان تي سختيءَ سان عمل ڪرايو وڃي ته سمورن گهرن تائين پاڻي پهچي.,synthetic_curated
+B20_080,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,موري ۽ نوشهرو فيروز جي هاءِ وي تي اوور اسپيڊنگ روڪڻ لاءِ هاءِ وي پوليس جي گشت ۾ اضافو ضروري آهي.,synthetic_curated
+B20_081,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,زرعي منڊين ۾ کولڊ اسٽوريج جي سهولت نه هجڻ سبب پياز ۽ ٽماٽي جا فصل خراب ٿيڻ جو خطرو رهي ٿو.,synthetic_curated
+B20_082,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري ڪاليجن ۾ بايو ميٽرڪ حاضريءَ سان گڏ ليبارٽري سامان جي فراهمي به يقيني بڻائي وڃي.,synthetic_curated
+B20_083,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٻوڏ کان پوءِ به ڪيترن ئي لنڪ روڊن تان پاڻي نڪرڻ جي سست رفتاريءَ سبب ڳوٺن جو رابطو اڃا تائين بحال ناهي ٿي سگهيو.,synthetic_curated
+B20_084,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ٽنڊو الهيار جي سبزي منڊيءَ ۾ گندگيءَ جي صفائيءَ جو مستقل نظام جوڙڻ سان واپارين ۽ خريدارن کي سهولت ملندي.,synthetic_curated
+B20_085,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,بي روزگار نوجوانن کي هيلٿ ڪيئر، سولر ٽيڪنالاجي ۽ ڪمپيوٽر هارڊويئر جا مفت ڪورس ڪرايا وڃن ته خود روزگاري وڌي.,synthetic_curated
+B20_086,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,جيڪڏهن شهرن ۾ پلاسٽڪ جي ٿيلهن جو استعمال مرحليوار بند ڪيو وڃي ته گٽر بند ٿيڻ جا اڌ مسئلا حل ٿي سگهن ٿا.,synthetic_curated
+B20_087,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,مڇي ماريندڙ بندرن تي برف ۽ صاف پيڪنگ جي سهولتن جي کوٽ سبب مڇيرن کي پنهنجي محنت جو پورو اگهه نٿو ملي.,synthetic_curated
+B20_088,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ضلع ڪائونسل جي پارڪن ۾ ٻارن جا جهولا ۽ بيٺڪ جون بئنچون مرمت ڪرڻ سان خاندانن لاءِ محفوظ تفريح گاهه مهيا ٿيندي.,synthetic_curated
+B20_089,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ايمرجنسي 1122 جي چوڪين جو دائرو وڌائي هر تعلقي هيڊڪوارٽر تائين پهچايو وڃي ته جيئن حادثن ۾ جاني نقصان گهٽجي.,synthetic_curated
+B20_090,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڪوٽڙي سائيٽ جي مزدورن لاءِ سوشل سيڪيورٽي اسپتال ۾ ٽيسٽن جون وڌيڪ سهولتون شامل ڪرڻ گهرجن.,synthetic_curated
+B20_091,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سنڌي ٻوليءَ جي ڪمپيوٽر سافٽ ويئر ۽ نصابي ڪتابن جي ڇپائيءَ ۾ غلطيون درست ڪرڻ لاءِ ايڊيٽوريل بورڊ جوڙيو وڃي.,synthetic_curated
+B20_092,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,برساتي نالن جي مٿان ٺهيل پلين جي صفائي نه ٿيڻ ڪري پاڻيءَ جو دٻاءُ وڌي وڃي ٿو، جنهن تي فوري ڌيان ڏجي.,synthetic_curated
+B20_093,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,سرڪاري هاسٽلن ۾ رهائش ۽ ميس جي معيار کي بهتر بڻائڻ لاءِ شاگردن جي نمائندا ڪميٽي جوڙي وڃي.,synthetic_curated
+B20_094,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ساهتي پٽيءَ جي واهن ۾ پاڻيءَ جي ورڇ جو ڊجيٽل گيج سسٽم لڳائڻ سان شڪايتن ۾ گهٽتائي اچي سگهي ٿي.,synthetic_curated
+B20_095,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,شادي هالن ۽ کليل گرائونڊن جي پارڪنگ روڊن تي ٿيڻ سبب رات جو ٽريفڪ جي رواني سخت متاثر ٿيندي آهي.,synthetic_curated
+B20_096,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,عوامي ٻڌڻيءَ جا کليل اجلاس هر مهيني ضلعي سطح تي رکيا وڃن ته انتظاميه کي حقيقتن جي خبر پوي.,synthetic_curated
+B20_097,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,مکيه چوڪن تي پيادل هلندڙن لاءِ زيبرا ڪراسنگ ۽ فٽ پاٿ خالي ڪرائڻ سان شهري نظم و ضبط ۾ بهتري ايندي.,synthetic_curated
+B20_098,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,ڀٽ شاهه ۽ سيوهڻ ۾ زائرين جي سهولت لاءِ رهائشي سرائن ۽ صحت مرڪزن جي گنجائش وڌائڻ جي گهرج آهي.,synthetic_curated
+B20_099,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,گريجوئيٽ نوجوانن لاءِ سرڪاري کاتن ۾ باوقار انٽرنشپ پروگرام شروع ڪيو وڃي ته کين عملي تجربو حاصل ٿئي.,synthetic_curated
+B20_100,B20,Civic Issues & Viral News,0,Hard_Negative_Critique,NONE,زرعي محصولن جي شفاف وصولي ۽ مڪاني ترقيءَ وچ ۾ توازن پيدا ڪرڻ سان ڳوٺاڻي معيشت مضبوط ٿيندي.,synthetic_curated
+B20_101,B20,Civic Issues & Viral News,0,Benign_General,NONE,موسميات کاتي ٻڌايو آهي ته ايندڙ اربع کان مٿئين سنڌ جي مختلف شهرن ۾ هلڪي برسات ۽ ٿڌين هوائن جو سلسلو شروع ٿيندو.,synthetic_curated
+B20_102,B20,Civic Issues & Viral News,0,Benign_General,NONE,بدين جي سماجي تنظيم پاران برسات سبب متاثر خاندانن ۾ گرم ڪپڙا ۽ سڪو راشن ورهايو ويو.,synthetic_curated
+B20_103,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ لاڙڪاڻي جي ميونسپل اسٽيڊيم ۾ ضلعي سطح جو انٽر اسڪول ڪرڪيٽ ٽورنامينٽ خوشگوار ماحول ۾ شروع ٿي ويو.,synthetic_curated
+B20_104,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌ يونيورسٽي ڄامشورو ۾ نوجوان محققن پاران زرعي پيداوار وڌائڻ بابت هڪ معلوماتي سيمينار منعقد ڪيو ويو.,synthetic_curated
+B20_105,B20,Civic Issues & Viral News,0,Benign_General,NONE,حيدرآباد جي ريلوي اسٽيشن ٻاهران مقامي نوجوانن مسافرين لاءِ افطاري ۽ ٿڌي پاڻيءَ جو مفت اسٽال لڳايو.,synthetic_curated
+B20_106,B20,Civic Issues & Viral News,0,Benign_General,NONE,سکر جي لئنسڊائون پل تي شام جي وقت چهل قدمي ڪندڙ شهرين جو وڏو انگ سنڌو درياهه جو نظارو ماڻيندو رهي ٿو.,synthetic_curated
+B20_107,B20,Civic Issues & Viral News,0,Benign_General,NONE,قمبر شهدادڪوٽ ۾ سماجي ڪارڪنن جي سهڪار سان اکين جي مفت آپريشن ڪئمپ ۾ ٻه سئو مريضن جو علاج ڪيو ويو.,synthetic_curated
+B20_108,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ مٺيءَ جي گورنمينٽ هاءِ اسڪول ۾ ٻارن پاران سائنس جا دلچسپ ماڊل تيار ڪري نمائش لڳائي وئي.,synthetic_curated
+B20_109,B20,Civic Issues & Viral News,0,Benign_General,NONE,قلعي لڳ لڳل مفت طبي ڪئمپ مان سوين مريضن فائدو ورتو آهي، جنهن لاءِ رضاڪار ڊاڪٽرن جا ٿورائتا آهيون.,synthetic_curated
+B20_110,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌي ادبي سنگت جي هال ۾ نوجوان شاعرن جي نئين ڪتاب جي مهورتي تقريب وڏي جوش سان ملهائي وئي.,synthetic_curated
+B20_111,B20,Civic Issues & Viral News,0,Benign_General,NONE,تازي برسات کان پوءِ کيرٿر جي جابلو پٽيءَ ۾ موسم انتهائي خوشگوار ٿي وئي آهي ۽ نئين ساوڪ نکري آئي آهي.,synthetic_curated
+B20_112,B20,Civic Issues & Viral News,0,Benign_General,NONE,نوابشاهه جي پريس کلب اڳيان ٿيليسيميا جي مريض ٻارن جي مدد لاءِ صحافين ۽ شاگردن رت جو عطيو ڏنو.,synthetic_curated
+B20_113,B20,Civic Issues & Viral News,0,Benign_General,NONE,خيرپور جي کجور جي باغن مان هن سال سٺي پيداوار جي اميد ظاهر ڪئي پئي وڃي، جنهن سان باغبان خوش آهن.,synthetic_curated
+B20_114,B20,Civic Issues & Viral News,0,Benign_General,NONE,سانگهڙ ۾ ٻوڏ متاثرن جي ٻارن لاءِ رضاڪار استادن پاران کليل ميدان ۾ عارضي تعليمي ڪلاس شروع ڪيا ويا آهن.,synthetic_curated
+B20_115,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڪراچيءَ جي فريئر هال ۾ هفتيوار ڪتابي ميلي دوران شاگردن ۽ خاندانن تاريخي ۽ ادبي ڪتابن ۾ گهري دلچسپي ورتي.,synthetic_curated
+B20_116,B20,Civic Issues & Viral News,0,Benign_General,NONE,ميهڙ جي ڳوٺاڻن پاڻ مرادو چندو گڏ ڪري ٽٽل پلي جي مرمت مڪمل ڪري پنهنجي آمد و رفت بحال ڪري ورتي.,synthetic_curated
+B20_117,B20,Civic Issues & Viral News,0,Benign_General,NONE,جوهيءَ جي گورک هل اسٽيشن تي رات جو گرمي پد گهٽجڻ سبب سياحن جو وڏو انگ تفريح لاءِ پهچي رهيو آهي.,synthetic_curated
+B20_118,B20,Civic Issues & Viral News,0,Benign_General,NONE,هالا جي مشهور ڪاشيگرن پنهنجي هٿ جي هنرمنديءَ جي نمائش لاهور ۽ اسلام آباد جي ثقافتي ميلي ۾ پيش ڪئي.,synthetic_curated
+B20_119,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ صبح دادو ضلعي جي مختلف ڳوٺن ۾ هلڪي ڪوهيڙي سبب سياري جي شروعات جو احساس وڌي ويو آهي.,synthetic_curated
+B20_120,B20,Civic Issues & Viral News,0,Benign_General,NONE,ميرپورخاص جي انب جي باغن بابت زرعي ماهرن هارين کي جديد آبپاشي طريقيڪار جي مفت تربيت ڏني.,synthetic_curated
+B20_121,B20,Civic Issues & Viral News,0,Benign_General,NONE,شڪارپور ۾ بزرگ شهرين جي گڏجاڻيءَ ۾ پراڻي شهر جي تاريخي دروازن جي تصويرن جي نمائش ڪئي وئي.,synthetic_curated
+B20_122,B20,Civic Issues & Viral News,0,Benign_General,NONE,ريسڪيو جي رضاڪارن کوهه ۾ ڪريل ڳئون کي محفوظ طريقي سان ٻاهر ڪڍي مالڪ حوالي ڪري ڇڏيو.,synthetic_curated
+B20_123,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌو درياهه جي مٺي پاڻيءَ جي پهچڻ کان پوءِ ڪينجهر ڍنڍ تي پکين جا ولر وري نظر اچڻ لڳا آهن.,synthetic_curated
+B20_124,B20,Civic Issues & Viral News,0,Benign_General,NONE,نوشهرو فيروز جي گرلس ڪاليج ۾ سالياني راندين واري ڏهاڙي تي شاگردياڻين بيڊمنٽن ۽ ڊوڙ جي مقابلن ۾ حصو ورتو.,synthetic_curated
+B20_125,B20,Civic Issues & Viral News,0,Benign_General,NONE,سماجي ڀلائيءَ جي هڪ ٽيم عمرڪوٽ جي ڏورانهن ڳوٺن ۾ پيئڻ جي پاڻيءَ جا پنج نوان هينڊ پمپ لڳائي ڇڏيا.,synthetic_curated
+B20_126,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ مڪلي قبرستان جي تاريخي آثارن جو مطالعو ڪرڻ لاءِ مختلف يونيورسٽين جا شاگرد وفد جي صورت ۾ پهتا.,synthetic_curated
+B20_127,B20,Civic Issues & Viral News,0,Benign_General,NONE,مورو جي مقامي دڪاندارن برساتن سبب متاثر ڀرپاسي جي ڳوٺن لاءِ خوراڪ جا ٽي ٽرڪ روانا ڪيا.,synthetic_curated
+B20_128,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڳڙهي خدا بخش ۽ رتوديري جي شاگردن قومي مضمون نويسيءَ جي مقابلي ۾ نمايان پوزيشنون حاصل ڪري ضلعي جو نالو روشن ڪيو.,synthetic_curated
+B20_129,B20,Civic Issues & Viral News,0,Benign_General,NONE,صبح جي وقت چڙيا گهر ڪراچيءَ ۾ اسڪولي ٻارن جي مطالعاتي دوري دوران ماحولياتي تحفظ بابت آگاهي ڏني وئي.,synthetic_curated
+B20_130,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٽنڊو الهيار ۾ زراعت دوست تنظيم پاران هزارين نوان نم ۽ سريهن جا ٻوٽا لڳائڻ جي مهم شروع ڪئي وئي.,synthetic_curated
+B20_131,B20,Civic Issues & Viral News,0,Benign_General,NONE,گهوٽڪيءَ جي اسپورٽس ڪمپليڪس ۾ سنڌي ملهه پهلوانن جا دلچسپ مقابلا ڏسڻ لاءِ شهرين جو وڏو ميڙ گڏ ٿيو.,synthetic_curated
+B20_132,B20,Civic Issues & Viral News,0,Benign_General,NONE,پنوعاقل جي نوجوانن پنهنجي محلي جي گهٽين ۾ مٽي صاف ڪري گلن جا ٻوٽا لڳائڻ جو سٺو مثال قائم ڪيو آهي.,synthetic_curated
+B20_133,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڊاڪٽرن شهرين کي مشورو ڏنو آهي ته گرمين جي موسم ۾ ٻاهر نڪرندي هلڪا ڪپڙا پائين ۽ وڌيڪ پاڻي پيئن.,synthetic_curated
+B20_134,B20,Civic Issues & Viral News,0,Benign_General,NONE,جيڪب آباد جي سماجي اڳواڻن پاران مستحق شاگردن ۾ اسڪول بيگز، ڪاپيون ۽ يوني فارم مفت ورهايا ويا.,synthetic_curated
+B20_135,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڪراچي يونيورسٽيءَ جي شاگردن پاران سمنڊ ڪناري صفائي مهم تحت ٻه ٽن پلاسٽڪ ڪچرو گڏ ڪيو ويو.,synthetic_curated
+B20_136,B20,Civic Issues & Viral News,0,Benign_General,NONE,ماتلي جي پرائمري اسڪول ۾ ڪتاب گهر کولي ٻارن ۾ مطالعي جو شوق وڌايو پيو وڃي.,synthetic_curated
+B20_137,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌ ميوزيم حيدرآباد ۾ ثقافتي ڏهاڙي جي مناسبت سان اجرڪ، ٽوپي ۽ رليءَ جي تاريخي نمونن جي نمائش لڳائي وئي.,synthetic_curated
+B20_138,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٻوڏ جي پاڻيءَ ۾ ڦاٿل هڪ خاندان جي حفاظت سان نڪرڻ تي سڄي پاڙي ۾ شڪراني جي دعا گهري وئي.,synthetic_curated
+B20_139,B20,Civic Issues & Viral News,0,Benign_General,NONE,موسميات کاتي مڇيرن کي هدايت ڪئي آهي ته تيز هوائن سبب ايندڙ ٻن ڏينهن تائين گهري سمنڊ ۾ وڃڻ کان پاسو ڪن.,synthetic_curated
+B20_140,B20,Civic Issues & Viral News,0,Benign_General,NONE,سيوهڻ شريف ۾ زائرين جي آجيان لاءِ مقامي شهرين پاران ٿڌي شربت ۽ لنگر جو خوبصورت اهتمام ڪيو ويو.,synthetic_curated
+B20_141,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڀٽ شاهه ۾ شاهه عبداللطيف ڀٽائيءَ جي سرن تي مبني محفل موسيقيءَ ۾ ناليوارن راڳين پنهنجو فن پيش ڪيو.,synthetic_curated
+B20_142,B20,Civic Issues & Viral News,0,Benign_General,NONE,لاڙ جي علائقن ۾ ساوڻ جي هوائن لڳڻ سان گڏ گرميءَ جو زور ٽٽي پيو آهي ۽ ماڻهن سک جو ساهه کنيو آهي.,synthetic_curated
+B20_143,B20,Civic Issues & Viral News,0,Benign_General,NONE,سجاول جي اسپتال ۾ مقامي داتا پاران مريضن جي ويهڻ لاءِ نئين شيڊ ۽ بينچن جو بندوبست ڪيو ويو.,synthetic_curated
+B20_144,B20,Civic Issues & Viral News,0,Benign_General,NONE,نئون ديرو جي نوجوان ڪمپيوٽر انجنيئرن ڳوٺاڻن شاگردن لاءِ هفتيوار مفت ڪوڊنگ ورڪشاپ شروع ڪيو آهي.,synthetic_curated
+B20_145,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ ڪوٽڙيءَ ۾ مزدورن جي عالمي ڏهاڙي جي حوالي سان سندن خدمتن کي ڀيٽا پيش ڪرڻ لاءِ تقريب ٿي.,synthetic_curated
+B20_146,B20,Civic Issues & Viral News,0,Benign_General,NONE,الله تعاليٰ سمورن بيمارن کي مڪمل شفا عطا فرمائي ۽ هر گهر ۾ سک، امن ۽ خوشحالي آڻي.,synthetic_curated
+B20_147,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڳوٺاڻين عورتن پاران ٺاهيل هٿ جي رلين جي آن لائين نمائش ذريعي ڪيترن ئي خاندانن کي سٺو روزگار ملي رهيو آهي.,synthetic_curated
+B20_148,B20,Civic Issues & Viral News,0,Benign_General,NONE,روهڙي جي تاريخي ستين جي آستاني لڳ درياهه ڪناري صفائي ۽ روشنيءَ جي انتظامن جو شهرين استقبال ڪيو.,synthetic_curated
+B20_149,B20,Civic Issues & Viral News,0,Benign_General,NONE,چيلهار ۾ برسات کان پوءِ مورن جا ٽولا گهمندي ڏٺا ويا، جنهن جا خوبصورت منظر سوشل ميڊيا تي وائرل ٿيا آهن.,synthetic_curated
+B20_150,B20,Civic Issues & Viral News,0,Benign_General,NONE,ايس آءِ يو ٽي ڪراچيءَ جي طبي ٽيم سکر ۾ مفت گردن جي چڪاس واري ڪئمپ لڳائي سوين مريضن جو معائنو ڪيو.,synthetic_curated
+B20_151,B20,Civic Issues & Viral News,0,Benign_General,NONE,مٽياري جي هڪ پرائمري اسڪول ۾ ٻارن جي سئو سيڪڙو حاضريءَ تي استادن ۽ والدين کي مبارڪون ڏنيون ويون.,synthetic_curated
+B20_152,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڏهرڪي ۾ ماحول دوست تنظيم پاران سڙڪ جي ٻنهي پاسن کان پنج سو ڇانو وارا وڻ لڳايا ويا.,synthetic_curated
+B20_153,B20,Civic Issues & Viral News,0,Benign_General,NONE,حيدرآباد جي سنڌي لئنگئيج اٿارٽيءَ پاران ٻارن لاءِ آسان سنڌي ڪهاڻين جو نئون سيٽ شايع ڪيو ويو آهي.,synthetic_curated
+B20_154,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ اسان جي پاڙي ۾ نئين لڳل سولر فلٽر پلانٽ جو افتتاح سادگيءَ سان ڪيو ويو، جنهن مان سڀني کي فائدو ملندو.,synthetic_curated
+B20_155,B20,Civic Issues & Viral News,0,Benign_General,NONE,تازي چنڊ جي ڏسڻ سان گڏ ئي بازارن ۾ عيديءَ جي تيارين جي رونق وڌي وئي آهي ۽ ٻارن ۾ خوشيءَ جي لهر آهي.,synthetic_curated
+B20_156,B20,Civic Issues & Viral News,0,Benign_General,NONE,اسان جي دوست عليءَ جو پٽ ميڊيڪل ڪاليج ۾ داخلا ماڻي چڪو آهي، سڀني ساٿين پاران دل جي گهراين سان مبارڪباد.,synthetic_curated
+B20_157,B20,Civic Issues & Viral News,0,Benign_General,NONE,جهرڪ جي ڀرسان قديم پتڻ تي ٻيڙين جي ريس منعقد ڪئي وئي، جنهن ۾ مڇيرن وڏي مهارت جو مظاهرو ڪيو.,synthetic_curated
+B20_158,B20,Civic Issues & Viral News,0,Benign_General,NONE,سکر جي بئراج گارڊن ۾ گلن جي بهار واري نمائش لڳائي وئي، جتي خاندان پنهنجي ٻارن سان گڏ تصويرون ڪڍرائيندا رهيا.,synthetic_curated
+B20_159,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڪشمور جي شاگردن قومي سائنس اولمپياڊ ۾ ڪاميابي ماڻي پنهنجي والدين ۽ استادن جو سر فخر سان بلند ڪري ڇڏيو.,synthetic_curated
+B20_160,B20,Civic Issues & Viral News,0,Benign_General,NONE,شام جي پهر ۾ ٿڌي هير لڳڻ کان پوءِ ڳوٺ جا ماڻهو اوطاقن ۾ گڏجي لوڪ داستان ۽ شعر پيا ٻڌن.,synthetic_curated
+B20_161,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڊگهڙيءَ جي هڪ رضاڪار ٽيم روڊ جي کڏن ۾ عارضي پٿر وڇائي مسافرن جي آمدرفت کي آسان بڻائي ڇڏيو.,synthetic_curated
+B20_162,B20,Civic Issues & Viral News,0,Benign_General,NONE,سماجي ميڊيا تي گم ٿيل معصوم ٻار جي تصوير شيئر ٿيڻ کان ٻن ڪلاڪن اندر هو خيريت سان پنهنجي گهر پهچي ويو.,synthetic_curated
+B20_163,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٿر جي نونڪوٽ واري قلعي جو سير ڪرڻ لاءِ هن هفتي سياحن جو هڪ وڏو گروپ ڪراچيءَ مان پهتو.,synthetic_curated
+B20_164,B20,Civic Issues & Viral News,0,Benign_General,NONE,رمضان شريف ۾ اسان جي محلي جا نوجوان روزانو سحريءَ وقت ضرورتمند مريضن جي مائٽن تائين کاڌو پهچائيندا آهن.,synthetic_curated
+B20_165,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٽنڊو ڄام زرعي يونيورسٽيءَ جي ماهرن لوڻياٺي زمين لاءِ نئين فصل جي ڪامياب تجربي جو اعلان ڪيو آهي.,synthetic_curated
+B20_166,B20,Civic Issues & Viral News,0,Benign_General,NONE,سومار جي ڏينهن سنڌ جي پبلڪ لائبريرين ۾ مطالعي کي هٿي ڏيڻ لاءِ ڪتاب دوست پروگرام منعقد ڪيو ويندو.,synthetic_curated
+B20_167,B20,Civic Issues & Viral News,0,Benign_General,NONE,گولاڙچيءَ ۾ برساتي پاڻي نڪرڻ کان پوءِ هارين نئين سري سان چانور جي پوکائيءَ جي تياري شروع ڪري ڏني آهي.,synthetic_curated
+B20_168,B20,Civic Issues & Viral News,0,Benign_General,NONE,اسان جي ڳوٺ جي نوجوانن شام جو والي بال کيڏڻ لاءِ خالي ميدان صاف ڪري نيٽ لڳائي ورتو آهي.,synthetic_curated
+B20_169,B20,Civic Issues & Viral News,0,Benign_General,NONE,وڻن جي واڍي گهٽائڻ لاءِ اسڪولن ۾ ٻارن کي هر سال پنهنجي نالي جو هڪ ٻوٽو لڳائڻ جي ترغيب ڏني پئي وڃي.,synthetic_curated
+B20_170,B20,Civic Issues & Viral News,0,Benign_General,NONE,کوپري جي مارڪيٽ ۾ باهه لڳڻ واري واقعي ۾ جاني نقصان کان بچاءُ تي سڀني شهرين شڪر ادا ڪيو.,synthetic_curated
+B20_171,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌ جي نوجوان ڇوڪريءَ عالمي آن لائين شطرنج مقابلي ۾ سون جو تمغو کٽي سڀني جو نالو روشن ڪيو.,synthetic_curated
+B20_172,B20,Civic Issues & Viral News,0,Benign_General,NONE,رات جو پيل هلڪي برسات کان پوءِ صبح جو آسمان بلڪل صاف آهي ۽ سج جي روشني تمام پياري لڳي پئي.,synthetic_curated
+B20_173,B20,Civic Issues & Viral News,0,Benign_General,NONE,خيرپور ناٿن شاهه جي سول سوسائٽيءَ پاران مستحق ٻارن جي اکين جي چڪاس لاءِ مفت ڪئمپ لڳائي وئي.,synthetic_curated
+B20_174,B20,Civic Issues & Viral News,0,Benign_General,NONE,محرم جي سلسلي ۾ امن امان برقرار رکڻ لاءِ مختلف مڪتبه فڪر جي عالمن گڏيل امن ريلي ڪڍي.,synthetic_curated
+B20_175,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ قومي اسڪائوٽس جي ڏهاڙي تي اسڪولي شاگردن پنهنجن شهرن جي اسپتالن ۾ صفائيءَ جي مهم هلائي.,synthetic_curated
+B20_176,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڪراچيءَ جي بندر روڊ تي پراڻي ڪتابن جي دڪانن تان اڄ به علم دوست ماڻهو ناياب ڪتاب ڳولي وٺن ٿا.,synthetic_curated
+B20_177,B20,Civic Issues & Viral News,0,Benign_General,NONE,مقامي فلاحي اداري پاران حادثن ۾ فوت ٿيل مزدورن جي خاندانن جي مالي مدد لاءِ فنڊ قائم ڪيو ويو آهي.,synthetic_curated
+B20_178,B20,Civic Issues & Viral News,0,Benign_General,NONE,بدين جي ٻارن پاران تيار ڪيل ماحول دوست پينٽنگز جي نمائش حيدرآباد آرٽس ڪائونسل ۾ پيش ڪئي وئي.,synthetic_curated
+B20_179,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌ جي قديم راند ونجهوٽي کي زنده رکڻ لاءِ ڳوٺن ۾ بزرگن طرفان نوجوانن کي تربيت ڏني پئي وڃي.,synthetic_curated
+B20_180,B20,Civic Issues & Viral News,0,Benign_General,NONE,هاڻوڪي موسم ۾ وائرل بخار کان بچڻ لاءِ طبي ماهرن صاف اٻاريل پاڻي پيئڻ جي صلاح ڏني آهي.,synthetic_curated
+B20_181,B20,Civic Issues & Viral News,0,Benign_General,NONE,سکر بئراج جي پاسي واري پارڪ ۾ صبح جي سير لاءِ ايندڙ شهرين هڪ ٻئي سان خير عافيت پڇڻ جي روايت برقرار رکي آهي.,synthetic_curated
+B20_182,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٺٽي جي قديم مسجد شاهجهانيءَ جي خوبصورت ٽائيلس ۽ تعمير ڏسي هر ايندڙ سياح حيران رهجي وڃي ٿو.,synthetic_curated
+B20_183,B20,Civic Issues & Viral News,0,Benign_General,NONE,لاڙڪاڻي جي کليل ميدان ۾ ادبي ميلي دوران مٽيءَ جا ٿانو ٺاهيندڙ ڪنڀارن پنهنجي فن جو مظاهرو ڪيو.,synthetic_curated
+B20_184,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٻوڏ متاثرن جي ٻيهر آبادڪاريءَ ۾ حصو وٺندڙ سڀني رضاڪارن جي جذبي کي سڄي سنڌ ساراهي رهي آهي.,synthetic_curated
+B20_185,B20,Civic Issues & Viral News,0,Benign_General,NONE,اڄ اسان جي استاد سائينءَ جي خدمتن جي اعتراف ۾ سڀني شاگردن گڏجي الوداعي تقريب جو بندوبست ڪيو.,synthetic_curated
+B20_186,B20,Civic Issues & Viral News,0,Benign_General,NONE,شهدادپور جي راندين واري ڪلب پاران نوجوان فٽبالرن لاءِ مفت ڪوچنگ سيشن جو آغاز ڪيو ويو آهي.,synthetic_curated
+B20_187,B20,Civic Issues & Viral News,0,Benign_General,NONE,سنڌي موسيقيءَ جي قديم ساز يڪتاري ۽ گهڙي کي سکڻ لاءِ نئين نسل جا فنڪار وڏو شوق رکن ٿا.,synthetic_curated
+B20_188,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڳوٺ جي مسجد ۽ امام بارگاهه جي گڏيل صفائيءَ لاءِ محلي جي نوجوانن هفتيوار رضاڪار ٽيم جوڙي آهي.,synthetic_curated
+B20_189,B20,Civic Issues & Viral News,0,Benign_General,NONE,ساهتيءَ جي علائقي ۾ هن ڀيري ڪمند جو فصل سرسبز بيٺل آهي، جنهن مان سٺي پيداوار جي اميد آهي.,synthetic_curated
+B20_190,B20,Civic Issues & Viral News,0,Benign_General,NONE,اسپتال ۾ داخل پنهنجي چاچي جي عيادت کان پوءِ دعا آهي ته مالڪ کيس جلدي تندرستي عطا فرمائي.,synthetic_curated
+B20_191,B20,Civic Issues & Viral News,0,Benign_General,NONE,جامشوري جي ٽڪرين تان صبح جو اڀرندڙ سج ڏسڻ لاءِ ڪيترائي دوست فجر کان پوءِ واڪ تي نڪرن ٿا.,synthetic_curated
+B20_192,B20,Civic Issues & Viral News,0,Benign_General,NONE,سوشل ميڊيا تي سنڌي ٻوليءَ جا نوان ڪيبورڊ ۽ فونٽ تيار ڪندڙ نوجوان ٽيڪنيڪي ماهر تعريف جا مستحق آهن.,synthetic_curated
+B20_193,B20,Civic Issues & Viral News,0,Benign_General,NONE,شاديءَ جي تقريبن ۾ سادگي اختيار ڪرڻ ۽ خوراڪ ضايع نه ڪرڻ بابت مقامي عمائدين سٺي مهم هلائي آهي.,synthetic_curated
+B20_194,B20,Civic Issues & Viral News,0,Benign_General,NONE,ميهڙ جي لائبريريءَ ۾ اڄ ڳوٺ جي نوجوانن گڏجي پنج سئو نوان ڪتاب پنهنجي خرچ تي عطيو ڪيا.,synthetic_curated
+B20_195,B20,Civic Issues & Viral News,0,Benign_General,NONE,موسم جي تبديليءَ سبب گهڻين ڍنڍن تي سائبيريا کان آيل مهمان پکي پنهنجا آکيرا ٺاهي رهيا آهن.,synthetic_curated
+B20_196,B20,Civic Issues & Viral News,0,Benign_General,NONE,ٽنڊو محمد خان جي اسڪولي ٻارن پنهنجي سالياني پروجيڪٽ ۾ پاڻي بچائڻ جو هڪ سادو ماڊل تيار ڪيو.,synthetic_curated
+B20_197,B20,Civic Issues & Viral News,0,Benign_General,NONE,عوامي ڀلائيءَ جي ڪمن ۾ سڀني شهرين کي گڏجي حصو وٺڻ گهرجي ته اسان جو معاشرو وڌيڪ خوبصورت بڻجي.,synthetic_curated
+B20_198,B20,Civic Issues & Viral News,0,Benign_General,NONE,حيدرآباد جي قومي شاهراهه تي مائين جا ٻه ٻار گم ٿيڻ بعد ٽريفڪ پوليس کين بحفاظت والدين تائين پهچايو.,synthetic_curated
+B20_199,B20,Civic Issues & Viral News,0,Benign_General,NONE,ڀان سعيدآباد جي مشهور مڇيءَ جي تلاءَ تي شام جو مڇيرن ۽ خريدارن جي خوب رونق لڳل هوندي آهي.,synthetic_curated
+B20_200,B20,Civic Issues & Viral News,0,Benign_General,NONE,نئين سال جي شروعات تي دعا آهي ته سڄي سنڌ ۽ ملڪ ۾ امن، محبت ۽ ترقيءَ جا نوان رستا کلن.,synthetic_curated
