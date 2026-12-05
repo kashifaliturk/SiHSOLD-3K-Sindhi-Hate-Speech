@@ -48,8 +48,29 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 │       └── purity_report.json            # Per-batch counts & pass-rate telemetry
 └── scripts/
     ├── sindhi_purity_pipeline.py         # Zero-dependency Sindhi Unicode norm + purity + dedup
-    └── fetch_ruhsold_templates.py        # Stratified RUHSOLD Task-2 template extractor
+    ├── fetch_ruhsold_templates.py        # Stratified RUHSOLD Task-2 template extractor
+    └── eval_gemma4_target.py             # Stage 2 Gemma 4 SLM target-resolution evaluator
 ```
+
+---
+
+## Two-Stage Target-Aware Architecture (Stage 1 + Stage 2)
+
+1. **Stage 1 — Fast Gatekeeper (ACLING 2026 Sindhi Encoder):** Classifies every incoming Perso-Arabic Sindhi comment into **`1` (Toxic/Abusive/Hateful)** vs. **`0` (Normal/Hard Negative/Counter-Speech)** at low latency.
+2. **Stage 2 — Conditional Target Resolver (Gemma 4 SLM):** Triggered **only when Stage 1 predicts `1`**, resolving **who is targeted** across **9 Target Categories** (+ `NONE` for `label=0`):
+
+| # | `target_category` | Scope / Target Entity | Clean Rows | Template Rows |
+| :---: | :--- | :--- | :---: | :---: |
+| 1 | `INDIVIDUAL` | Private person, commenter, student, or ordinary individual | `514` | `147` |
+| 2 | `POLITICAL_FIGURE_PARTY` | Politician, minister, feudal/wadera leader, or political party | `191` | — |
+| 3 | `PUBLIC_CREATOR_ATHLETE` | Cricketers, TV anchors, TikTokers, vloggers, or artists | `200` | — |
+| 4 | `ORGANIZATION_INSTITUTION` | Govt. departments, SEPCO/HESCO, universities, SPSC/IBA, police | `44` | — |
+| 5 | `ETHNICITY_TRIBE_CASTE` | Ethnic group, race, tribe, or caste (`ذات / قبيلو / قوم`) | — | `144` |
+| 6 | `GENDER` | Women, men, or gender-based group targeting | — | `112` |
+| 7 | `RELIGION_SECT` | Religious group, sect, or belief community | — | `109` |
+| 8 | `REGION_ORIGIN` | Geographic region, province, city, or rural/urban origin | *(reserved)* | — |
+| 9 | `UNTARGETED` | General swearing/profanity with no identifiable target | — | `38` |
+| — | `NONE` | Non-abusive / benign / hard-negative / counter-speech (`label = 0`) | `1,500` | — |
 
 ---
 
@@ -86,6 +107,7 @@ It addresses key blind spots in existing South Asian toxicity corpora by combini
 | `domain` | Topic/domain name |
 | `label` | Primary binary toxicity label (`1` = Toxic/Abusive/Hate/Mockery, `0` = Normal/Hard Negative/Counter-Speech) |
 | `subtype` | Fine-grained category (see below) |
+| `target_category` | 9-class target entity (`INDIVIDUAL`, `POLITICAL_FIGURE_PARTY`, `ORGANIZATION_INSTITUTION`, `ETHNICITY_TRIBE_CASTE`, `REGION_ORIGIN`, `RELIGION_SECT`, `GENDER`, `PUBLIC_CREATOR_ATHLETE`, `UNTARGETED`, or `NONE` for `label=0`) |
 | `text_raw` | PII-anonymized raw Perso-Arabic Sindhi text |
 | `text_norm` | Unicode-normalized Perso-Arabic Sindhi text |
 | `source` | Provenance (`synthetic_curated`, `ruhsold:*`, `real`) |
@@ -132,6 +154,16 @@ python3 scripts/sindhi_purity_pipeline.py \
 Regenerate or re-sample RUHSOLD adaptation templates (`B2`, `B3–B5`, `B15`):
 ```bash
 python3 scripts/fetch_ruhsold_templates.py --output-dir data/batches --seed 42
+```
+
+Run Stage 2 Gemma 4 target resolution on detected toxic (`label=1`) comments (supports `dry-run`, local `ollama`, or `openai`-compatible endpoints):
+```bash
+python3 scripts/eval_gemma4_target.py \
+  --input data/processed/sihsold_clean.csv \
+  --output results/gemma4_target_eval.json \
+  --shots 5 \
+  --backend ollama \
+  --model gemma4
 ```
 
 ---

@@ -25,6 +25,7 @@ TEMPLATE_FIELDS = [
     "domain",
     "label",
     "subtype",
+    "target_category",
     "ruhsold_source_text",
     "text_sindhi_pa",
     "source",
@@ -221,6 +222,7 @@ def main() -> int:
             "domain": "Direct Personal Abuse & Trolling",
             "label": "1",
             "subtype": "Direct_Abuse",
+            "target_category": "UNTARGETED" if s["orig_label"] == "4" else "INDIVIDUAL",
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'abuse'}",
@@ -236,6 +238,7 @@ def main() -> int:
             "domain": "Regional, Ethnic & Tribal/Caste",
             "label": "1",
             "subtype": "Group_Hate_ETH",
+            "target_category": "ETHNICITY_TRIBE_CASTE",
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'abuse'}",
@@ -247,6 +250,7 @@ def main() -> int:
             "domain": "Religious & Sectarian",
             "label": "1",
             "subtype": "Group_Hate_REL",
+            "target_category": "RELIGION_SECT",
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'religion'}",
@@ -258,6 +262,7 @@ def main() -> int:
             "domain": "Gender & Social Roles",
             "label": "1",
             "subtype": "Group_Hate_GEN",
+            "target_category": "GENDER",
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'sexism'}",
@@ -277,6 +282,15 @@ def main() -> int:
     unused_group_2 = [s for s in unused_group if s["text"] not in used_b15_direct] or unused_group
     b15_group = stratified_sample(unused_group_2, 75, rng)
 
+    def resolve_b15_target(orig_label: str, default_target: str) -> str:
+        if orig_label == "4":
+            return "UNTARGETED"
+        if orig_label == "2":
+            return "RELIGION_SECT"
+        if orig_label == "3":
+            return "GENDER"
+        return default_target
+
     b15_rows: list[dict] = []
     for i, s in enumerate(b15_direct, 1):
         b15_rows.append({
@@ -285,6 +299,7 @@ def main() -> int:
             "domain": "Explicit Abuse & Hate Speech Social Comments",
             "label": "1",
             "subtype": "Direct_Abuse",
+            "target_category": resolve_b15_target(s["orig_label"], "INDIVIDUAL"),
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'abuse'}",
@@ -296,6 +311,7 @@ def main() -> int:
             "domain": "Explicit Abuse & Hate Speech Social Comments",
             "label": "1",
             "subtype": "Group_Hate_EXT",
+            "target_category": resolve_b15_target(s["orig_label"], "ETHNICITY_TRIBE_CASTE"),
             "ruhsold_source_text": s["text"],
             "text_sindhi_pa": "",
             "source": f"ruhsold:{s['orig_label'] or 'hate'}",

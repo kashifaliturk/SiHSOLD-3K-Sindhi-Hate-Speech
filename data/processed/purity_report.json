@@ -1,5 +1,5 @@
 {
-  "input_dir": "/home/kashif-ali/Desktop/Sindhi Hate Speech/data/batches",
+  "input_dir": "data/batches",
   "skipped_templates": [
     "batch_B15_hate_ext_label1_template.csv",
     "batch_B2_direct_abuse_label1_template.csv",
@@ -11,6 +11,13 @@
   "overall_pass_rate": 0.9996,
   "rejection_reasons": {
     "REJECT_LENGTH": 1
+  },
+  "target_category_counts": {
+    "INDIVIDUAL": 514,
+    "NONE": 1500,
+    "ORGANIZATION_INSTITUTION": 44,
+    "POLITICAL_FIGURE_PARTY": 191,
+    "PUBLIC_CREATOR_ATHLETE": 200
   },
   "per_batch": {
     "B1": {

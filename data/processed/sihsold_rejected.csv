@@ -1,2 +1,2 @@
-id,batch_id,domain,label,subtype,text_raw,text_norm,source,reject_reason,max_similarity
-B10_019,B10,Demotivation & Youth CyB10_009,B10,Demotivation & Youth Cyberbullying,1,1,Demotivation_Bullying,REJECT_LENGTH,
+id,batch_id,domain,label,subtype,target_category,text_raw,text_norm,source,reject_reason,max_similarity
+B10_019,B10,Demotivation & Youth CyB10_009,B10,Demotivation & Youth Cyberbullying,INDIVIDUAL,1,1,Demotivation_Bullying,REJECT_LENGTH,

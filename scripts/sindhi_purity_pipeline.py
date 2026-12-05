@@ -266,11 +266,71 @@ def load_batch_csvs(input_dir: Path) -> tuple[list[dict], list[str]]:
                     "domain": (raw_row.get("domain") or "").strip(),
                     "label": (raw_row.get("label") or "").strip(),
                     "subtype": (raw_row.get("subtype") or "").strip(),
+                    "target_category": (raw_row.get("target_category") or "").strip(),
                     "text_raw": text,
                     "source": (raw_row.get("source") or "").strip(),
                     "_file": csv_path.name,
                 })
     return rows, skipped_templates
+
+
+VALID_TARGETS = {
+    "NONE",
+    "INDIVIDUAL",
+    "POLITICAL_FIGURE_PARTY",
+    "ORGANIZATION_INSTITUTION",
+    "ETHNICITY_TRIBE_CASTE",
+    "REGION_ORIGIN",
+    "RELIGION_SECT",
+    "GENDER",
+    "PUBLIC_CREATOR_ATHLETE",
+    "UNTARGETED",
+}
+
+INSTITUTION_KEYWORDS = (
+    "سيپڪو", "حيسڪو", "ايس پي ايس سي", "آءِ بي اي", "آء بي اي", "پوليس",
+    "يونيورسٽي", "اسپتال", "بورڊ", "کاتي", "ادارن", "انتظاميه", "حڪومت",
+    "اسڪول", "ڪاليج", "محڪمي", "اٿارٽي",
+)
+POLITICAL_KEYWORDS = (
+    "وزير", "سياستدان", "وڏير", "ايم اين اي", "ايم پي اي", "پارٽي",
+    "حڪمران", "ليڊر", "چيئرمين", "ميمبر",
+)
+
+
+def infer_target_category(row: dict, text_norm: str) -> str:
+    """Resolve the 9-category hate/abuse target (+ NONE for benign rows)."""
+    existing = (row.get("target_category") or "").strip()
+    if existing in VALID_TARGETS:
+        return existing
+
+    if str(row.get("label", "")).strip() == "0":
+        return "NONE"
+    if (row.get("source") or "").strip() == "ruhsold:4":
+        return "UNTARGETED"
+
+    subtype = (row.get("subtype") or "").strip()
+    batch_id = (row.get("batch_id") or "").strip()
+
+    if subtype == "Group_Hate_REL" or batch_id == "B4":
+        return "RELIGION_SECT"
+    if subtype == "Group_Hate_GEN" or batch_id == "B5":
+        return "GENDER"
+    if subtype == "Group_Hate_ETH" or batch_id == "B3":
+        return "ETHNICITY_TRIBE_CASTE"
+    if batch_id in ("B6", "B13") or subtype == "Media_Toxicity":
+        return "PUBLIC_CREATOR_ATHLETE"
+    if batch_id == "B1":
+        return "POLITICAL_FIGURE_PARTY"
+    if batch_id in ("B7", "B12", "B14"):
+        if any(kw in text_norm for kw in INSTITUTION_KEYWORDS):
+            return "ORGANIZATION_INSTITUTION"
+        if subtype == "Political_Hostility" or any(kw in text_norm for kw in POLITICAL_KEYWORDS):
+            return "POLITICAL_FIGURE_PARTY"
+        return "INDIVIDUAL"
+    if batch_id in ("B2", "B8", "B9", "B10", "B11", "B15"):
+        return "INDIVIDUAL"
+    return "INDIVIDUAL"
 
 
 def load_test_csv(test_csv: Path | None) -> list[dict]:
@@ -317,6 +377,7 @@ def main() -> int:
             "domain": row["domain"],
             "label": row["label"],
             "subtype": row["subtype"],
+            "target_category": infer_target_category(row, norm),
             "text_raw": anon,
             "text_norm": norm,
             "source": row["source"],
@@ -345,7 +406,17 @@ def main() -> int:
     args.rejected.parent.mkdir(parents=True, exist_ok=True)
     args.report.parent.mkdir(parents=True, exist_ok=True)
 
-    clean_fields = ["id", "batch_id", "domain", "label", "subtype", "text_raw", "text_norm", "source"]
+    clean_fields = [
+        "id",
+        "batch_id",
+        "domain",
+        "label",
+        "subtype",
+        "target_category",
+        "text_raw",
+        "text_norm",
+        "source",
+    ]
     with args.output.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=clean_fields)
         writer.writeheader()
@@ -360,10 +431,12 @@ def main() -> int:
     per_batch: dict[str, dict] = {}
     batch_clean_counts: Counter = Counter()
     batch_label_counts: dict[str, Counter] = defaultdict(Counter)
+    target_counts: Counter = Counter()
     for r in clean_rows:
         b = r["batch_id"]
         batch_clean_counts[b] += 1
         batch_label_counts[b][str(r["label"])] += 1
+        target_counts[r["target_category"]] += 1
 
     for b in sorted(set(batch_input_counts) | set(batch_clean_counts)):
         inp = batch_input_counts[b]
@@ -386,6 +459,7 @@ def main() -> int:
         "total_rejected_rows": len(rejected_rows),
         "overall_pass_rate": round(total_clean / total_in, 4) if total_in else 0.0,
         "rejection_reasons": dict(reason_counts),
+        "target_category_counts": dict(sorted(target_counts.items())),
         "per_batch": per_batch,
     }
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
