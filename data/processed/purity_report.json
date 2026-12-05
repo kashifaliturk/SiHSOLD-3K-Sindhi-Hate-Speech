@@ -5,19 +5,19 @@
     "batch_B2_direct_abuse_label1_template.csv",
     "batch_B3_B4_B5_group_hate_label1_template.csv"
   ],
-  "total_input_rows": 2450,
-  "total_clean_rows": 2449,
-  "total_rejected_rows": 1,
-  "overall_pass_rate": 0.9996,
-  "rejection_reasons": {
-    "REJECT_LENGTH": 1
-  },
+  "total_input_rows": 3000,
+  "total_clean_rows": 3000,
+  "total_rejected_rows": 0,
+  "overall_pass_rate": 1.0,
+  "rejection_reasons": {},
   "target_category_counts": {
-    "INDIVIDUAL": 514,
+    "INDIVIDUAL": 515,
     "NONE": 1500,
-    "ORGANIZATION_INSTITUTION": 44,
+    "ORGANIZATION_INSTITUTION": 204,
     "POLITICAL_FIGURE_PARTY": 191,
-    "PUBLIC_CREATOR_ATHLETE": 200
+    "PUBLIC_CREATOR_ATHLETE": 200,
+    "REGION_ORIGIN": 200,
+    "UNTARGETED": 190
   },
   "per_batch": {
     "B1": {
@@ -32,12 +32,12 @@
     },
     "B10": {
       "input_rows": 200,
-      "clean_rows": 199,
-      "rejected_rows": 1,
-      "pass_rate": 0.995,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
       "label_counts": {
         "0": 100,
-        "1": 99
+        "1": 100
       }
     },
     "B11": {
@@ -87,6 +87,33 @@
       "pass_rate": 1.0,
       "label_counts": {
         "0": 150
+      }
+    },
+    "B16": {
+      "input_rows": 160,
+      "clean_rows": 160,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 160
+      }
+    },
+    "B17": {
+      "input_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 200
+      }
+    },
+    "B18": {
+      "input_rows": 190,
+      "clean_rows": 190,
+      "rejected_rows": 0,
+      "pass_rate": 1.0,
+      "label_counts": {
+        "1": 190
       }
     },
     "B2": {

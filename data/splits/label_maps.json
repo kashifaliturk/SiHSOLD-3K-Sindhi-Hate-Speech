@@ -1,0 +1,108 @@
+{
+  "seed": 42,
+  "target2id": {
+    "INDIVIDUAL": 0,
+    "ORGANIZATION_INSTITUTION": 1,
+    "POLITICAL_FIGURE_PARTY": 2,
+    "PUBLIC_CREATOR_ATHLETE": 3,
+    "REGION_ORIGIN": 4,
+    "UNTARGETED": 5
+  },
+  "id2target": {
+    "0": "INDIVIDUAL",
+    "1": "ORGANIZATION_INSTITUTION",
+    "2": "POLITICAL_FIGURE_PARTY",
+    "3": "PUBLIC_CREATOR_ATHLETE",
+    "4": "REGION_ORIGIN",
+    "5": "UNTARGETED"
+  },
+  "det_class_weights": {
+    "0": 1.0,
+    "1": 1.0
+  },
+  "tgt_class_weights": {
+    "INDIVIDUAL": 0.4861,
+    "ORGANIZATION_INSTITUTION": 1.2238,
+    "POLITICAL_FIGURE_PARTY": 1.306,
+    "PUBLIC_CREATOR_ATHLETE": 1.25,
+    "REGION_ORIGIN": 1.25,
+    "UNTARGETED": 1.3158
+  },
+  "splits": {
+    "train": {
+      "total": 2100,
+      "label_counts": {
+        "0": 1050,
+        "1": 1050
+      },
+      "target_category_counts": {
+        "INDIVIDUAL": 360,
+        "NONE": 1050,
+        "ORGANIZATION_INSTITUTION": 143,
+        "POLITICAL_FIGURE_PARTY": 134,
+        "PUBLIC_CREATOR_ATHLETE": 140,
+        "REGION_ORIGIN": 140,
+        "UNTARGETED": 133
+      },
+      "label_target_counts": {
+        "0:NONE": 1050,
+        "1:INDIVIDUAL": 360,
+        "1:ORGANIZATION_INSTITUTION": 143,
+        "1:POLITICAL_FIGURE_PARTY": 134,
+        "1:PUBLIC_CREATOR_ATHLETE": 140,
+        "1:REGION_ORIGIN": 140,
+        "1:UNTARGETED": 133
+      }
+    },
+    "val": {
+      "total": 450,
+      "label_counts": {
+        "0": 225,
+        "1": 225
+      },
+      "target_category_counts": {
+        "INDIVIDUAL": 77,
+        "NONE": 225,
+        "ORGANIZATION_INSTITUTION": 31,
+        "POLITICAL_FIGURE_PARTY": 29,
+        "PUBLIC_CREATOR_ATHLETE": 30,
+        "REGION_ORIGIN": 30,
+        "UNTARGETED": 28
+      },
+      "label_target_counts": {
+        "0:NONE": 225,
+        "1:INDIVIDUAL": 77,
+        "1:ORGANIZATION_INSTITUTION": 31,
+        "1:POLITICAL_FIGURE_PARTY": 29,
+        "1:PUBLIC_CREATOR_ATHLETE": 30,
+        "1:REGION_ORIGIN": 30,
+        "1:UNTARGETED": 28
+      }
+    },
+    "test": {
+      "total": 450,
+      "label_counts": {
+        "0": 225,
+        "1": 225
+      },
+      "target_category_counts": {
+        "INDIVIDUAL": 78,
+        "NONE": 225,
+        "ORGANIZATION_INSTITUTION": 30,
+        "POLITICAL_FIGURE_PARTY": 28,
+        "PUBLIC_CREATOR_ATHLETE": 30,
+        "REGION_ORIGIN": 30,
+        "UNTARGETED": 29
+      },
+      "label_target_counts": {
+        "0:NONE": 225,
+        "1:INDIVIDUAL": 78,
+        "1:ORGANIZATION_INSTITUTION": 30,
+        "1:POLITICAL_FIGURE_PARTY": 28,
+        "1:PUBLIC_CREATOR_ATHLETE": 30,
+        "1:REGION_ORIGIN": 30,
+        "1:UNTARGETED": 29
+      }
+    }
+  }
+}
